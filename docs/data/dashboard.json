@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generated_date": "2026-11-28",
-  "generated_hour": 8,
+  "generated_hour": 15,
   "timezone": "America/Costa_Rica",
   "latest_observation_date": "2026-11-28",
   "default_period": "7d",
@@ -29,10 +29,10 @@
       "label": "Last 7 days",
       "start_date": "2026-11-22",
       "end_date": "2026-11-28",
-      "total_detections": 80,
-      "species_count": 7,
+      "total_detections": 197,
+      "species_count": 9,
       "active_days": 1,
-      "average_confidence": 0.865,
+      "average_confidence": 0.854,
       "daily_activity": [
         {
           "date": "2026-11-22",
@@ -66,8 +66,8 @@
         },
         {
           "date": "2026-11-28",
-          "detections": 80,
-          "species_count": 7
+          "detections": 197,
+          "species_count": 9
         }
       ],
       "hourly_activity": [
@@ -113,8 +113,8 @@
         },
         {
           "hour": 8,
-          "detections": 0,
-          "species_count": 0
+          "detections": 1,
+          "species_count": 1
         },
         {
           "hour": 9,
@@ -123,33 +123,33 @@
         },
         {
           "hour": 10,
-          "detections": 0,
-          "species_count": 0
+          "detections": 6,
+          "species_count": 1
         },
         {
           "hour": 11,
-          "detections": 0,
-          "species_count": 0
+          "detections": 6,
+          "species_count": 2
         },
         {
           "hour": 12,
-          "detections": 0,
-          "species_count": 0
+          "detections": 6,
+          "species_count": 3
         },
         {
           "hour": 13,
-          "detections": 0,
-          "species_count": 0
+          "detections": 2,
+          "species_count": 1
         },
         {
           "hour": 14,
-          "detections": 0,
-          "species_count": 0
+          "detections": 61,
+          "species_count": 1
         },
         {
           "hour": 15,
-          "detections": 0,
-          "species_count": 0
+          "detections": 35,
+          "species_count": 1
         },
         {
           "hour": 16,
@@ -193,8 +193,8 @@
         }
       ],
       "peak_hour": {
-        "hour": 6,
-        "detections": 48
+        "hour": 14,
+        "detections": 61
       },
       "comparison": {
         "previous_start_date": "2026-11-15",
@@ -202,23 +202,23 @@
         "previous_detections": 0,
         "detection_change_percent": null,
         "previous_species_count": 0,
-        "species_change": 7
+        "species_change": 9
       },
       "new_species_count": 0,
       "new_species": [],
       "review_candidates": [
         {
-          "common_name": "Blue-gray Tanager",
-          "scientific_name": "Thraupis episcopus",
-          "detections": 1,
-          "average_confidence": 0.714,
-          "reason": "Lower aggregate confidence"
-        },
-        {
           "common_name": "Rufous-tailed Hummingbird",
           "scientific_name": "Amazilia tzacatl",
           "detections": 1,
           "average_confidence": 0.793,
+          "reason": "Rare in this period"
+        },
+        {
+          "common_name": "Blue-gray Tanager",
+          "scientific_name": "Thraupis episcopus",
+          "detections": 3,
+          "average_confidence": 0.847,
           "reason": "Rare in this period"
         },
         {
@@ -236,6 +236,13 @@
           "reason": "Rare in this period"
         },
         {
+          "common_name": "Palm Tanager",
+          "scientific_name": "Thraupis palmarum",
+          "detections": 1,
+          "average_confidence": 0.934,
+          "reason": "Rare in this period"
+        },
+        {
           "common_name": "Social Flycatcher",
           "scientific_name": "Myiozetetes similis",
           "detections": 1,
@@ -247,9 +254,9 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 68,
+          "detections": 177,
           "active_days": 1,
-          "average_confidence": 0.866,
+          "average_confidence": 0.852,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -291,6 +298,118 @@
             },
             {
               "hour": 8,
+              "detections": 1
+            },
+            {
+              "hour": 9,
+              "detections": 0
+            },
+            {
+              "hour": 10,
+              "detections": 6
+            },
+            {
+              "hour": 11,
+              "detections": 1
+            },
+            {
+              "hour": 12,
+              "detections": 3
+            },
+            {
+              "hour": 13,
+              "detections": 2
+            },
+            {
+              "hour": 14,
+              "detections": 61
+            },
+            {
+              "hour": 15,
+              "detections": 35
+            },
+            {
+              "hour": 16,
+              "detections": 0
+            },
+            {
+              "hour": 17,
+              "detections": 0
+            },
+            {
+              "hour": 18,
+              "detections": 0
+            },
+            {
+              "hour": 19,
+              "detections": 0
+            },
+            {
+              "hour": 20,
+              "detections": 0
+            },
+            {
+              "hour": 21,
+              "detections": 0
+            },
+            {
+              "hour": 22,
+              "detections": 0
+            },
+            {
+              "hour": 23,
+              "detections": 0
+            }
+          ],
+          "change_percent": null
+        },
+        {
+          "common_name": "Cinnamon-bellied Saltator",
+          "scientific_name": "Saltator grandis",
+          "detections": 5,
+          "active_days": 1,
+          "average_confidence": 0.861,
+          "photo_url": "https://media.birdweather.com/species/17047/Cinnamon-belliedSaltator-standard-0876af3c691c96f8b8ee4f8dfdd870b4.jpeg",
+          "photo_urls": [
+            "https://media.birdweather.com/species/17047/Cinnamon-belliedSaltator-standard-0876af3c691c96f8b8ee4f8dfdd870b4.jpeg",
+            "https://media.birdweather.com/species/17047/Cinnamon-belliedSaltator-png200-58b4d4fbf255464431cd041a234f1383.png",
+            "https://media.birdweather.com/species/17047/Cinnamon-belliedSaltator-thumbnail-3679ab493b8742672fc60e91862977e4.jpeg"
+          ],
+          "hourly_activity": [
+            {
+              "hour": 0,
+              "detections": 0
+            },
+            {
+              "hour": 1,
+              "detections": 0
+            },
+            {
+              "hour": 2,
+              "detections": 0
+            },
+            {
+              "hour": 3,
+              "detections": 0
+            },
+            {
+              "hour": 4,
+              "detections": 0
+            },
+            {
+              "hour": 5,
+              "detections": 0
+            },
+            {
+              "hour": 6,
+              "detections": 0
+            },
+            {
+              "hour": 7,
+              "detections": 0
+            },
+            {
+              "hour": 8,
               "detections": 0
             },
             {
@@ -303,7 +422,7 @@
             },
             {
               "hour": 11,
-              "detections": 0
+              "detections": 5
             },
             {
               "hour": 12,
@@ -420,6 +539,118 @@
             {
               "hour": 12,
               "detections": 0
+            },
+            {
+              "hour": 13,
+              "detections": 0
+            },
+            {
+              "hour": 14,
+              "detections": 0
+            },
+            {
+              "hour": 15,
+              "detections": 0
+            },
+            {
+              "hour": 16,
+              "detections": 0
+            },
+            {
+              "hour": 17,
+              "detections": 0
+            },
+            {
+              "hour": 18,
+              "detections": 0
+            },
+            {
+              "hour": 19,
+              "detections": 0
+            },
+            {
+              "hour": 20,
+              "detections": 0
+            },
+            {
+              "hour": 21,
+              "detections": 0
+            },
+            {
+              "hour": 22,
+              "detections": 0
+            },
+            {
+              "hour": 23,
+              "detections": 0
+            }
+          ],
+          "change_percent": null
+        },
+        {
+          "common_name": "Blue-gray Tanager",
+          "scientific_name": "Thraupis episcopus",
+          "detections": 3,
+          "active_days": 1,
+          "average_confidence": 0.847,
+          "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
+          "photo_urls": [
+            "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
+            "https://media.birdweather.com/species/451/Blue-grayTanager-png200-be5418cb49793536e5c09e1af73aefe1.png",
+            "https://media.birdweather.com/species/451/Blue-grayTanager-thumbnail-dc3af9565dbd849047cf157316f7ef59.jpg"
+          ],
+          "hourly_activity": [
+            {
+              "hour": 0,
+              "detections": 0
+            },
+            {
+              "hour": 1,
+              "detections": 0
+            },
+            {
+              "hour": 2,
+              "detections": 0
+            },
+            {
+              "hour": 3,
+              "detections": 0
+            },
+            {
+              "hour": 4,
+              "detections": 0
+            },
+            {
+              "hour": 5,
+              "detections": 0
+            },
+            {
+              "hour": 6,
+              "detections": 1
+            },
+            {
+              "hour": 7,
+              "detections": 0
+            },
+            {
+              "hour": 8,
+              "detections": 0
+            },
+            {
+              "hour": 9,
+              "detections": 0
+            },
+            {
+              "hour": 10,
+              "detections": 0
+            },
+            {
+              "hour": 11,
+              "detections": 0
+            },
+            {
+              "hour": 12,
+              "detections": 2
             },
             {
               "hour": 13,
@@ -693,16 +924,16 @@
           "change_percent": null
         },
         {
-          "common_name": "Blue-gray Tanager",
-          "scientific_name": "Thraupis episcopus",
+          "common_name": "Palm Tanager",
+          "scientific_name": "Thraupis palmarum",
           "detections": 1,
           "active_days": 1,
-          "average_confidence": 0.714,
-          "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
+          "average_confidence": 0.934,
+          "photo_url": "https://media.birdweather.com/species/321/PalmTanager-standard-cbade2e4973d8cb57c4014568207591d.jpg",
           "photo_urls": [
-            "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
-            "https://media.birdweather.com/species/451/Blue-grayTanager-png200-be5418cb49793536e5c09e1af73aefe1.png",
-            "https://media.birdweather.com/species/451/Blue-grayTanager-thumbnail-dc3af9565dbd849047cf157316f7ef59.jpg"
+            "https://media.birdweather.com/species/321/PalmTanager-standard-cbade2e4973d8cb57c4014568207591d.jpg",
+            "https://media.birdweather.com/species/321/PalmTanager-png200-100c123f8e9a99aad801e3e79a865873.png",
+            "https://media.birdweather.com/species/321/PalmTanager-thumbnail-66ffacacc3b9c5f5dad0cf97c949e40f.jpg"
           ],
           "hourly_activity": [
             {
@@ -731,7 +962,7 @@
             },
             {
               "hour": 6,
-              "detections": 1
+              "detections": 0
             },
             {
               "hour": 7,
@@ -755,7 +986,7 @@
             },
             {
               "hour": 12,
-              "detections": 0
+              "detections": 1
             },
             {
               "hour": 13,
@@ -1033,10 +1264,18 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 68,
+          "detections": 177,
           "active_days": 1,
-          "average_confidence": 0.866,
+          "average_confidence": 0.852,
           "first_seen_date": "2026-05-30"
+        },
+        {
+          "common_name": "Cinnamon-bellied Saltator",
+          "scientific_name": "Saltator grandis",
+          "detections": 5,
+          "active_days": 1,
+          "average_confidence": 0.861,
+          "first_seen_date": "2026-05-28"
         },
         {
           "common_name": "Yellow-billed Cuckoo",
@@ -1045,6 +1284,14 @@
           "active_days": 1,
           "average_confidence": 0.885,
           "first_seen_date": "2026-05-29"
+        },
+        {
+          "common_name": "Blue-gray Tanager",
+          "scientific_name": "Thraupis episcopus",
+          "detections": 3,
+          "active_days": 1,
+          "average_confidence": 0.847,
+          "first_seen_date": "2026-05-28"
         },
         {
           "common_name": "White-winged Dove",
@@ -1063,12 +1310,12 @@
           "first_seen_date": "2026-08-23"
         },
         {
-          "common_name": "Blue-gray Tanager",
-          "scientific_name": "Thraupis episcopus",
+          "common_name": "Palm Tanager",
+          "scientific_name": "Thraupis palmarum",
           "detections": 1,
           "active_days": 1,
-          "average_confidence": 0.714,
-          "first_seen_date": "2026-05-28"
+          "average_confidence": 0.934,
+          "first_seen_date": "2026-05-29"
         },
         {
           "common_name": "Rufous-tailed Hummingbird",
@@ -1092,10 +1339,10 @@
       "label": "Last 30 days",
       "start_date": "2026-10-30",
       "end_date": "2026-11-28",
-      "total_detections": 3787,
+      "total_detections": 3904,
       "species_count": 53,
       "active_days": 10,
-      "average_confidence": 0.879,
+      "average_confidence": 0.878,
       "daily_activity": [
         {
           "date": "2026-10-30",
@@ -1244,8 +1491,8 @@
         },
         {
           "date": "2026-11-28",
-          "detections": 80,
-          "species_count": 7
+          "detections": 197,
+          "species_count": 9
         }
       ],
       "hourly_activity": [
@@ -1291,7 +1538,7 @@
         },
         {
           "hour": 8,
-          "detections": 398,
+          "detections": 399,
           "species_count": 18
         },
         {
@@ -1301,32 +1548,32 @@
         },
         {
           "hour": 10,
-          "detections": 116,
+          "detections": 122,
           "species_count": 16
         },
         {
           "hour": 11,
-          "detections": 72,
-          "species_count": 9
+          "detections": 78,
+          "species_count": 10
         },
         {
           "hour": 12,
-          "detections": 190,
-          "species_count": 9
+          "detections": 196,
+          "species_count": 10
         },
         {
           "hour": 13,
-          "detections": 65,
+          "detections": 67,
           "species_count": 8
         },
         {
           "hour": 14,
-          "detections": 84,
+          "detections": 145,
           "species_count": 12
         },
         {
           "hour": 15,
-          "detections": 126,
+          "detections": 161,
           "species_count": 9
         },
         {
@@ -1378,7 +1625,7 @@
         "previous_start_date": "2026-09-30",
         "previous_end_date": "2026-10-29",
         "previous_detections": 16478,
-        "detection_change_percent": -77.0,
+        "detection_change_percent": -76.3,
         "previous_species_count": 83,
         "species_change": -30
       },
@@ -1512,9 +1759,9 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 2668,
+          "detections": 2777,
           "active_days": 10,
-          "average_confidence": 0.868,
+          "average_confidence": 0.867,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -1556,7 +1803,7 @@
             },
             {
               "hour": 8,
-              "detections": 330
+              "detections": 331
             },
             {
               "hour": 9,
@@ -1564,27 +1811,27 @@
             },
             {
               "hour": 10,
-              "detections": 56
+              "detections": 62
             },
             {
               "hour": 11,
-              "detections": 53
+              "detections": 54
             },
             {
               "hour": 12,
-              "detections": 140
+              "detections": 143
             },
             {
               "hour": 13,
-              "detections": 40
+              "detections": 42
             },
             {
               "hour": 14,
-              "detections": 56
+              "detections": 117
             },
             {
               "hour": 15,
-              "detections": 93
+              "detections": 128
             },
             {
               "hour": 16,
@@ -1619,7 +1866,7 @@
               "detections": 0
             }
           ],
-          "change_percent": -72.3
+          "change_percent": -71.1
         },
         {
           "common_name": "Bats",
@@ -1960,9 +2207,9 @@
         {
           "common_name": "Blue-gray Tanager",
           "scientific_name": "Thraupis episcopus",
-          "detections": 78,
+          "detections": 80,
           "active_days": 9,
-          "average_confidence": 0.833,
+          "average_confidence": 0.835,
           "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -2020,7 +2267,7 @@
             },
             {
               "hour": 12,
-              "detections": 0
+              "detections": 2
             },
             {
               "hour": 13,
@@ -2067,7 +2314,7 @@
               "detections": 0
             }
           ],
-          "change_percent": -50.9
+          "change_percent": -49.7
         },
         {
           "common_name": "Tropical Mockingbird",
@@ -2520,9 +2767,9 @@
         {
           "common_name": "Palm Tanager",
           "scientific_name": "Thraupis palmarum",
-          "detections": 22,
-          "active_days": 6,
-          "average_confidence": 0.835,
+          "detections": 23,
+          "active_days": 7,
+          "average_confidence": 0.84,
           "photo_url": "https://media.birdweather.com/species/321/PalmTanager-standard-cbade2e4973d8cb57c4014568207591d.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/321/PalmTanager-standard-cbade2e4973d8cb57c4014568207591d.jpg",
@@ -2580,7 +2827,7 @@
             },
             {
               "hour": 12,
-              "detections": 9
+              "detections": 10
             },
             {
               "hour": 13,
@@ -2627,7 +2874,7 @@
               "detections": 0
             }
           ],
-          "change_percent": -63.3
+          "change_percent": -61.7
         },
         {
           "common_name": "Olive-throated Parakeet",
@@ -2858,9 +3105,9 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 2668,
+          "detections": 2777,
           "active_days": 10,
-          "average_confidence": 0.868,
+          "average_confidence": 0.867,
           "first_seen_date": "2026-05-30"
         },
         {
@@ -2890,9 +3137,9 @@
         {
           "common_name": "Blue-gray Tanager",
           "scientific_name": "Thraupis episcopus",
-          "detections": 78,
+          "detections": 80,
           "active_days": 9,
-          "average_confidence": 0.833,
+          "average_confidence": 0.835,
           "first_seen_date": "2026-05-28"
         },
         {
@@ -2930,9 +3177,9 @@
         {
           "common_name": "Palm Tanager",
           "scientific_name": "Thraupis palmarum",
-          "detections": 22,
-          "active_days": 6,
-          "average_confidence": 0.835,
+          "detections": 23,
+          "active_days": 7,
+          "average_confidence": 0.84,
           "first_seen_date": "2026-05-29"
         },
         {
@@ -2950,6 +3197,14 @@
           "active_days": 7,
           "average_confidence": 0.794,
           "first_seen_date": "2026-06-02"
+        },
+        {
+          "common_name": "Cinnamon-bellied Saltator",
+          "scientific_name": "Saltator grandis",
+          "detections": 12,
+          "active_days": 4,
+          "average_confidence": 0.832,
+          "first_seen_date": "2026-05-28"
         },
         {
           "common_name": "Social Flycatcher",
@@ -2989,14 +3244,6 @@
           "detections": 8,
           "active_days": 4,
           "average_confidence": 0.844,
-          "first_seen_date": "2026-05-28"
-        },
-        {
-          "common_name": "Cinnamon-bellied Saltator",
-          "scientific_name": "Saltator grandis",
-          "detections": 7,
-          "active_days": 3,
-          "average_confidence": 0.811,
           "first_seen_date": "2026-05-28"
         },
         {
@@ -3285,7 +3532,7 @@
       "label": "All data",
       "start_date": "2025-12-03",
       "end_date": "2026-11-28",
-      "total_detections": 154713,
+      "total_detections": 154830,
       "species_count": 314,
       "active_days": 310,
       "average_confidence": 0.833,
@@ -5092,8 +5339,8 @@
         },
         {
           "date": "2026-11-28",
-          "detections": 80,
-          "species_count": 7
+          "detections": 197,
+          "species_count": 9
         }
       ],
       "hourly_activity": [
@@ -5139,7 +5386,7 @@
         },
         {
           "hour": 8,
-          "detections": 8719,
+          "detections": 8720,
           "species_count": 144
         },
         {
@@ -5149,32 +5396,32 @@
         },
         {
           "hour": 10,
-          "detections": 5243,
+          "detections": 5249,
           "species_count": 131
         },
         {
           "hour": 11,
-          "detections": 5608,
+          "detections": 5614,
           "species_count": 141
         },
         {
           "hour": 12,
-          "detections": 4229,
+          "detections": 4235,
           "species_count": 123
         },
         {
           "hour": 13,
-          "detections": 3723,
+          "detections": 3725,
           "species_count": 107
         },
         {
           "hour": 14,
-          "detections": 3445,
+          "detections": 3506,
           "species_count": 106
         },
         {
           "hour": 15,
-          "detections": 3214,
+          "detections": 3249,
           "species_count": 89
         },
         {
@@ -5261,7 +5508,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 16618,
+          "detections": 16727,
           "first_seen_date": "2026-05-30",
           "average_confidence": 0.871,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -5339,7 +5586,7 @@
         {
           "common_name": "Blue-gray Tanager",
           "scientific_name": "Thraupis episcopus",
-          "detections": 5040,
+          "detections": 5042,
           "first_seen_date": "2026-05-28",
           "average_confidence": 0.852,
           "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -5675,7 +5922,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 16618,
+          "detections": 16727,
           "active_days": 120,
           "average_confidence": 0.871,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -5719,7 +5966,7 @@
             },
             {
               "hour": 8,
-              "detections": 1996
+              "detections": 1997
             },
             {
               "hour": 9,
@@ -5727,27 +5974,27 @@
             },
             {
               "hour": 10,
-              "detections": 901
+              "detections": 907
             },
             {
               "hour": 11,
-              "detections": 1120
+              "detections": 1121
             },
             {
               "hour": 12,
-              "detections": 977
+              "detections": 980
             },
             {
               "hour": 13,
-              "detections": 948
+              "detections": 950
             },
             {
               "hour": 14,
-              "detections": 906
+              "detections": 967
             },
             {
               "hour": 15,
-              "detections": 682
+              "detections": 717
             },
             {
               "hour": 16,
@@ -6347,7 +6594,7 @@
         {
           "common_name": "Blue-gray Tanager",
           "scientific_name": "Thraupis episcopus",
-          "detections": 5040,
+          "detections": 5042,
           "active_days": 127,
           "average_confidence": 0.852,
           "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -6407,7 +6654,7 @@
             },
             {
               "hour": 12,
-              "detections": 253
+              "detections": 255
             },
             {
               "hour": 13,
@@ -6813,7 +7060,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 16618,
+          "detections": 16727,
           "active_days": 120,
           "average_confidence": 0.871,
           "first_seen_date": "2026-05-30"
@@ -6861,7 +7108,7 @@
         {
           "common_name": "Blue-gray Tanager",
           "scientific_name": "Thraupis episcopus",
-          "detections": 5040,
+          "detections": 5042,
           "active_days": 127,
           "average_confidence": 0.852,
           "first_seen_date": "2026-05-28"
@@ -6965,9 +7212,9 @@
         {
           "common_name": "Cinnamon-bellied Saltator",
           "scientific_name": "Saltator grandis",
-          "detections": 606,
-          "active_days": 80,
-          "average_confidence": 0.826,
+          "detections": 611,
+          "active_days": 81,
+          "average_confidence": 0.827,
           "first_seen_date": "2026-05-28"
         },
         {
@@ -7021,8 +7268,8 @@
         {
           "common_name": "Palm Tanager",
           "scientific_name": "Thraupis palmarum",
-          "detections": 398,
-          "active_days": 105,
+          "detections": 399,
+          "active_days": 106,
           "average_confidence": 0.816,
           "first_seen_date": "2026-05-29"
         },
@@ -9321,10 +9568,10 @@
           "label": "Last 7 days",
           "start_date": "2026-11-22",
           "end_date": "2026-11-28",
-          "total_detections": 80,
-          "species_count": 7,
+          "total_detections": 197,
+          "species_count": 9,
           "active_days": 1,
-          "average_confidence": 0.865,
+          "average_confidence": 0.854,
           "daily_activity": [
             {
               "date": "2026-11-22",
@@ -9358,8 +9605,8 @@
             },
             {
               "date": "2026-11-28",
-              "detections": 80,
-              "species_count": 7
+              "detections": 197,
+              "species_count": 9
             }
           ],
           "hourly_activity": [
@@ -9405,8 +9652,8 @@
             },
             {
               "hour": 8,
-              "detections": 0,
-              "species_count": 0
+              "detections": 1,
+              "species_count": 1
             },
             {
               "hour": 9,
@@ -9415,33 +9662,33 @@
             },
             {
               "hour": 10,
-              "detections": 0,
-              "species_count": 0
+              "detections": 6,
+              "species_count": 1
             },
             {
               "hour": 11,
-              "detections": 0,
-              "species_count": 0
+              "detections": 6,
+              "species_count": 2
             },
             {
               "hour": 12,
-              "detections": 0,
-              "species_count": 0
+              "detections": 6,
+              "species_count": 3
             },
             {
               "hour": 13,
-              "detections": 0,
-              "species_count": 0
+              "detections": 2,
+              "species_count": 1
             },
             {
               "hour": 14,
-              "detections": 0,
-              "species_count": 0
+              "detections": 61,
+              "species_count": 1
             },
             {
               "hour": 15,
-              "detections": 0,
-              "species_count": 0
+              "detections": 35,
+              "species_count": 1
             },
             {
               "hour": 16,
@@ -9485,8 +9732,8 @@
             }
           ],
           "peak_hour": {
-            "hour": 6,
-            "detections": 48
+            "hour": 14,
+            "detections": 61
           },
           "comparison": {
             "previous_start_date": "2026-11-15",
@@ -9494,23 +9741,23 @@
             "previous_detections": 0,
             "detection_change_percent": null,
             "previous_species_count": 0,
-            "species_change": 7
+            "species_change": 9
           },
           "new_species_count": 0,
           "new_species": [],
           "review_candidates": [
             {
-              "common_name": "Blue-gray Tanager",
-              "scientific_name": "Thraupis episcopus",
-              "detections": 1,
-              "average_confidence": 0.714,
-              "reason": "Lower aggregate confidence"
-            },
-            {
               "common_name": "Rufous-tailed Hummingbird",
               "scientific_name": "Amazilia tzacatl",
               "detections": 1,
               "average_confidence": 0.793,
+              "reason": "Rare in this period"
+            },
+            {
+              "common_name": "Blue-gray Tanager",
+              "scientific_name": "Thraupis episcopus",
+              "detections": 3,
+              "average_confidence": 0.847,
               "reason": "Rare in this period"
             },
             {
@@ -9528,6 +9775,13 @@
               "reason": "Rare in this period"
             },
             {
+              "common_name": "Palm Tanager",
+              "scientific_name": "Thraupis palmarum",
+              "detections": 1,
+              "average_confidence": 0.934,
+              "reason": "Rare in this period"
+            },
+            {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
               "detections": 1,
@@ -9539,9 +9793,9 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 68,
+              "detections": 177,
               "active_days": 1,
-              "average_confidence": 0.866,
+              "average_confidence": 0.852,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -9583,6 +9837,118 @@
                 },
                 {
                   "hour": 8,
+                  "detections": 1
+                },
+                {
+                  "hour": 9,
+                  "detections": 0
+                },
+                {
+                  "hour": 10,
+                  "detections": 6
+                },
+                {
+                  "hour": 11,
+                  "detections": 1
+                },
+                {
+                  "hour": 12,
+                  "detections": 3
+                },
+                {
+                  "hour": 13,
+                  "detections": 2
+                },
+                {
+                  "hour": 14,
+                  "detections": 61
+                },
+                {
+                  "hour": 15,
+                  "detections": 35
+                },
+                {
+                  "hour": 16,
+                  "detections": 0
+                },
+                {
+                  "hour": 17,
+                  "detections": 0
+                },
+                {
+                  "hour": 18,
+                  "detections": 0
+                },
+                {
+                  "hour": 19,
+                  "detections": 0
+                },
+                {
+                  "hour": 20,
+                  "detections": 0
+                },
+                {
+                  "hour": 21,
+                  "detections": 0
+                },
+                {
+                  "hour": 22,
+                  "detections": 0
+                },
+                {
+                  "hour": 23,
+                  "detections": 0
+                }
+              ],
+              "change_percent": null
+            },
+            {
+              "common_name": "Cinnamon-bellied Saltator",
+              "scientific_name": "Saltator grandis",
+              "detections": 5,
+              "active_days": 1,
+              "average_confidence": 0.861,
+              "photo_url": "https://media.birdweather.com/species/17047/Cinnamon-belliedSaltator-standard-0876af3c691c96f8b8ee4f8dfdd870b4.jpeg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/17047/Cinnamon-belliedSaltator-standard-0876af3c691c96f8b8ee4f8dfdd870b4.jpeg",
+                "https://media.birdweather.com/species/17047/Cinnamon-belliedSaltator-png200-58b4d4fbf255464431cd041a234f1383.png",
+                "https://media.birdweather.com/species/17047/Cinnamon-belliedSaltator-thumbnail-3679ab493b8742672fc60e91862977e4.jpeg"
+              ],
+              "hourly_activity": [
+                {
+                  "hour": 0,
+                  "detections": 0
+                },
+                {
+                  "hour": 1,
+                  "detections": 0
+                },
+                {
+                  "hour": 2,
+                  "detections": 0
+                },
+                {
+                  "hour": 3,
+                  "detections": 0
+                },
+                {
+                  "hour": 4,
+                  "detections": 0
+                },
+                {
+                  "hour": 5,
+                  "detections": 0
+                },
+                {
+                  "hour": 6,
+                  "detections": 0
+                },
+                {
+                  "hour": 7,
+                  "detections": 0
+                },
+                {
+                  "hour": 8,
                   "detections": 0
                 },
                 {
@@ -9595,7 +9961,7 @@
                 },
                 {
                   "hour": 11,
-                  "detections": 0
+                  "detections": 5
                 },
                 {
                   "hour": 12,
@@ -9712,6 +10078,118 @@
                 {
                   "hour": 12,
                   "detections": 0
+                },
+                {
+                  "hour": 13,
+                  "detections": 0
+                },
+                {
+                  "hour": 14,
+                  "detections": 0
+                },
+                {
+                  "hour": 15,
+                  "detections": 0
+                },
+                {
+                  "hour": 16,
+                  "detections": 0
+                },
+                {
+                  "hour": 17,
+                  "detections": 0
+                },
+                {
+                  "hour": 18,
+                  "detections": 0
+                },
+                {
+                  "hour": 19,
+                  "detections": 0
+                },
+                {
+                  "hour": 20,
+                  "detections": 0
+                },
+                {
+                  "hour": 21,
+                  "detections": 0
+                },
+                {
+                  "hour": 22,
+                  "detections": 0
+                },
+                {
+                  "hour": 23,
+                  "detections": 0
+                }
+              ],
+              "change_percent": null
+            },
+            {
+              "common_name": "Blue-gray Tanager",
+              "scientific_name": "Thraupis episcopus",
+              "detections": 3,
+              "active_days": 1,
+              "average_confidence": 0.847,
+              "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
+                "https://media.birdweather.com/species/451/Blue-grayTanager-png200-be5418cb49793536e5c09e1af73aefe1.png",
+                "https://media.birdweather.com/species/451/Blue-grayTanager-thumbnail-dc3af9565dbd849047cf157316f7ef59.jpg"
+              ],
+              "hourly_activity": [
+                {
+                  "hour": 0,
+                  "detections": 0
+                },
+                {
+                  "hour": 1,
+                  "detections": 0
+                },
+                {
+                  "hour": 2,
+                  "detections": 0
+                },
+                {
+                  "hour": 3,
+                  "detections": 0
+                },
+                {
+                  "hour": 4,
+                  "detections": 0
+                },
+                {
+                  "hour": 5,
+                  "detections": 0
+                },
+                {
+                  "hour": 6,
+                  "detections": 1
+                },
+                {
+                  "hour": 7,
+                  "detections": 0
+                },
+                {
+                  "hour": 8,
+                  "detections": 0
+                },
+                {
+                  "hour": 9,
+                  "detections": 0
+                },
+                {
+                  "hour": 10,
+                  "detections": 0
+                },
+                {
+                  "hour": 11,
+                  "detections": 0
+                },
+                {
+                  "hour": 12,
+                  "detections": 2
                 },
                 {
                   "hour": 13,
@@ -9985,16 +10463,16 @@
               "change_percent": null
             },
             {
-              "common_name": "Blue-gray Tanager",
-              "scientific_name": "Thraupis episcopus",
+              "common_name": "Palm Tanager",
+              "scientific_name": "Thraupis palmarum",
               "detections": 1,
               "active_days": 1,
-              "average_confidence": 0.714,
-              "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
+              "average_confidence": 0.934,
+              "photo_url": "https://media.birdweather.com/species/321/PalmTanager-standard-cbade2e4973d8cb57c4014568207591d.jpg",
               "photo_urls": [
-                "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
-                "https://media.birdweather.com/species/451/Blue-grayTanager-png200-be5418cb49793536e5c09e1af73aefe1.png",
-                "https://media.birdweather.com/species/451/Blue-grayTanager-thumbnail-dc3af9565dbd849047cf157316f7ef59.jpg"
+                "https://media.birdweather.com/species/321/PalmTanager-standard-cbade2e4973d8cb57c4014568207591d.jpg",
+                "https://media.birdweather.com/species/321/PalmTanager-png200-100c123f8e9a99aad801e3e79a865873.png",
+                "https://media.birdweather.com/species/321/PalmTanager-thumbnail-66ffacacc3b9c5f5dad0cf97c949e40f.jpg"
               ],
               "hourly_activity": [
                 {
@@ -10023,7 +10501,7 @@
                 },
                 {
                   "hour": 6,
-                  "detections": 1
+                  "detections": 0
                 },
                 {
                   "hour": 7,
@@ -10047,7 +10525,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 0
+                  "detections": 1
                 },
                 {
                   "hour": 13,
@@ -10325,10 +10803,18 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 68,
+              "detections": 177,
               "active_days": 1,
-              "average_confidence": 0.866,
+              "average_confidence": 0.852,
               "first_seen_date": "2026-05-30"
+            },
+            {
+              "common_name": "Cinnamon-bellied Saltator",
+              "scientific_name": "Saltator grandis",
+              "detections": 5,
+              "active_days": 1,
+              "average_confidence": 0.861,
+              "first_seen_date": "2026-05-28"
             },
             {
               "common_name": "Yellow-billed Cuckoo",
@@ -10337,6 +10823,14 @@
               "active_days": 1,
               "average_confidence": 0.885,
               "first_seen_date": "2026-05-29"
+            },
+            {
+              "common_name": "Blue-gray Tanager",
+              "scientific_name": "Thraupis episcopus",
+              "detections": 3,
+              "active_days": 1,
+              "average_confidence": 0.847,
+              "first_seen_date": "2026-05-28"
             },
             {
               "common_name": "White-winged Dove",
@@ -10355,12 +10849,12 @@
               "first_seen_date": "2026-08-23"
             },
             {
-              "common_name": "Blue-gray Tanager",
-              "scientific_name": "Thraupis episcopus",
+              "common_name": "Palm Tanager",
+              "scientific_name": "Thraupis palmarum",
               "detections": 1,
               "active_days": 1,
-              "average_confidence": 0.714,
-              "first_seen_date": "2026-05-28"
+              "average_confidence": 0.934,
+              "first_seen_date": "2026-05-29"
             },
             {
               "common_name": "Rufous-tailed Hummingbird",
@@ -10384,10 +10878,10 @@
           "label": "Last 30 days",
           "start_date": "2026-10-30",
           "end_date": "2026-11-28",
-          "total_detections": 3787,
+          "total_detections": 3904,
           "species_count": 53,
           "active_days": 10,
-          "average_confidence": 0.879,
+          "average_confidence": 0.878,
           "daily_activity": [
             {
               "date": "2026-10-30",
@@ -10536,8 +11030,8 @@
             },
             {
               "date": "2026-11-28",
-              "detections": 80,
-              "species_count": 7
+              "detections": 197,
+              "species_count": 9
             }
           ],
           "hourly_activity": [
@@ -10583,7 +11077,7 @@
             },
             {
               "hour": 8,
-              "detections": 398,
+              "detections": 399,
               "species_count": 18
             },
             {
@@ -10593,32 +11087,32 @@
             },
             {
               "hour": 10,
-              "detections": 116,
+              "detections": 122,
               "species_count": 16
             },
             {
               "hour": 11,
-              "detections": 72,
-              "species_count": 9
+              "detections": 78,
+              "species_count": 10
             },
             {
               "hour": 12,
-              "detections": 190,
-              "species_count": 9
+              "detections": 196,
+              "species_count": 10
             },
             {
               "hour": 13,
-              "detections": 65,
+              "detections": 67,
               "species_count": 8
             },
             {
               "hour": 14,
-              "detections": 84,
+              "detections": 145,
               "species_count": 12
             },
             {
               "hour": 15,
-              "detections": 126,
+              "detections": 161,
               "species_count": 9
             },
             {
@@ -10670,7 +11164,7 @@
             "previous_start_date": "2026-09-30",
             "previous_end_date": "2026-10-29",
             "previous_detections": 16478,
-            "detection_change_percent": -77.0,
+            "detection_change_percent": -76.3,
             "previous_species_count": 83,
             "species_change": -30
           },
@@ -10804,9 +11298,9 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2668,
+              "detections": 2777,
               "active_days": 10,
-              "average_confidence": 0.868,
+              "average_confidence": 0.867,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -10848,7 +11342,7 @@
                 },
                 {
                   "hour": 8,
-                  "detections": 330
+                  "detections": 331
                 },
                 {
                   "hour": 9,
@@ -10856,27 +11350,27 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 56
+                  "detections": 62
                 },
                 {
                   "hour": 11,
-                  "detections": 53
+                  "detections": 54
                 },
                 {
                   "hour": 12,
-                  "detections": 140
+                  "detections": 143
                 },
                 {
                   "hour": 13,
-                  "detections": 40
+                  "detections": 42
                 },
                 {
                   "hour": 14,
-                  "detections": 56
+                  "detections": 117
                 },
                 {
                   "hour": 15,
-                  "detections": 93
+                  "detections": 128
                 },
                 {
                   "hour": 16,
@@ -10911,7 +11405,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -72.3
+              "change_percent": -71.1
             },
             {
               "common_name": "Bats",
@@ -11252,9 +11746,9 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 78,
+              "detections": 80,
               "active_days": 9,
-              "average_confidence": 0.833,
+              "average_confidence": 0.835,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -11312,7 +11806,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 0
+                  "detections": 2
                 },
                 {
                   "hour": 13,
@@ -11359,7 +11853,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -50.9
+              "change_percent": -49.7
             },
             {
               "common_name": "Tropical Mockingbird",
@@ -11812,9 +12306,9 @@
             {
               "common_name": "Palm Tanager",
               "scientific_name": "Thraupis palmarum",
-              "detections": 22,
-              "active_days": 6,
-              "average_confidence": 0.835,
+              "detections": 23,
+              "active_days": 7,
+              "average_confidence": 0.84,
               "photo_url": "https://media.birdweather.com/species/321/PalmTanager-standard-cbade2e4973d8cb57c4014568207591d.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/321/PalmTanager-standard-cbade2e4973d8cb57c4014568207591d.jpg",
@@ -11872,7 +12366,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 9
+                  "detections": 10
                 },
                 {
                   "hour": 13,
@@ -11919,7 +12413,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -63.3
+              "change_percent": -61.7
             },
             {
               "common_name": "Olive-throated Parakeet",
@@ -12150,9 +12644,9 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2668,
+              "detections": 2777,
               "active_days": 10,
-              "average_confidence": 0.868,
+              "average_confidence": 0.867,
               "first_seen_date": "2026-05-30"
             },
             {
@@ -12182,9 +12676,9 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 78,
+              "detections": 80,
               "active_days": 9,
-              "average_confidence": 0.833,
+              "average_confidence": 0.835,
               "first_seen_date": "2026-05-28"
             },
             {
@@ -12222,9 +12716,9 @@
             {
               "common_name": "Palm Tanager",
               "scientific_name": "Thraupis palmarum",
-              "detections": 22,
-              "active_days": 6,
-              "average_confidence": 0.835,
+              "detections": 23,
+              "active_days": 7,
+              "average_confidence": 0.84,
               "first_seen_date": "2026-05-29"
             },
             {
@@ -12242,6 +12736,14 @@
               "active_days": 7,
               "average_confidence": 0.794,
               "first_seen_date": "2026-06-02"
+            },
+            {
+              "common_name": "Cinnamon-bellied Saltator",
+              "scientific_name": "Saltator grandis",
+              "detections": 12,
+              "active_days": 4,
+              "average_confidence": 0.832,
+              "first_seen_date": "2026-05-28"
             },
             {
               "common_name": "Social Flycatcher",
@@ -12281,14 +12783,6 @@
               "detections": 8,
               "active_days": 4,
               "average_confidence": 0.844,
-              "first_seen_date": "2026-05-28"
-            },
-            {
-              "common_name": "Cinnamon-bellied Saltator",
-              "scientific_name": "Saltator grandis",
-              "detections": 7,
-              "active_days": 3,
-              "average_confidence": 0.811,
               "first_seen_date": "2026-05-28"
             },
             {
@@ -12577,7 +13071,7 @@
           "label": "All data",
           "start_date": "2025-12-03",
           "end_date": "2026-11-28",
-          "total_detections": 154713,
+          "total_detections": 154830,
           "species_count": 314,
           "active_days": 310,
           "average_confidence": 0.833,
@@ -14384,8 +14878,8 @@
             },
             {
               "date": "2026-11-28",
-              "detections": 80,
-              "species_count": 7
+              "detections": 197,
+              "species_count": 9
             }
           ],
           "hourly_activity": [
@@ -14431,7 +14925,7 @@
             },
             {
               "hour": 8,
-              "detections": 8719,
+              "detections": 8720,
               "species_count": 144
             },
             {
@@ -14441,32 +14935,32 @@
             },
             {
               "hour": 10,
-              "detections": 5243,
+              "detections": 5249,
               "species_count": 131
             },
             {
               "hour": 11,
-              "detections": 5608,
+              "detections": 5614,
               "species_count": 141
             },
             {
               "hour": 12,
-              "detections": 4229,
+              "detections": 4235,
               "species_count": 123
             },
             {
               "hour": 13,
-              "detections": 3723,
+              "detections": 3725,
               "species_count": 107
             },
             {
               "hour": 14,
-              "detections": 3445,
+              "detections": 3506,
               "species_count": 106
             },
             {
               "hour": 15,
-              "detections": 3214,
+              "detections": 3249,
               "species_count": 89
             },
             {
@@ -14553,7 +15047,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 16618,
+              "detections": 16727,
               "first_seen_date": "2026-05-30",
               "average_confidence": 0.871,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -14631,7 +15125,7 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 5040,
+              "detections": 5042,
               "first_seen_date": "2026-05-28",
               "average_confidence": 0.852,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -14967,7 +15461,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 16618,
+              "detections": 16727,
               "active_days": 120,
               "average_confidence": 0.871,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -15011,7 +15505,7 @@
                 },
                 {
                   "hour": 8,
-                  "detections": 1996
+                  "detections": 1997
                 },
                 {
                   "hour": 9,
@@ -15019,27 +15513,27 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 901
+                  "detections": 907
                 },
                 {
                   "hour": 11,
-                  "detections": 1120
+                  "detections": 1121
                 },
                 {
                   "hour": 12,
-                  "detections": 977
+                  "detections": 980
                 },
                 {
                   "hour": 13,
-                  "detections": 948
+                  "detections": 950
                 },
                 {
                   "hour": 14,
-                  "detections": 906
+                  "detections": 967
                 },
                 {
                   "hour": 15,
-                  "detections": 682
+                  "detections": 717
                 },
                 {
                   "hour": 16,
@@ -15639,7 +16133,7 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 5040,
+              "detections": 5042,
               "active_days": 127,
               "average_confidence": 0.852,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -15699,7 +16193,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 253
+                  "detections": 255
                 },
                 {
                   "hour": 13,
@@ -16105,7 +16599,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 16618,
+              "detections": 16727,
               "active_days": 120,
               "average_confidence": 0.871,
               "first_seen_date": "2026-05-30"
@@ -16153,7 +16647,7 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 5040,
+              "detections": 5042,
               "active_days": 127,
               "average_confidence": 0.852,
               "first_seen_date": "2026-05-28"
@@ -16257,9 +16751,9 @@
             {
               "common_name": "Cinnamon-bellied Saltator",
               "scientific_name": "Saltator grandis",
-              "detections": 606,
-              "active_days": 80,
-              "average_confidence": 0.826,
+              "detections": 611,
+              "active_days": 81,
+              "average_confidence": 0.827,
               "first_seen_date": "2026-05-28"
             },
             {
@@ -16313,8 +16807,8 @@
             {
               "common_name": "Palm Tanager",
               "scientific_name": "Thraupis palmarum",
-              "detections": 398,
-              "active_days": 105,
+              "detections": 399,
+              "active_days": 106,
               "average_confidence": 0.816,
               "first_seen_date": "2026-05-29"
             },
@@ -18613,10 +19107,10 @@
           "label": "Last 7 days",
           "start_date": "2026-11-22",
           "end_date": "2026-11-28",
-          "total_detections": 80,
-          "species_count": 7,
+          "total_detections": 197,
+          "species_count": 9,
           "active_days": 1,
-          "average_confidence": 0.865,
+          "average_confidence": 0.854,
           "daily_activity": [
             {
               "date": "2026-11-22",
@@ -18650,8 +19144,8 @@
             },
             {
               "date": "2026-11-28",
-              "detections": 80,
-              "species_count": 7
+              "detections": 197,
+              "species_count": 9
             }
           ],
           "hourly_activity": [
@@ -18697,8 +19191,8 @@
             },
             {
               "hour": 8,
-              "detections": 0,
-              "species_count": 0
+              "detections": 1,
+              "species_count": 1
             },
             {
               "hour": 9,
@@ -18707,33 +19201,33 @@
             },
             {
               "hour": 10,
-              "detections": 0,
-              "species_count": 0
+              "detections": 6,
+              "species_count": 1
             },
             {
               "hour": 11,
-              "detections": 0,
-              "species_count": 0
+              "detections": 6,
+              "species_count": 2
             },
             {
               "hour": 12,
-              "detections": 0,
-              "species_count": 0
+              "detections": 6,
+              "species_count": 3
             },
             {
               "hour": 13,
-              "detections": 0,
-              "species_count": 0
+              "detections": 2,
+              "species_count": 1
             },
             {
               "hour": 14,
-              "detections": 0,
-              "species_count": 0
+              "detections": 61,
+              "species_count": 1
             },
             {
               "hour": 15,
-              "detections": 0,
-              "species_count": 0
+              "detections": 35,
+              "species_count": 1
             },
             {
               "hour": 16,
@@ -18777,8 +19271,8 @@
             }
           ],
           "peak_hour": {
-            "hour": 6,
-            "detections": 48
+            "hour": 14,
+            "detections": 61
           },
           "comparison": {
             "previous_start_date": "2026-11-15",
@@ -18786,23 +19280,23 @@
             "previous_detections": 0,
             "detection_change_percent": null,
             "previous_species_count": 0,
-            "species_change": 7
+            "species_change": 9
           },
           "new_species_count": 0,
           "new_species": [],
           "review_candidates": [
             {
-              "common_name": "Blue-gray Tanager",
-              "scientific_name": "Thraupis episcopus",
-              "detections": 1,
-              "average_confidence": 0.714,
-              "reason": "Lower aggregate confidence"
-            },
-            {
               "common_name": "Rufous-tailed Hummingbird",
               "scientific_name": "Amazilia tzacatl",
               "detections": 1,
               "average_confidence": 0.793,
+              "reason": "Rare in this period"
+            },
+            {
+              "common_name": "Blue-gray Tanager",
+              "scientific_name": "Thraupis episcopus",
+              "detections": 3,
+              "average_confidence": 0.847,
               "reason": "Rare in this period"
             },
             {
@@ -18820,6 +19314,13 @@
               "reason": "Rare in this period"
             },
             {
+              "common_name": "Palm Tanager",
+              "scientific_name": "Thraupis palmarum",
+              "detections": 1,
+              "average_confidence": 0.934,
+              "reason": "Rare in this period"
+            },
+            {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
               "detections": 1,
@@ -18831,9 +19332,9 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 68,
+              "detections": 177,
               "active_days": 1,
-              "average_confidence": 0.866,
+              "average_confidence": 0.852,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -18875,6 +19376,118 @@
                 },
                 {
                   "hour": 8,
+                  "detections": 1
+                },
+                {
+                  "hour": 9,
+                  "detections": 0
+                },
+                {
+                  "hour": 10,
+                  "detections": 6
+                },
+                {
+                  "hour": 11,
+                  "detections": 1
+                },
+                {
+                  "hour": 12,
+                  "detections": 3
+                },
+                {
+                  "hour": 13,
+                  "detections": 2
+                },
+                {
+                  "hour": 14,
+                  "detections": 61
+                },
+                {
+                  "hour": 15,
+                  "detections": 35
+                },
+                {
+                  "hour": 16,
+                  "detections": 0
+                },
+                {
+                  "hour": 17,
+                  "detections": 0
+                },
+                {
+                  "hour": 18,
+                  "detections": 0
+                },
+                {
+                  "hour": 19,
+                  "detections": 0
+                },
+                {
+                  "hour": 20,
+                  "detections": 0
+                },
+                {
+                  "hour": 21,
+                  "detections": 0
+                },
+                {
+                  "hour": 22,
+                  "detections": 0
+                },
+                {
+                  "hour": 23,
+                  "detections": 0
+                }
+              ],
+              "change_percent": null
+            },
+            {
+              "common_name": "Cinnamon-bellied Saltator",
+              "scientific_name": "Saltator grandis",
+              "detections": 5,
+              "active_days": 1,
+              "average_confidence": 0.861,
+              "photo_url": "https://media.birdweather.com/species/17047/Cinnamon-belliedSaltator-standard-0876af3c691c96f8b8ee4f8dfdd870b4.jpeg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/17047/Cinnamon-belliedSaltator-standard-0876af3c691c96f8b8ee4f8dfdd870b4.jpeg",
+                "https://media.birdweather.com/species/17047/Cinnamon-belliedSaltator-png200-58b4d4fbf255464431cd041a234f1383.png",
+                "https://media.birdweather.com/species/17047/Cinnamon-belliedSaltator-thumbnail-3679ab493b8742672fc60e91862977e4.jpeg"
+              ],
+              "hourly_activity": [
+                {
+                  "hour": 0,
+                  "detections": 0
+                },
+                {
+                  "hour": 1,
+                  "detections": 0
+                },
+                {
+                  "hour": 2,
+                  "detections": 0
+                },
+                {
+                  "hour": 3,
+                  "detections": 0
+                },
+                {
+                  "hour": 4,
+                  "detections": 0
+                },
+                {
+                  "hour": 5,
+                  "detections": 0
+                },
+                {
+                  "hour": 6,
+                  "detections": 0
+                },
+                {
+                  "hour": 7,
+                  "detections": 0
+                },
+                {
+                  "hour": 8,
                   "detections": 0
                 },
                 {
@@ -18887,7 +19500,7 @@
                 },
                 {
                   "hour": 11,
-                  "detections": 0
+                  "detections": 5
                 },
                 {
                   "hour": 12,
@@ -19004,6 +19617,118 @@
                 {
                   "hour": 12,
                   "detections": 0
+                },
+                {
+                  "hour": 13,
+                  "detections": 0
+                },
+                {
+                  "hour": 14,
+                  "detections": 0
+                },
+                {
+                  "hour": 15,
+                  "detections": 0
+                },
+                {
+                  "hour": 16,
+                  "detections": 0
+                },
+                {
+                  "hour": 17,
+                  "detections": 0
+                },
+                {
+                  "hour": 18,
+                  "detections": 0
+                },
+                {
+                  "hour": 19,
+                  "detections": 0
+                },
+                {
+                  "hour": 20,
+                  "detections": 0
+                },
+                {
+                  "hour": 21,
+                  "detections": 0
+                },
+                {
+                  "hour": 22,
+                  "detections": 0
+                },
+                {
+                  "hour": 23,
+                  "detections": 0
+                }
+              ],
+              "change_percent": null
+            },
+            {
+              "common_name": "Blue-gray Tanager",
+              "scientific_name": "Thraupis episcopus",
+              "detections": 3,
+              "active_days": 1,
+              "average_confidence": 0.847,
+              "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
+                "https://media.birdweather.com/species/451/Blue-grayTanager-png200-be5418cb49793536e5c09e1af73aefe1.png",
+                "https://media.birdweather.com/species/451/Blue-grayTanager-thumbnail-dc3af9565dbd849047cf157316f7ef59.jpg"
+              ],
+              "hourly_activity": [
+                {
+                  "hour": 0,
+                  "detections": 0
+                },
+                {
+                  "hour": 1,
+                  "detections": 0
+                },
+                {
+                  "hour": 2,
+                  "detections": 0
+                },
+                {
+                  "hour": 3,
+                  "detections": 0
+                },
+                {
+                  "hour": 4,
+                  "detections": 0
+                },
+                {
+                  "hour": 5,
+                  "detections": 0
+                },
+                {
+                  "hour": 6,
+                  "detections": 1
+                },
+                {
+                  "hour": 7,
+                  "detections": 0
+                },
+                {
+                  "hour": 8,
+                  "detections": 0
+                },
+                {
+                  "hour": 9,
+                  "detections": 0
+                },
+                {
+                  "hour": 10,
+                  "detections": 0
+                },
+                {
+                  "hour": 11,
+                  "detections": 0
+                },
+                {
+                  "hour": 12,
+                  "detections": 2
                 },
                 {
                   "hour": 13,
@@ -19277,16 +20002,16 @@
               "change_percent": null
             },
             {
-              "common_name": "Blue-gray Tanager",
-              "scientific_name": "Thraupis episcopus",
+              "common_name": "Palm Tanager",
+              "scientific_name": "Thraupis palmarum",
               "detections": 1,
               "active_days": 1,
-              "average_confidence": 0.714,
-              "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
+              "average_confidence": 0.934,
+              "photo_url": "https://media.birdweather.com/species/321/PalmTanager-standard-cbade2e4973d8cb57c4014568207591d.jpg",
               "photo_urls": [
-                "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
-                "https://media.birdweather.com/species/451/Blue-grayTanager-png200-be5418cb49793536e5c09e1af73aefe1.png",
-                "https://media.birdweather.com/species/451/Blue-grayTanager-thumbnail-dc3af9565dbd849047cf157316f7ef59.jpg"
+                "https://media.birdweather.com/species/321/PalmTanager-standard-cbade2e4973d8cb57c4014568207591d.jpg",
+                "https://media.birdweather.com/species/321/PalmTanager-png200-100c123f8e9a99aad801e3e79a865873.png",
+                "https://media.birdweather.com/species/321/PalmTanager-thumbnail-66ffacacc3b9c5f5dad0cf97c949e40f.jpg"
               ],
               "hourly_activity": [
                 {
@@ -19315,7 +20040,7 @@
                 },
                 {
                   "hour": 6,
-                  "detections": 1
+                  "detections": 0
                 },
                 {
                   "hour": 7,
@@ -19339,7 +20064,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 0
+                  "detections": 1
                 },
                 {
                   "hour": 13,
@@ -19617,9 +20342,17 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 68,
+              "detections": 177,
               "active_days": 1,
-              "average_confidence": 0.866,
+              "average_confidence": 0.852,
+              "first_seen_date": "2026-08-12"
+            },
+            {
+              "common_name": "Cinnamon-bellied Saltator",
+              "scientific_name": "Saltator grandis",
+              "detections": 5,
+              "active_days": 1,
+              "average_confidence": 0.861,
               "first_seen_date": "2026-08-12"
             },
             {
@@ -19629,6 +20362,14 @@
               "active_days": 1,
               "average_confidence": 0.885,
               "first_seen_date": "2026-08-12"
+            },
+            {
+              "common_name": "Blue-gray Tanager",
+              "scientific_name": "Thraupis episcopus",
+              "detections": 3,
+              "active_days": 1,
+              "average_confidence": 0.847,
+              "first_seen_date": "2026-08-13"
             },
             {
               "common_name": "White-winged Dove",
@@ -19647,12 +20388,12 @@
               "first_seen_date": "2026-08-23"
             },
             {
-              "common_name": "Blue-gray Tanager",
-              "scientific_name": "Thraupis episcopus",
+              "common_name": "Palm Tanager",
+              "scientific_name": "Thraupis palmarum",
               "detections": 1,
               "active_days": 1,
-              "average_confidence": 0.714,
-              "first_seen_date": "2026-08-13"
+              "average_confidence": 0.934,
+              "first_seen_date": "2026-08-12"
             },
             {
               "common_name": "Rufous-tailed Hummingbird",
@@ -19676,10 +20417,10 @@
           "label": "Last 30 days",
           "start_date": "2026-10-30",
           "end_date": "2026-11-28",
-          "total_detections": 3787,
+          "total_detections": 3904,
           "species_count": 53,
           "active_days": 10,
-          "average_confidence": 0.879,
+          "average_confidence": 0.878,
           "daily_activity": [
             {
               "date": "2026-10-30",
@@ -19828,8 +20569,8 @@
             },
             {
               "date": "2026-11-28",
-              "detections": 80,
-              "species_count": 7
+              "detections": 197,
+              "species_count": 9
             }
           ],
           "hourly_activity": [
@@ -19875,7 +20616,7 @@
             },
             {
               "hour": 8,
-              "detections": 398,
+              "detections": 399,
               "species_count": 18
             },
             {
@@ -19885,32 +20626,32 @@
             },
             {
               "hour": 10,
-              "detections": 116,
+              "detections": 122,
               "species_count": 16
             },
             {
               "hour": 11,
-              "detections": 72,
-              "species_count": 9
+              "detections": 78,
+              "species_count": 10
             },
             {
               "hour": 12,
-              "detections": 190,
-              "species_count": 9
+              "detections": 196,
+              "species_count": 10
             },
             {
               "hour": 13,
-              "detections": 65,
+              "detections": 67,
               "species_count": 8
             },
             {
               "hour": 14,
-              "detections": 84,
+              "detections": 145,
               "species_count": 12
             },
             {
               "hour": 15,
-              "detections": 126,
+              "detections": 161,
               "species_count": 9
             },
             {
@@ -19962,7 +20703,7 @@
             "previous_start_date": "2026-09-30",
             "previous_end_date": "2026-10-29",
             "previous_detections": 16478,
-            "detection_change_percent": -77.0,
+            "detection_change_percent": -76.3,
             "previous_species_count": 83,
             "species_change": -30
           },
@@ -20161,9 +20902,9 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2668,
+              "detections": 2777,
               "active_days": 10,
-              "average_confidence": 0.868,
+              "average_confidence": 0.867,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -20205,7 +20946,7 @@
                 },
                 {
                   "hour": 8,
-                  "detections": 330
+                  "detections": 331
                 },
                 {
                   "hour": 9,
@@ -20213,27 +20954,27 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 56
+                  "detections": 62
                 },
                 {
                   "hour": 11,
-                  "detections": 53
+                  "detections": 54
                 },
                 {
                   "hour": 12,
-                  "detections": 140
+                  "detections": 143
                 },
                 {
                   "hour": 13,
-                  "detections": 40
+                  "detections": 42
                 },
                 {
                   "hour": 14,
-                  "detections": 56
+                  "detections": 117
                 },
                 {
                   "hour": 15,
-                  "detections": 93
+                  "detections": 128
                 },
                 {
                   "hour": 16,
@@ -20268,7 +21009,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -72.3
+              "change_percent": -71.1
             },
             {
               "common_name": "Bats",
@@ -20609,9 +21350,9 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 78,
+              "detections": 80,
               "active_days": 9,
-              "average_confidence": 0.833,
+              "average_confidence": 0.835,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -20669,7 +21410,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 0
+                  "detections": 2
                 },
                 {
                   "hour": 13,
@@ -20716,7 +21457,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -50.9
+              "change_percent": -49.7
             },
             {
               "common_name": "Tropical Mockingbird",
@@ -21169,9 +21910,9 @@
             {
               "common_name": "Palm Tanager",
               "scientific_name": "Thraupis palmarum",
-              "detections": 22,
-              "active_days": 6,
-              "average_confidence": 0.835,
+              "detections": 23,
+              "active_days": 7,
+              "average_confidence": 0.84,
               "photo_url": "https://media.birdweather.com/species/321/PalmTanager-standard-cbade2e4973d8cb57c4014568207591d.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/321/PalmTanager-standard-cbade2e4973d8cb57c4014568207591d.jpg",
@@ -21229,7 +21970,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 9
+                  "detections": 10
                 },
                 {
                   "hour": 13,
@@ -21276,7 +22017,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -63.3
+              "change_percent": -61.7
             },
             {
               "common_name": "Olive-throated Parakeet",
@@ -21507,9 +22248,9 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2668,
+              "detections": 2777,
               "active_days": 10,
-              "average_confidence": 0.868,
+              "average_confidence": 0.867,
               "first_seen_date": "2026-08-12"
             },
             {
@@ -21539,9 +22280,9 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 78,
+              "detections": 80,
               "active_days": 9,
-              "average_confidence": 0.833,
+              "average_confidence": 0.835,
               "first_seen_date": "2026-08-13"
             },
             {
@@ -21579,9 +22320,9 @@
             {
               "common_name": "Palm Tanager",
               "scientific_name": "Thraupis palmarum",
-              "detections": 22,
-              "active_days": 6,
-              "average_confidence": 0.835,
+              "detections": 23,
+              "active_days": 7,
+              "average_confidence": 0.84,
               "first_seen_date": "2026-08-12"
             },
             {
@@ -21599,6 +22340,14 @@
               "active_days": 7,
               "average_confidence": 0.794,
               "first_seen_date": "2026-08-13"
+            },
+            {
+              "common_name": "Cinnamon-bellied Saltator",
+              "scientific_name": "Saltator grandis",
+              "detections": 12,
+              "active_days": 4,
+              "average_confidence": 0.832,
+              "first_seen_date": "2026-08-12"
             },
             {
               "common_name": "Social Flycatcher",
@@ -21639,14 +22388,6 @@
               "active_days": 4,
               "average_confidence": 0.844,
               "first_seen_date": "2026-08-21"
-            },
-            {
-              "common_name": "Cinnamon-bellied Saltator",
-              "scientific_name": "Saltator grandis",
-              "detections": 7,
-              "active_days": 3,
-              "average_confidence": 0.811,
-              "first_seen_date": "2026-08-12"
             },
             {
               "common_name": "Black-headed Saltator",
@@ -21934,7 +22675,7 @@
           "label": "All data",
           "start_date": "2026-08-12",
           "end_date": "2026-11-28",
-          "total_detections": 32599,
+          "total_detections": 32716,
           "species_count": 138,
           "active_days": 88,
           "average_confidence": 0.866,
@@ -22481,8 +23222,8 @@
             },
             {
               "date": "2026-11-28",
-              "detections": 80,
-              "species_count": 7
+              "detections": 197,
+              "species_count": 9
             }
           ],
           "hourly_activity": [
@@ -22528,7 +23269,7 @@
             },
             {
               "hour": 8,
-              "detections": 3494,
+              "detections": 3495,
               "species_count": 50
             },
             {
@@ -22538,32 +23279,32 @@
             },
             {
               "hour": 10,
-              "detections": 1724,
+              "detections": 1730,
               "species_count": 46
             },
             {
               "hour": 11,
-              "detections": 1697,
-              "species_count": 43
+              "detections": 1703,
+              "species_count": 44
             },
             {
               "hour": 12,
-              "detections": 1488,
+              "detections": 1494,
               "species_count": 39
             },
             {
               "hour": 13,
-              "detections": 1828,
+              "detections": 1830,
               "species_count": 40
             },
             {
               "hour": 14,
-              "detections": 1595,
+              "detections": 1656,
               "species_count": 51
             },
             {
               "hour": 15,
-              "detections": 1510,
+              "detections": 1545,
               "species_count": 39
             },
             {
@@ -22624,7 +23365,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 16317,
+              "detections": 16426,
               "first_seen_date": "2026-08-12",
               "average_confidence": 0.871,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -22702,7 +23443,7 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 375,
+              "detections": 377,
               "first_seen_date": "2026-08-13",
               "average_confidence": 0.822,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -22840,7 +23581,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 16317,
+              "detections": 16426,
               "active_days": 88,
               "average_confidence": 0.871,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -22884,7 +23625,7 @@
                 },
                 {
                   "hour": 8,
-                  "detections": 1962
+                  "detections": 1963
                 },
                 {
                   "hour": 9,
@@ -22892,27 +23633,27 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 893
+                  "detections": 899
                 },
                 {
                   "hour": 11,
-                  "detections": 1113
+                  "detections": 1114
                 },
                 {
                   "hour": 12,
-                  "detections": 943
+                  "detections": 946
                 },
                 {
                   "hour": 13,
-                  "detections": 939
+                  "detections": 941
                 },
                 {
                   "hour": 14,
-                  "detections": 875
+                  "detections": 936
                 },
                 {
                   "hour": 15,
-                  "detections": 675
+                  "detections": 710
                 },
                 {
                   "hour": 16,
@@ -23512,7 +24253,7 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 375,
+              "detections": 377,
               "active_days": 65,
               "average_confidence": 0.822,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -23572,7 +24313,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 21
+                  "detections": 23
                 },
                 {
                   "hour": 13,
@@ -24186,7 +24927,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 16317,
+              "detections": 16426,
               "active_days": 88,
               "average_confidence": 0.871,
               "first_seen_date": "2026-08-12"
@@ -24234,7 +24975,7 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 375,
+              "detections": 377,
               "active_days": 65,
               "average_confidence": 0.822,
               "first_seen_date": "2026-08-13"
@@ -24298,16 +25039,16 @@
             {
               "common_name": "Cinnamon-bellied Saltator",
               "scientific_name": "Saltator grandis",
-              "detections": 215,
-              "active_days": 43,
+              "detections": 220,
+              "active_days": 44,
               "average_confidence": 0.84,
               "first_seen_date": "2026-08-12"
             },
             {
               "common_name": "Palm Tanager",
               "scientific_name": "Thraupis palmarum",
-              "detections": 209,
-              "active_days": 59,
+              "detections": 210,
+              "active_days": 60,
               "average_confidence": 0.824,
               "first_seen_date": "2026-08-12"
             },
