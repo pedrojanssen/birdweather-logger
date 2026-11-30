@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generated_date": "2026-11-29",
-  "generated_hour": 13,
+  "generated_hour": 19,
   "timezone": "America/Costa_Rica",
   "latest_observation_date": "2026-11-29",
   "default_period": "7d",
@@ -29,10 +29,10 @@
       "label": "Last 7 days",
       "start_date": "2026-11-23",
       "end_date": "2026-11-29",
-      "total_detections": 141,
-      "species_count": 11,
+      "total_detections": 153,
+      "species_count": 12,
       "active_days": 1,
-      "average_confidence": 0.86,
+      "average_confidence": 0.862,
       "daily_activity": [
         {
           "date": "2026-11-23",
@@ -66,8 +66,8 @@
         },
         {
           "date": "2026-11-29",
-          "detections": 141,
-          "species_count": 11
+          "detections": 153,
+          "species_count": 12
         }
       ],
       "hourly_activity": [
@@ -138,18 +138,18 @@
         },
         {
           "hour": 13,
-          "detections": 0,
-          "species_count": 0
+          "detections": 1,
+          "species_count": 1
         },
         {
           "hour": 14,
-          "detections": 0,
-          "species_count": 0
+          "detections": 10,
+          "species_count": 4
         },
         {
           "hour": 15,
-          "detections": 0,
-          "species_count": 0
+          "detections": 1,
+          "species_count": 1
         },
         {
           "hour": 16,
@@ -202,16 +202,16 @@
         "previous_detections": 0,
         "detection_change_percent": null,
         "previous_species_count": 0,
-        "species_change": 11
+        "species_change": 12
       },
       "new_species_count": 0,
       "new_species": [],
       "review_candidates": [
         {
-          "common_name": "Streaked Flycatcher",
-          "scientific_name": "Myiodynastes maculatus",
+          "common_name": "Summer Tanager",
+          "scientific_name": "Piranga rubra",
           "detections": 1,
-          "average_confidence": 0.768,
+          "average_confidence": 0.784,
           "reason": "Rare in this period"
         },
         {
@@ -229,6 +229,13 @@
           "reason": "Rare in this period"
         },
         {
+          "common_name": "Streaked Flycatcher",
+          "scientific_name": "Myiodynastes maculatus",
+          "detections": 3,
+          "average_confidence": 0.86,
+          "reason": "Rare in this period"
+        },
+        {
           "common_name": "Scarlet-rumped Tanager",
           "scientific_name": "Ramphocelus passerinii",
           "detections": 2,
@@ -240,9 +247,9 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 70,
+          "detections": 75,
           "active_days": 1,
-          "average_confidence": 0.878,
+          "average_confidence": 0.88,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -308,7 +315,7 @@
             },
             {
               "hour": 14,
-              "detections": 0
+              "detections": 5
             },
             {
               "hour": 15,
@@ -576,9 +583,9 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 11,
+          "detections": 13,
           "active_days": 1,
-          "average_confidence": 0.889,
+          "average_confidence": 0.876,
           "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -644,7 +651,119 @@
             },
             {
               "hour": 14,
+              "detections": 2
+            },
+            {
+              "hour": 15,
               "detections": 0
+            },
+            {
+              "hour": 16,
+              "detections": 0
+            },
+            {
+              "hour": 17,
+              "detections": 0
+            },
+            {
+              "hour": 18,
+              "detections": 0
+            },
+            {
+              "hour": 19,
+              "detections": 0
+            },
+            {
+              "hour": 20,
+              "detections": 0
+            },
+            {
+              "hour": 21,
+              "detections": 0
+            },
+            {
+              "hour": 22,
+              "detections": 0
+            },
+            {
+              "hour": 23,
+              "detections": 0
+            }
+          ],
+          "change_percent": null
+        },
+        {
+          "common_name": "Gray-capped Flycatcher",
+          "scientific_name": "Myiozetetes granadensis",
+          "detections": 10,
+          "active_days": 1,
+          "average_confidence": 0.855,
+          "photo_url": "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
+          "photo_urls": [
+            "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
+            "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-png200-19a3941ee81d65d9e3993f47b8a497eb.png",
+            "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-thumbnail-301755d86be051f565dc1667dbf85fc6.jpg"
+          ],
+          "hourly_activity": [
+            {
+              "hour": 0,
+              "detections": 0
+            },
+            {
+              "hour": 1,
+              "detections": 0
+            },
+            {
+              "hour": 2,
+              "detections": 0
+            },
+            {
+              "hour": 3,
+              "detections": 0
+            },
+            {
+              "hour": 4,
+              "detections": 0
+            },
+            {
+              "hour": 5,
+              "detections": 2
+            },
+            {
+              "hour": 6,
+              "detections": 3
+            },
+            {
+              "hour": 7,
+              "detections": 1
+            },
+            {
+              "hour": 8,
+              "detections": 0
+            },
+            {
+              "hour": 9,
+              "detections": 0
+            },
+            {
+              "hour": 10,
+              "detections": 0
+            },
+            {
+              "hour": 11,
+              "detections": 2
+            },
+            {
+              "hour": 12,
+              "detections": 0
+            },
+            {
+              "hour": 13,
+              "detections": 1
+            },
+            {
+              "hour": 14,
+              "detections": 1
             },
             {
               "hour": 15,
@@ -745,118 +864,6 @@
             {
               "hour": 11,
               "detections": 5
-            },
-            {
-              "hour": 12,
-              "detections": 0
-            },
-            {
-              "hour": 13,
-              "detections": 0
-            },
-            {
-              "hour": 14,
-              "detections": 0
-            },
-            {
-              "hour": 15,
-              "detections": 0
-            },
-            {
-              "hour": 16,
-              "detections": 0
-            },
-            {
-              "hour": 17,
-              "detections": 0
-            },
-            {
-              "hour": 18,
-              "detections": 0
-            },
-            {
-              "hour": 19,
-              "detections": 0
-            },
-            {
-              "hour": 20,
-              "detections": 0
-            },
-            {
-              "hour": 21,
-              "detections": 0
-            },
-            {
-              "hour": 22,
-              "detections": 0
-            },
-            {
-              "hour": 23,
-              "detections": 0
-            }
-          ],
-          "change_percent": null
-        },
-        {
-          "common_name": "Gray-capped Flycatcher",
-          "scientific_name": "Myiozetetes granadensis",
-          "detections": 8,
-          "active_days": 1,
-          "average_confidence": 0.845,
-          "photo_url": "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
-          "photo_urls": [
-            "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
-            "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-png200-19a3941ee81d65d9e3993f47b8a497eb.png",
-            "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-thumbnail-301755d86be051f565dc1667dbf85fc6.jpg"
-          ],
-          "hourly_activity": [
-            {
-              "hour": 0,
-              "detections": 0
-            },
-            {
-              "hour": 1,
-              "detections": 0
-            },
-            {
-              "hour": 2,
-              "detections": 0
-            },
-            {
-              "hour": 3,
-              "detections": 0
-            },
-            {
-              "hour": 4,
-              "detections": 0
-            },
-            {
-              "hour": 5,
-              "detections": 2
-            },
-            {
-              "hour": 6,
-              "detections": 3
-            },
-            {
-              "hour": 7,
-              "detections": 1
-            },
-            {
-              "hour": 8,
-              "detections": 0
-            },
-            {
-              "hour": 9,
-              "detections": 0
-            },
-            {
-              "hour": 10,
-              "detections": 0
-            },
-            {
-              "hour": 11,
-              "detections": 2
             },
             {
               "hour": 12,
@@ -1134,6 +1141,118 @@
           "change_percent": null
         },
         {
+          "common_name": "Streaked Flycatcher",
+          "scientific_name": "Myiodynastes maculatus",
+          "detections": 3,
+          "active_days": 1,
+          "average_confidence": 0.86,
+          "photo_url": "https://media.birdweather.com/species/911/StreakedFlycatcher-standard-6e08f3f00504625ba4d00e4d1cb065c3.jpg",
+          "photo_urls": [
+            "https://media.birdweather.com/species/911/StreakedFlycatcher-standard-6e08f3f00504625ba4d00e4d1cb065c3.jpg",
+            "https://media.birdweather.com/species/911/StreakedFlycatcher-png200-6ebfd3b83b3eb79ab57b8b349797682c.png",
+            "https://media.birdweather.com/species/911/StreakedFlycatcher-thumbnail-5a60658d75d4172d62c2298c232f4e7f.jpg"
+          ],
+          "hourly_activity": [
+            {
+              "hour": 0,
+              "detections": 0
+            },
+            {
+              "hour": 1,
+              "detections": 0
+            },
+            {
+              "hour": 2,
+              "detections": 0
+            },
+            {
+              "hour": 3,
+              "detections": 0
+            },
+            {
+              "hour": 4,
+              "detections": 0
+            },
+            {
+              "hour": 5,
+              "detections": 0
+            },
+            {
+              "hour": 6,
+              "detections": 0
+            },
+            {
+              "hour": 7,
+              "detections": 0
+            },
+            {
+              "hour": 8,
+              "detections": 0
+            },
+            {
+              "hour": 9,
+              "detections": 0
+            },
+            {
+              "hour": 10,
+              "detections": 0
+            },
+            {
+              "hour": 11,
+              "detections": 1
+            },
+            {
+              "hour": 12,
+              "detections": 0
+            },
+            {
+              "hour": 13,
+              "detections": 0
+            },
+            {
+              "hour": 14,
+              "detections": 2
+            },
+            {
+              "hour": 15,
+              "detections": 0
+            },
+            {
+              "hour": 16,
+              "detections": 0
+            },
+            {
+              "hour": 17,
+              "detections": 0
+            },
+            {
+              "hour": 18,
+              "detections": 0
+            },
+            {
+              "hour": 19,
+              "detections": 0
+            },
+            {
+              "hour": 20,
+              "detections": 0
+            },
+            {
+              "hour": 21,
+              "detections": 0
+            },
+            {
+              "hour": 22,
+              "detections": 0
+            },
+            {
+              "hour": 23,
+              "detections": 0
+            }
+          ],
+          "change_percent": null
+        },
+        {
           "common_name": "Scarlet-rumped Tanager",
           "scientific_name": "Ramphocelus passerinii",
           "detections": 2,
@@ -1358,16 +1477,16 @@
           "change_percent": null
         },
         {
-          "common_name": "Streaked Flycatcher",
-          "scientific_name": "Myiodynastes maculatus",
+          "common_name": "Summer Tanager",
+          "scientific_name": "Piranga rubra",
           "detections": 1,
           "active_days": 1,
-          "average_confidence": 0.768,
-          "photo_url": "https://media.birdweather.com/species/911/StreakedFlycatcher-standard-6e08f3f00504625ba4d00e4d1cb065c3.jpg",
+          "average_confidence": 0.784,
+          "photo_url": "https://media.birdweather.com/species/787/SummerTanager-standard-36a792694b84d855f2100df31228f337.jpg",
           "photo_urls": [
-            "https://media.birdweather.com/species/911/StreakedFlycatcher-standard-6e08f3f00504625ba4d00e4d1cb065c3.jpg",
-            "https://media.birdweather.com/species/911/StreakedFlycatcher-png200-6ebfd3b83b3eb79ab57b8b349797682c.png",
-            "https://media.birdweather.com/species/911/StreakedFlycatcher-thumbnail-5a60658d75d4172d62c2298c232f4e7f.jpg"
+            "https://media.birdweather.com/species/787/SummerTanager-standard-36a792694b84d855f2100df31228f337.jpg",
+            "https://media.birdweather.com/species/787/SummerTanager-png200-927270a88581d9d7b4298b7e68afb368.png",
+            "https://media.birdweather.com/species/787/SummerTanager-thumbnail-295dfc06fec97f10af4b57d73f0c8145.jpg"
           ],
           "hourly_activity": [
             {
@@ -1416,7 +1535,7 @@
             },
             {
               "hour": 11,
-              "detections": 1
+              "detections": 0
             },
             {
               "hour": 12,
@@ -1432,7 +1551,7 @@
             },
             {
               "hour": 15,
-              "detections": 0
+              "detections": 1
             },
             {
               "hour": 16,
@@ -1474,9 +1593,9 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 70,
+          "detections": 75,
           "active_days": 1,
-          "average_confidence": 0.878,
+          "average_confidence": 0.88,
           "first_seen_date": "2026-05-30"
         },
         {
@@ -1498,10 +1617,18 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 11,
+          "detections": 13,
           "active_days": 1,
-          "average_confidence": 0.889,
+          "average_confidence": 0.876,
           "first_seen_date": "2026-05-29"
+        },
+        {
+          "common_name": "Gray-capped Flycatcher",
+          "scientific_name": "Myiozetetes granadensis",
+          "detections": 10,
+          "active_days": 1,
+          "average_confidence": 0.855,
+          "first_seen_date": "2026-08-23"
         },
         {
           "common_name": "White-winged Dove",
@@ -1510,14 +1637,6 @@
           "active_days": 1,
           "average_confidence": 0.832,
           "first_seen_date": "2026-05-28"
-        },
-        {
-          "common_name": "Gray-capped Flycatcher",
-          "scientific_name": "Myiozetetes granadensis",
-          "detections": 8,
-          "active_days": 1,
-          "average_confidence": 0.845,
-          "first_seen_date": "2026-08-23"
         },
         {
           "common_name": "Tropical Kingbird",
@@ -1536,6 +1655,14 @@
           "first_seen_date": "2026-06-02"
         },
         {
+          "common_name": "Streaked Flycatcher",
+          "scientific_name": "Myiodynastes maculatus",
+          "detections": 3,
+          "active_days": 1,
+          "average_confidence": 0.86,
+          "first_seen_date": "2026-09-04"
+        },
+        {
           "common_name": "Scarlet-rumped Tanager",
           "scientific_name": "Ramphocelus passerinii",
           "detections": 2,
@@ -1552,12 +1679,12 @@
           "first_seen_date": "2026-08-13"
         },
         {
-          "common_name": "Streaked Flycatcher",
-          "scientific_name": "Myiodynastes maculatus",
+          "common_name": "Summer Tanager",
+          "scientific_name": "Piranga rubra",
           "detections": 1,
           "active_days": 1,
-          "average_confidence": 0.768,
-          "first_seen_date": "2026-09-04"
+          "average_confidence": 0.784,
+          "first_seen_date": "2026-08-13"
         }
       ]
     },
@@ -1565,8 +1692,8 @@
       "label": "Last 30 days",
       "start_date": "2026-10-31",
       "end_date": "2026-11-29",
-      "total_detections": 3581,
-      "species_count": 51,
+      "total_detections": 3593,
+      "species_count": 52,
       "active_days": 9,
       "average_confidence": 0.879,
       "daily_activity": [
@@ -1717,8 +1844,8 @@
         },
         {
           "date": "2026-11-29",
-          "detections": 141,
-          "species_count": 11
+          "detections": 153,
+          "species_count": 12
         }
       ],
       "hourly_activity": [
@@ -1789,18 +1916,18 @@
         },
         {
           "hour": 13,
-          "detections": 62,
+          "detections": 63,
           "species_count": 8
         },
         {
           "hour": 14,
-          "detections": 79,
-          "species_count": 12
+          "detections": 89,
+          "species_count": 14
         },
         {
           "hour": 15,
-          "detections": 126,
-          "species_count": 9
+          "detections": 127,
+          "species_count": 10
         },
         {
           "hour": 16,
@@ -1851,9 +1978,9 @@
         "previous_start_date": "2026-10-01",
         "previous_end_date": "2026-10-30",
         "previous_detections": 16549,
-        "detection_change_percent": -78.4,
+        "detection_change_percent": -78.3,
         "previous_species_count": 84,
-        "species_change": -33
+        "species_change": -32
       },
       "new_species_count": 3,
       "new_species": [
@@ -1959,7 +2086,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 2512,
+          "detections": 2517,
           "active_days": 9,
           "average_confidence": 0.868,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -2027,7 +2154,7 @@
             },
             {
               "hour": 14,
-              "detections": 53
+              "detections": 58
             },
             {
               "hour": 15,
@@ -2183,9 +2310,9 @@
         {
           "common_name": "Gray-capped Flycatcher",
           "scientific_name": "Myiozetetes granadensis",
-          "detections": 116,
+          "detections": 118,
           "active_days": 9,
-          "average_confidence": 0.838,
+          "average_confidence": 0.839,
           "photo_url": "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
@@ -2247,11 +2374,11 @@
             },
             {
               "hour": 13,
-              "detections": 12
+              "detections": 13
             },
             {
               "hour": 14,
-              "detections": 4
+              "detections": 5
             },
             {
               "hour": 15,
@@ -2290,7 +2417,7 @@
               "detections": 0
             }
           ],
-          "change_percent": -53.4
+          "change_percent": -52.6
         },
         {
           "common_name": "White-winged Dove",
@@ -2631,9 +2758,9 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 58,
+          "detections": 60,
           "active_days": 8,
-          "average_confidence": 0.875,
+          "average_confidence": 0.873,
           "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -2699,7 +2826,7 @@
             },
             {
               "hour": 14,
-              "detections": 0
+              "detections": 2
             },
             {
               "hour": 15,
@@ -2738,7 +2865,7 @@
               "detections": 0
             }
           ],
-          "change_percent": -65.9
+          "change_percent": -64.7
         },
         {
           "common_name": "Melodious Blackbird",
@@ -3305,7 +3432,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 2512,
+          "detections": 2517,
           "active_days": 9,
           "average_confidence": 0.868,
           "first_seen_date": "2026-05-30"
@@ -3321,9 +3448,9 @@
         {
           "common_name": "Gray-capped Flycatcher",
           "scientific_name": "Myiozetetes granadensis",
-          "detections": 116,
+          "detections": 118,
           "active_days": 9,
-          "average_confidence": 0.838,
+          "average_confidence": 0.839,
           "first_seen_date": "2026-08-23"
         },
         {
@@ -3353,9 +3480,9 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 58,
+          "detections": 60,
           "active_days": 8,
-          "average_confidence": 0.875,
+          "average_confidence": 0.873,
           "first_seen_date": "2026-05-29"
         },
         {
@@ -3423,6 +3550,14 @@
           "first_seen_date": "2026-08-17"
         },
         {
+          "common_name": "Streaked Flycatcher",
+          "scientific_name": "Myiodynastes maculatus",
+          "detections": 8,
+          "active_days": 4,
+          "average_confidence": 0.849,
+          "first_seen_date": "2026-09-04"
+        },
+        {
           "common_name": "Cinnamon-bellied Saltator",
           "scientific_name": "Saltator grandis",
           "detections": 7,
@@ -3445,14 +3580,6 @@
           "active_days": 4,
           "average_confidence": 0.857,
           "first_seen_date": "2026-08-31"
-        },
-        {
-          "common_name": "Streaked Flycatcher",
-          "scientific_name": "Myiodynastes maculatus",
-          "detections": 6,
-          "active_days": 4,
-          "average_confidence": 0.83,
-          "first_seen_date": "2026-09-04"
         },
         {
           "common_name": "Black-headed Saltator",
@@ -3687,6 +3814,14 @@
           "first_seen_date": "2026-10-09"
         },
         {
+          "common_name": "Summer Tanager",
+          "scientific_name": "Piranga rubra",
+          "detections": 1,
+          "active_days": 1,
+          "average_confidence": 0.784,
+          "first_seen_date": "2026-08-13"
+        },
+        {
           "common_name": "Yellow-bellied Sapsucker",
           "scientific_name": "Sphyrapicus varius",
           "detections": 1,
@@ -3716,7 +3851,7 @@
       "label": "All data",
       "start_date": "2025-12-03",
       "end_date": "2026-11-29",
-      "total_detections": 154774,
+      "total_detections": 154786,
       "species_count": 314,
       "active_days": 310,
       "average_confidence": 0.833,
@@ -5528,8 +5663,8 @@
         },
         {
           "date": "2026-11-29",
-          "detections": 141,
-          "species_count": 11
+          "detections": 153,
+          "species_count": 12
         }
       ],
       "hourly_activity": [
@@ -5600,18 +5735,18 @@
         },
         {
           "hour": 13,
-          "detections": 3723,
+          "detections": 3724,
           "species_count": 107
         },
         {
           "hour": 14,
-          "detections": 3445,
-          "species_count": 106
+          "detections": 3455,
+          "species_count": 107
         },
         {
           "hour": 15,
-          "detections": 3214,
-          "species_count": 89
+          "detections": 3215,
+          "species_count": 90
         },
         {
           "hour": 16,
@@ -5697,7 +5832,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 16620,
+          "detections": 16625,
           "first_seen_date": "2026-05-30",
           "average_confidence": 0.871,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -6111,7 +6246,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 16620,
+          "detections": 16625,
           "active_days": 120,
           "average_confidence": 0.871,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -6179,7 +6314,7 @@
             },
             {
               "hour": 14,
-              "detections": 906
+              "detections": 911
             },
             {
               "hour": 15,
@@ -7249,7 +7384,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 16620,
+          "detections": 16625,
           "active_days": 120,
           "average_confidence": 0.871,
           "first_seen_date": "2026-05-30"
@@ -7457,7 +7592,7 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 407,
+          "detections": 409,
           "active_days": 101,
           "average_confidence": 0.827,
           "first_seen_date": "2026-05-29"
@@ -7473,7 +7608,7 @@
         {
           "common_name": "Gray-capped Flycatcher",
           "scientific_name": "Myiozetetes granadensis",
-          "detections": 372,
+          "detections": 374,
           "active_days": 29,
           "average_confidence": 0.839,
           "first_seen_date": "2026-08-23"
@@ -7919,20 +8054,20 @@
           "first_seen_date": "2025-12-10"
         },
         {
+          "common_name": "Streaked Flycatcher",
+          "scientific_name": "Myiodynastes maculatus",
+          "detections": 62,
+          "active_days": 22,
+          "average_confidence": 0.822,
+          "first_seen_date": "2026-09-04"
+        },
+        {
           "common_name": "Graylag Goose",
           "scientific_name": "Anser anser",
           "detections": 60,
           "active_days": 25,
           "average_confidence": 0.837,
           "first_seen_date": "2026-01-21"
-        },
-        {
-          "common_name": "Streaked Flycatcher",
-          "scientific_name": "Myiodynastes maculatus",
-          "detections": 60,
-          "active_days": 22,
-          "average_confidence": 0.82,
-          "first_seen_date": "2026-09-04"
         },
         {
           "common_name": "Common Firecrest",
@@ -8199,6 +8334,14 @@
           "first_seen_date": "2025-12-05"
         },
         {
+          "common_name": "Summer Tanager",
+          "scientific_name": "Piranga rubra",
+          "detections": 23,
+          "active_days": 21,
+          "average_confidence": 0.805,
+          "first_seen_date": "2026-08-13"
+        },
+        {
           "common_name": "Eurasian Jay",
           "scientific_name": "Garrulus glandarius",
           "detections": 22,
@@ -8213,14 +8356,6 @@
           "active_days": 17,
           "average_confidence": 0.721,
           "first_seen_date": "2025-12-15"
-        },
-        {
-          "common_name": "Summer Tanager",
-          "scientific_name": "Piranga rubra",
-          "detections": 22,
-          "active_days": 20,
-          "average_confidence": 0.806,
-          "first_seen_date": "2026-08-13"
         },
         {
           "common_name": "Wood Lark",
@@ -9757,10 +9892,10 @@
           "label": "Last 7 days",
           "start_date": "2026-11-23",
           "end_date": "2026-11-29",
-          "total_detections": 141,
-          "species_count": 11,
+          "total_detections": 153,
+          "species_count": 12,
           "active_days": 1,
-          "average_confidence": 0.86,
+          "average_confidence": 0.862,
           "daily_activity": [
             {
               "date": "2026-11-23",
@@ -9794,8 +9929,8 @@
             },
             {
               "date": "2026-11-29",
-              "detections": 141,
-              "species_count": 11
+              "detections": 153,
+              "species_count": 12
             }
           ],
           "hourly_activity": [
@@ -9866,18 +10001,18 @@
             },
             {
               "hour": 13,
-              "detections": 0,
-              "species_count": 0
+              "detections": 1,
+              "species_count": 1
             },
             {
               "hour": 14,
-              "detections": 0,
-              "species_count": 0
+              "detections": 10,
+              "species_count": 4
             },
             {
               "hour": 15,
-              "detections": 0,
-              "species_count": 0
+              "detections": 1,
+              "species_count": 1
             },
             {
               "hour": 16,
@@ -9930,16 +10065,16 @@
             "previous_detections": 0,
             "detection_change_percent": null,
             "previous_species_count": 0,
-            "species_change": 11
+            "species_change": 12
           },
           "new_species_count": 0,
           "new_species": [],
           "review_candidates": [
             {
-              "common_name": "Streaked Flycatcher",
-              "scientific_name": "Myiodynastes maculatus",
+              "common_name": "Summer Tanager",
+              "scientific_name": "Piranga rubra",
               "detections": 1,
-              "average_confidence": 0.768,
+              "average_confidence": 0.784,
               "reason": "Rare in this period"
             },
             {
@@ -9957,6 +10092,13 @@
               "reason": "Rare in this period"
             },
             {
+              "common_name": "Streaked Flycatcher",
+              "scientific_name": "Myiodynastes maculatus",
+              "detections": 3,
+              "average_confidence": 0.86,
+              "reason": "Rare in this period"
+            },
+            {
               "common_name": "Scarlet-rumped Tanager",
               "scientific_name": "Ramphocelus passerinii",
               "detections": 2,
@@ -9968,9 +10110,9 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 70,
+              "detections": 75,
               "active_days": 1,
-              "average_confidence": 0.878,
+              "average_confidence": 0.88,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -10036,7 +10178,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 0
+                  "detections": 5
                 },
                 {
                   "hour": 15,
@@ -10304,9 +10446,9 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 11,
+              "detections": 13,
               "active_days": 1,
-              "average_confidence": 0.889,
+              "average_confidence": 0.876,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -10372,7 +10514,119 @@
                 },
                 {
                   "hour": 14,
+                  "detections": 2
+                },
+                {
+                  "hour": 15,
                   "detections": 0
+                },
+                {
+                  "hour": 16,
+                  "detections": 0
+                },
+                {
+                  "hour": 17,
+                  "detections": 0
+                },
+                {
+                  "hour": 18,
+                  "detections": 0
+                },
+                {
+                  "hour": 19,
+                  "detections": 0
+                },
+                {
+                  "hour": 20,
+                  "detections": 0
+                },
+                {
+                  "hour": 21,
+                  "detections": 0
+                },
+                {
+                  "hour": 22,
+                  "detections": 0
+                },
+                {
+                  "hour": 23,
+                  "detections": 0
+                }
+              ],
+              "change_percent": null
+            },
+            {
+              "common_name": "Gray-capped Flycatcher",
+              "scientific_name": "Myiozetetes granadensis",
+              "detections": 10,
+              "active_days": 1,
+              "average_confidence": 0.855,
+              "photo_url": "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
+                "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-png200-19a3941ee81d65d9e3993f47b8a497eb.png",
+                "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-thumbnail-301755d86be051f565dc1667dbf85fc6.jpg"
+              ],
+              "hourly_activity": [
+                {
+                  "hour": 0,
+                  "detections": 0
+                },
+                {
+                  "hour": 1,
+                  "detections": 0
+                },
+                {
+                  "hour": 2,
+                  "detections": 0
+                },
+                {
+                  "hour": 3,
+                  "detections": 0
+                },
+                {
+                  "hour": 4,
+                  "detections": 0
+                },
+                {
+                  "hour": 5,
+                  "detections": 2
+                },
+                {
+                  "hour": 6,
+                  "detections": 3
+                },
+                {
+                  "hour": 7,
+                  "detections": 1
+                },
+                {
+                  "hour": 8,
+                  "detections": 0
+                },
+                {
+                  "hour": 9,
+                  "detections": 0
+                },
+                {
+                  "hour": 10,
+                  "detections": 0
+                },
+                {
+                  "hour": 11,
+                  "detections": 2
+                },
+                {
+                  "hour": 12,
+                  "detections": 0
+                },
+                {
+                  "hour": 13,
+                  "detections": 1
+                },
+                {
+                  "hour": 14,
+                  "detections": 1
                 },
                 {
                   "hour": 15,
@@ -10473,118 +10727,6 @@
                 {
                   "hour": 11,
                   "detections": 5
-                },
-                {
-                  "hour": 12,
-                  "detections": 0
-                },
-                {
-                  "hour": 13,
-                  "detections": 0
-                },
-                {
-                  "hour": 14,
-                  "detections": 0
-                },
-                {
-                  "hour": 15,
-                  "detections": 0
-                },
-                {
-                  "hour": 16,
-                  "detections": 0
-                },
-                {
-                  "hour": 17,
-                  "detections": 0
-                },
-                {
-                  "hour": 18,
-                  "detections": 0
-                },
-                {
-                  "hour": 19,
-                  "detections": 0
-                },
-                {
-                  "hour": 20,
-                  "detections": 0
-                },
-                {
-                  "hour": 21,
-                  "detections": 0
-                },
-                {
-                  "hour": 22,
-                  "detections": 0
-                },
-                {
-                  "hour": 23,
-                  "detections": 0
-                }
-              ],
-              "change_percent": null
-            },
-            {
-              "common_name": "Gray-capped Flycatcher",
-              "scientific_name": "Myiozetetes granadensis",
-              "detections": 8,
-              "active_days": 1,
-              "average_confidence": 0.845,
-              "photo_url": "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
-              "photo_urls": [
-                "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
-                "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-png200-19a3941ee81d65d9e3993f47b8a497eb.png",
-                "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-thumbnail-301755d86be051f565dc1667dbf85fc6.jpg"
-              ],
-              "hourly_activity": [
-                {
-                  "hour": 0,
-                  "detections": 0
-                },
-                {
-                  "hour": 1,
-                  "detections": 0
-                },
-                {
-                  "hour": 2,
-                  "detections": 0
-                },
-                {
-                  "hour": 3,
-                  "detections": 0
-                },
-                {
-                  "hour": 4,
-                  "detections": 0
-                },
-                {
-                  "hour": 5,
-                  "detections": 2
-                },
-                {
-                  "hour": 6,
-                  "detections": 3
-                },
-                {
-                  "hour": 7,
-                  "detections": 1
-                },
-                {
-                  "hour": 8,
-                  "detections": 0
-                },
-                {
-                  "hour": 9,
-                  "detections": 0
-                },
-                {
-                  "hour": 10,
-                  "detections": 0
-                },
-                {
-                  "hour": 11,
-                  "detections": 2
                 },
                 {
                   "hour": 12,
@@ -10862,6 +11004,118 @@
               "change_percent": null
             },
             {
+              "common_name": "Streaked Flycatcher",
+              "scientific_name": "Myiodynastes maculatus",
+              "detections": 3,
+              "active_days": 1,
+              "average_confidence": 0.86,
+              "photo_url": "https://media.birdweather.com/species/911/StreakedFlycatcher-standard-6e08f3f00504625ba4d00e4d1cb065c3.jpg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/911/StreakedFlycatcher-standard-6e08f3f00504625ba4d00e4d1cb065c3.jpg",
+                "https://media.birdweather.com/species/911/StreakedFlycatcher-png200-6ebfd3b83b3eb79ab57b8b349797682c.png",
+                "https://media.birdweather.com/species/911/StreakedFlycatcher-thumbnail-5a60658d75d4172d62c2298c232f4e7f.jpg"
+              ],
+              "hourly_activity": [
+                {
+                  "hour": 0,
+                  "detections": 0
+                },
+                {
+                  "hour": 1,
+                  "detections": 0
+                },
+                {
+                  "hour": 2,
+                  "detections": 0
+                },
+                {
+                  "hour": 3,
+                  "detections": 0
+                },
+                {
+                  "hour": 4,
+                  "detections": 0
+                },
+                {
+                  "hour": 5,
+                  "detections": 0
+                },
+                {
+                  "hour": 6,
+                  "detections": 0
+                },
+                {
+                  "hour": 7,
+                  "detections": 0
+                },
+                {
+                  "hour": 8,
+                  "detections": 0
+                },
+                {
+                  "hour": 9,
+                  "detections": 0
+                },
+                {
+                  "hour": 10,
+                  "detections": 0
+                },
+                {
+                  "hour": 11,
+                  "detections": 1
+                },
+                {
+                  "hour": 12,
+                  "detections": 0
+                },
+                {
+                  "hour": 13,
+                  "detections": 0
+                },
+                {
+                  "hour": 14,
+                  "detections": 2
+                },
+                {
+                  "hour": 15,
+                  "detections": 0
+                },
+                {
+                  "hour": 16,
+                  "detections": 0
+                },
+                {
+                  "hour": 17,
+                  "detections": 0
+                },
+                {
+                  "hour": 18,
+                  "detections": 0
+                },
+                {
+                  "hour": 19,
+                  "detections": 0
+                },
+                {
+                  "hour": 20,
+                  "detections": 0
+                },
+                {
+                  "hour": 21,
+                  "detections": 0
+                },
+                {
+                  "hour": 22,
+                  "detections": 0
+                },
+                {
+                  "hour": 23,
+                  "detections": 0
+                }
+              ],
+              "change_percent": null
+            },
+            {
               "common_name": "Scarlet-rumped Tanager",
               "scientific_name": "Ramphocelus passerinii",
               "detections": 2,
@@ -11086,16 +11340,16 @@
               "change_percent": null
             },
             {
-              "common_name": "Streaked Flycatcher",
-              "scientific_name": "Myiodynastes maculatus",
+              "common_name": "Summer Tanager",
+              "scientific_name": "Piranga rubra",
               "detections": 1,
               "active_days": 1,
-              "average_confidence": 0.768,
-              "photo_url": "https://media.birdweather.com/species/911/StreakedFlycatcher-standard-6e08f3f00504625ba4d00e4d1cb065c3.jpg",
+              "average_confidence": 0.784,
+              "photo_url": "https://media.birdweather.com/species/787/SummerTanager-standard-36a792694b84d855f2100df31228f337.jpg",
               "photo_urls": [
-                "https://media.birdweather.com/species/911/StreakedFlycatcher-standard-6e08f3f00504625ba4d00e4d1cb065c3.jpg",
-                "https://media.birdweather.com/species/911/StreakedFlycatcher-png200-6ebfd3b83b3eb79ab57b8b349797682c.png",
-                "https://media.birdweather.com/species/911/StreakedFlycatcher-thumbnail-5a60658d75d4172d62c2298c232f4e7f.jpg"
+                "https://media.birdweather.com/species/787/SummerTanager-standard-36a792694b84d855f2100df31228f337.jpg",
+                "https://media.birdweather.com/species/787/SummerTanager-png200-927270a88581d9d7b4298b7e68afb368.png",
+                "https://media.birdweather.com/species/787/SummerTanager-thumbnail-295dfc06fec97f10af4b57d73f0c8145.jpg"
               ],
               "hourly_activity": [
                 {
@@ -11144,7 +11398,7 @@
                 },
                 {
                   "hour": 11,
-                  "detections": 1
+                  "detections": 0
                 },
                 {
                   "hour": 12,
@@ -11160,7 +11414,7 @@
                 },
                 {
                   "hour": 15,
-                  "detections": 0
+                  "detections": 1
                 },
                 {
                   "hour": 16,
@@ -11202,9 +11456,9 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 70,
+              "detections": 75,
               "active_days": 1,
-              "average_confidence": 0.878,
+              "average_confidence": 0.88,
               "first_seen_date": "2026-05-30"
             },
             {
@@ -11226,10 +11480,18 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 11,
+              "detections": 13,
               "active_days": 1,
-              "average_confidence": 0.889,
+              "average_confidence": 0.876,
               "first_seen_date": "2026-05-29"
+            },
+            {
+              "common_name": "Gray-capped Flycatcher",
+              "scientific_name": "Myiozetetes granadensis",
+              "detections": 10,
+              "active_days": 1,
+              "average_confidence": 0.855,
+              "first_seen_date": "2026-08-23"
             },
             {
               "common_name": "White-winged Dove",
@@ -11238,14 +11500,6 @@
               "active_days": 1,
               "average_confidence": 0.832,
               "first_seen_date": "2026-05-28"
-            },
-            {
-              "common_name": "Gray-capped Flycatcher",
-              "scientific_name": "Myiozetetes granadensis",
-              "detections": 8,
-              "active_days": 1,
-              "average_confidence": 0.845,
-              "first_seen_date": "2026-08-23"
             },
             {
               "common_name": "Tropical Kingbird",
@@ -11264,6 +11518,14 @@
               "first_seen_date": "2026-06-02"
             },
             {
+              "common_name": "Streaked Flycatcher",
+              "scientific_name": "Myiodynastes maculatus",
+              "detections": 3,
+              "active_days": 1,
+              "average_confidence": 0.86,
+              "first_seen_date": "2026-09-04"
+            },
+            {
               "common_name": "Scarlet-rumped Tanager",
               "scientific_name": "Ramphocelus passerinii",
               "detections": 2,
@@ -11280,12 +11542,12 @@
               "first_seen_date": "2026-08-13"
             },
             {
-              "common_name": "Streaked Flycatcher",
-              "scientific_name": "Myiodynastes maculatus",
+              "common_name": "Summer Tanager",
+              "scientific_name": "Piranga rubra",
               "detections": 1,
               "active_days": 1,
-              "average_confidence": 0.768,
-              "first_seen_date": "2026-09-04"
+              "average_confidence": 0.784,
+              "first_seen_date": "2026-08-13"
             }
           ]
         },
@@ -11293,8 +11555,8 @@
           "label": "Last 30 days",
           "start_date": "2026-10-31",
           "end_date": "2026-11-29",
-          "total_detections": 3581,
-          "species_count": 51,
+          "total_detections": 3593,
+          "species_count": 52,
           "active_days": 9,
           "average_confidence": 0.879,
           "daily_activity": [
@@ -11445,8 +11707,8 @@
             },
             {
               "date": "2026-11-29",
-              "detections": 141,
-              "species_count": 11
+              "detections": 153,
+              "species_count": 12
             }
           ],
           "hourly_activity": [
@@ -11517,18 +11779,18 @@
             },
             {
               "hour": 13,
-              "detections": 62,
+              "detections": 63,
               "species_count": 8
             },
             {
               "hour": 14,
-              "detections": 79,
-              "species_count": 12
+              "detections": 89,
+              "species_count": 14
             },
             {
               "hour": 15,
-              "detections": 126,
-              "species_count": 9
+              "detections": 127,
+              "species_count": 10
             },
             {
               "hour": 16,
@@ -11579,9 +11841,9 @@
             "previous_start_date": "2026-10-01",
             "previous_end_date": "2026-10-30",
             "previous_detections": 16549,
-            "detection_change_percent": -78.4,
+            "detection_change_percent": -78.3,
             "previous_species_count": 84,
-            "species_change": -33
+            "species_change": -32
           },
           "new_species_count": 3,
           "new_species": [
@@ -11687,7 +11949,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2512,
+              "detections": 2517,
               "active_days": 9,
               "average_confidence": 0.868,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -11755,7 +12017,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 53
+                  "detections": 58
                 },
                 {
                   "hour": 15,
@@ -11911,9 +12173,9 @@
             {
               "common_name": "Gray-capped Flycatcher",
               "scientific_name": "Myiozetetes granadensis",
-              "detections": 116,
+              "detections": 118,
               "active_days": 9,
-              "average_confidence": 0.838,
+              "average_confidence": 0.839,
               "photo_url": "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
@@ -11975,11 +12237,11 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 12
+                  "detections": 13
                 },
                 {
                   "hour": 14,
-                  "detections": 4
+                  "detections": 5
                 },
                 {
                   "hour": 15,
@@ -12018,7 +12280,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -53.4
+              "change_percent": -52.6
             },
             {
               "common_name": "White-winged Dove",
@@ -12359,9 +12621,9 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 58,
+              "detections": 60,
               "active_days": 8,
-              "average_confidence": 0.875,
+              "average_confidence": 0.873,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -12427,7 +12689,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 0
+                  "detections": 2
                 },
                 {
                   "hour": 15,
@@ -12466,7 +12728,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -65.9
+              "change_percent": -64.7
             },
             {
               "common_name": "Melodious Blackbird",
@@ -13033,7 +13295,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2512,
+              "detections": 2517,
               "active_days": 9,
               "average_confidence": 0.868,
               "first_seen_date": "2026-05-30"
@@ -13049,9 +13311,9 @@
             {
               "common_name": "Gray-capped Flycatcher",
               "scientific_name": "Myiozetetes granadensis",
-              "detections": 116,
+              "detections": 118,
               "active_days": 9,
-              "average_confidence": 0.838,
+              "average_confidence": 0.839,
               "first_seen_date": "2026-08-23"
             },
             {
@@ -13081,9 +13343,9 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 58,
+              "detections": 60,
               "active_days": 8,
-              "average_confidence": 0.875,
+              "average_confidence": 0.873,
               "first_seen_date": "2026-05-29"
             },
             {
@@ -13151,6 +13413,14 @@
               "first_seen_date": "2026-08-17"
             },
             {
+              "common_name": "Streaked Flycatcher",
+              "scientific_name": "Myiodynastes maculatus",
+              "detections": 8,
+              "active_days": 4,
+              "average_confidence": 0.849,
+              "first_seen_date": "2026-09-04"
+            },
+            {
               "common_name": "Cinnamon-bellied Saltator",
               "scientific_name": "Saltator grandis",
               "detections": 7,
@@ -13173,14 +13443,6 @@
               "active_days": 4,
               "average_confidence": 0.857,
               "first_seen_date": "2026-08-31"
-            },
-            {
-              "common_name": "Streaked Flycatcher",
-              "scientific_name": "Myiodynastes maculatus",
-              "detections": 6,
-              "active_days": 4,
-              "average_confidence": 0.83,
-              "first_seen_date": "2026-09-04"
             },
             {
               "common_name": "Black-headed Saltator",
@@ -13415,6 +13677,14 @@
               "first_seen_date": "2026-10-09"
             },
             {
+              "common_name": "Summer Tanager",
+              "scientific_name": "Piranga rubra",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.784,
+              "first_seen_date": "2026-08-13"
+            },
+            {
               "common_name": "Yellow-bellied Sapsucker",
               "scientific_name": "Sphyrapicus varius",
               "detections": 1,
@@ -13444,7 +13714,7 @@
           "label": "All data",
           "start_date": "2025-12-03",
           "end_date": "2026-11-29",
-          "total_detections": 154774,
+          "total_detections": 154786,
           "species_count": 314,
           "active_days": 310,
           "average_confidence": 0.833,
@@ -15256,8 +15526,8 @@
             },
             {
               "date": "2026-11-29",
-              "detections": 141,
-              "species_count": 11
+              "detections": 153,
+              "species_count": 12
             }
           ],
           "hourly_activity": [
@@ -15328,18 +15598,18 @@
             },
             {
               "hour": 13,
-              "detections": 3723,
+              "detections": 3724,
               "species_count": 107
             },
             {
               "hour": 14,
-              "detections": 3445,
-              "species_count": 106
+              "detections": 3455,
+              "species_count": 107
             },
             {
               "hour": 15,
-              "detections": 3214,
-              "species_count": 89
+              "detections": 3215,
+              "species_count": 90
             },
             {
               "hour": 16,
@@ -15425,7 +15695,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 16620,
+              "detections": 16625,
               "first_seen_date": "2026-05-30",
               "average_confidence": 0.871,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -15839,7 +16109,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 16620,
+              "detections": 16625,
               "active_days": 120,
               "average_confidence": 0.871,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -15907,7 +16177,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 906
+                  "detections": 911
                 },
                 {
                   "hour": 15,
@@ -16977,7 +17247,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 16620,
+              "detections": 16625,
               "active_days": 120,
               "average_confidence": 0.871,
               "first_seen_date": "2026-05-30"
@@ -17185,7 +17455,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 407,
+              "detections": 409,
               "active_days": 101,
               "average_confidence": 0.827,
               "first_seen_date": "2026-05-29"
@@ -17201,7 +17471,7 @@
             {
               "common_name": "Gray-capped Flycatcher",
               "scientific_name": "Myiozetetes granadensis",
-              "detections": 372,
+              "detections": 374,
               "active_days": 29,
               "average_confidence": 0.839,
               "first_seen_date": "2026-08-23"
@@ -17647,20 +17917,20 @@
               "first_seen_date": "2025-12-10"
             },
             {
+              "common_name": "Streaked Flycatcher",
+              "scientific_name": "Myiodynastes maculatus",
+              "detections": 62,
+              "active_days": 22,
+              "average_confidence": 0.822,
+              "first_seen_date": "2026-09-04"
+            },
+            {
               "common_name": "Graylag Goose",
               "scientific_name": "Anser anser",
               "detections": 60,
               "active_days": 25,
               "average_confidence": 0.837,
               "first_seen_date": "2026-01-21"
-            },
-            {
-              "common_name": "Streaked Flycatcher",
-              "scientific_name": "Myiodynastes maculatus",
-              "detections": 60,
-              "active_days": 22,
-              "average_confidence": 0.82,
-              "first_seen_date": "2026-09-04"
             },
             {
               "common_name": "Common Firecrest",
@@ -17927,6 +18197,14 @@
               "first_seen_date": "2025-12-05"
             },
             {
+              "common_name": "Summer Tanager",
+              "scientific_name": "Piranga rubra",
+              "detections": 23,
+              "active_days": 21,
+              "average_confidence": 0.805,
+              "first_seen_date": "2026-08-13"
+            },
+            {
               "common_name": "Eurasian Jay",
               "scientific_name": "Garrulus glandarius",
               "detections": 22,
@@ -17941,14 +18219,6 @@
               "active_days": 17,
               "average_confidence": 0.721,
               "first_seen_date": "2025-12-15"
-            },
-            {
-              "common_name": "Summer Tanager",
-              "scientific_name": "Piranga rubra",
-              "detections": 22,
-              "active_days": 20,
-              "average_confidence": 0.806,
-              "first_seen_date": "2026-08-13"
             },
             {
               "common_name": "Wood Lark",
@@ -19485,10 +19755,10 @@
           "label": "Last 7 days",
           "start_date": "2026-11-23",
           "end_date": "2026-11-29",
-          "total_detections": 141,
-          "species_count": 11,
+          "total_detections": 153,
+          "species_count": 12,
           "active_days": 1,
-          "average_confidence": 0.86,
+          "average_confidence": 0.862,
           "daily_activity": [
             {
               "date": "2026-11-23",
@@ -19522,8 +19792,8 @@
             },
             {
               "date": "2026-11-29",
-              "detections": 141,
-              "species_count": 11
+              "detections": 153,
+              "species_count": 12
             }
           ],
           "hourly_activity": [
@@ -19594,18 +19864,18 @@
             },
             {
               "hour": 13,
-              "detections": 0,
-              "species_count": 0
+              "detections": 1,
+              "species_count": 1
             },
             {
               "hour": 14,
-              "detections": 0,
-              "species_count": 0
+              "detections": 10,
+              "species_count": 4
             },
             {
               "hour": 15,
-              "detections": 0,
-              "species_count": 0
+              "detections": 1,
+              "species_count": 1
             },
             {
               "hour": 16,
@@ -19658,16 +19928,16 @@
             "previous_detections": 0,
             "detection_change_percent": null,
             "previous_species_count": 0,
-            "species_change": 11
+            "species_change": 12
           },
           "new_species_count": 0,
           "new_species": [],
           "review_candidates": [
             {
-              "common_name": "Streaked Flycatcher",
-              "scientific_name": "Myiodynastes maculatus",
+              "common_name": "Summer Tanager",
+              "scientific_name": "Piranga rubra",
               "detections": 1,
-              "average_confidence": 0.768,
+              "average_confidence": 0.784,
               "reason": "Rare in this period"
             },
             {
@@ -19685,6 +19955,13 @@
               "reason": "Rare in this period"
             },
             {
+              "common_name": "Streaked Flycatcher",
+              "scientific_name": "Myiodynastes maculatus",
+              "detections": 3,
+              "average_confidence": 0.86,
+              "reason": "Rare in this period"
+            },
+            {
               "common_name": "Scarlet-rumped Tanager",
               "scientific_name": "Ramphocelus passerinii",
               "detections": 2,
@@ -19696,9 +19973,9 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 70,
+              "detections": 75,
               "active_days": 1,
-              "average_confidence": 0.878,
+              "average_confidence": 0.88,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -19764,7 +20041,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 0
+                  "detections": 5
                 },
                 {
                   "hour": 15,
@@ -20032,9 +20309,9 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 11,
+              "detections": 13,
               "active_days": 1,
-              "average_confidence": 0.889,
+              "average_confidence": 0.876,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -20100,7 +20377,119 @@
                 },
                 {
                   "hour": 14,
+                  "detections": 2
+                },
+                {
+                  "hour": 15,
                   "detections": 0
+                },
+                {
+                  "hour": 16,
+                  "detections": 0
+                },
+                {
+                  "hour": 17,
+                  "detections": 0
+                },
+                {
+                  "hour": 18,
+                  "detections": 0
+                },
+                {
+                  "hour": 19,
+                  "detections": 0
+                },
+                {
+                  "hour": 20,
+                  "detections": 0
+                },
+                {
+                  "hour": 21,
+                  "detections": 0
+                },
+                {
+                  "hour": 22,
+                  "detections": 0
+                },
+                {
+                  "hour": 23,
+                  "detections": 0
+                }
+              ],
+              "change_percent": null
+            },
+            {
+              "common_name": "Gray-capped Flycatcher",
+              "scientific_name": "Myiozetetes granadensis",
+              "detections": 10,
+              "active_days": 1,
+              "average_confidence": 0.855,
+              "photo_url": "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
+                "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-png200-19a3941ee81d65d9e3993f47b8a497eb.png",
+                "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-thumbnail-301755d86be051f565dc1667dbf85fc6.jpg"
+              ],
+              "hourly_activity": [
+                {
+                  "hour": 0,
+                  "detections": 0
+                },
+                {
+                  "hour": 1,
+                  "detections": 0
+                },
+                {
+                  "hour": 2,
+                  "detections": 0
+                },
+                {
+                  "hour": 3,
+                  "detections": 0
+                },
+                {
+                  "hour": 4,
+                  "detections": 0
+                },
+                {
+                  "hour": 5,
+                  "detections": 2
+                },
+                {
+                  "hour": 6,
+                  "detections": 3
+                },
+                {
+                  "hour": 7,
+                  "detections": 1
+                },
+                {
+                  "hour": 8,
+                  "detections": 0
+                },
+                {
+                  "hour": 9,
+                  "detections": 0
+                },
+                {
+                  "hour": 10,
+                  "detections": 0
+                },
+                {
+                  "hour": 11,
+                  "detections": 2
+                },
+                {
+                  "hour": 12,
+                  "detections": 0
+                },
+                {
+                  "hour": 13,
+                  "detections": 1
+                },
+                {
+                  "hour": 14,
+                  "detections": 1
                 },
                 {
                   "hour": 15,
@@ -20201,118 +20590,6 @@
                 {
                   "hour": 11,
                   "detections": 5
-                },
-                {
-                  "hour": 12,
-                  "detections": 0
-                },
-                {
-                  "hour": 13,
-                  "detections": 0
-                },
-                {
-                  "hour": 14,
-                  "detections": 0
-                },
-                {
-                  "hour": 15,
-                  "detections": 0
-                },
-                {
-                  "hour": 16,
-                  "detections": 0
-                },
-                {
-                  "hour": 17,
-                  "detections": 0
-                },
-                {
-                  "hour": 18,
-                  "detections": 0
-                },
-                {
-                  "hour": 19,
-                  "detections": 0
-                },
-                {
-                  "hour": 20,
-                  "detections": 0
-                },
-                {
-                  "hour": 21,
-                  "detections": 0
-                },
-                {
-                  "hour": 22,
-                  "detections": 0
-                },
-                {
-                  "hour": 23,
-                  "detections": 0
-                }
-              ],
-              "change_percent": null
-            },
-            {
-              "common_name": "Gray-capped Flycatcher",
-              "scientific_name": "Myiozetetes granadensis",
-              "detections": 8,
-              "active_days": 1,
-              "average_confidence": 0.845,
-              "photo_url": "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
-              "photo_urls": [
-                "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
-                "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-png200-19a3941ee81d65d9e3993f47b8a497eb.png",
-                "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-thumbnail-301755d86be051f565dc1667dbf85fc6.jpg"
-              ],
-              "hourly_activity": [
-                {
-                  "hour": 0,
-                  "detections": 0
-                },
-                {
-                  "hour": 1,
-                  "detections": 0
-                },
-                {
-                  "hour": 2,
-                  "detections": 0
-                },
-                {
-                  "hour": 3,
-                  "detections": 0
-                },
-                {
-                  "hour": 4,
-                  "detections": 0
-                },
-                {
-                  "hour": 5,
-                  "detections": 2
-                },
-                {
-                  "hour": 6,
-                  "detections": 3
-                },
-                {
-                  "hour": 7,
-                  "detections": 1
-                },
-                {
-                  "hour": 8,
-                  "detections": 0
-                },
-                {
-                  "hour": 9,
-                  "detections": 0
-                },
-                {
-                  "hour": 10,
-                  "detections": 0
-                },
-                {
-                  "hour": 11,
-                  "detections": 2
                 },
                 {
                   "hour": 12,
@@ -20590,6 +20867,118 @@
               "change_percent": null
             },
             {
+              "common_name": "Streaked Flycatcher",
+              "scientific_name": "Myiodynastes maculatus",
+              "detections": 3,
+              "active_days": 1,
+              "average_confidence": 0.86,
+              "photo_url": "https://media.birdweather.com/species/911/StreakedFlycatcher-standard-6e08f3f00504625ba4d00e4d1cb065c3.jpg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/911/StreakedFlycatcher-standard-6e08f3f00504625ba4d00e4d1cb065c3.jpg",
+                "https://media.birdweather.com/species/911/StreakedFlycatcher-png200-6ebfd3b83b3eb79ab57b8b349797682c.png",
+                "https://media.birdweather.com/species/911/StreakedFlycatcher-thumbnail-5a60658d75d4172d62c2298c232f4e7f.jpg"
+              ],
+              "hourly_activity": [
+                {
+                  "hour": 0,
+                  "detections": 0
+                },
+                {
+                  "hour": 1,
+                  "detections": 0
+                },
+                {
+                  "hour": 2,
+                  "detections": 0
+                },
+                {
+                  "hour": 3,
+                  "detections": 0
+                },
+                {
+                  "hour": 4,
+                  "detections": 0
+                },
+                {
+                  "hour": 5,
+                  "detections": 0
+                },
+                {
+                  "hour": 6,
+                  "detections": 0
+                },
+                {
+                  "hour": 7,
+                  "detections": 0
+                },
+                {
+                  "hour": 8,
+                  "detections": 0
+                },
+                {
+                  "hour": 9,
+                  "detections": 0
+                },
+                {
+                  "hour": 10,
+                  "detections": 0
+                },
+                {
+                  "hour": 11,
+                  "detections": 1
+                },
+                {
+                  "hour": 12,
+                  "detections": 0
+                },
+                {
+                  "hour": 13,
+                  "detections": 0
+                },
+                {
+                  "hour": 14,
+                  "detections": 2
+                },
+                {
+                  "hour": 15,
+                  "detections": 0
+                },
+                {
+                  "hour": 16,
+                  "detections": 0
+                },
+                {
+                  "hour": 17,
+                  "detections": 0
+                },
+                {
+                  "hour": 18,
+                  "detections": 0
+                },
+                {
+                  "hour": 19,
+                  "detections": 0
+                },
+                {
+                  "hour": 20,
+                  "detections": 0
+                },
+                {
+                  "hour": 21,
+                  "detections": 0
+                },
+                {
+                  "hour": 22,
+                  "detections": 0
+                },
+                {
+                  "hour": 23,
+                  "detections": 0
+                }
+              ],
+              "change_percent": null
+            },
+            {
               "common_name": "Scarlet-rumped Tanager",
               "scientific_name": "Ramphocelus passerinii",
               "detections": 2,
@@ -20814,16 +21203,16 @@
               "change_percent": null
             },
             {
-              "common_name": "Streaked Flycatcher",
-              "scientific_name": "Myiodynastes maculatus",
+              "common_name": "Summer Tanager",
+              "scientific_name": "Piranga rubra",
               "detections": 1,
               "active_days": 1,
-              "average_confidence": 0.768,
-              "photo_url": "https://media.birdweather.com/species/911/StreakedFlycatcher-standard-6e08f3f00504625ba4d00e4d1cb065c3.jpg",
+              "average_confidence": 0.784,
+              "photo_url": "https://media.birdweather.com/species/787/SummerTanager-standard-36a792694b84d855f2100df31228f337.jpg",
               "photo_urls": [
-                "https://media.birdweather.com/species/911/StreakedFlycatcher-standard-6e08f3f00504625ba4d00e4d1cb065c3.jpg",
-                "https://media.birdweather.com/species/911/StreakedFlycatcher-png200-6ebfd3b83b3eb79ab57b8b349797682c.png",
-                "https://media.birdweather.com/species/911/StreakedFlycatcher-thumbnail-5a60658d75d4172d62c2298c232f4e7f.jpg"
+                "https://media.birdweather.com/species/787/SummerTanager-standard-36a792694b84d855f2100df31228f337.jpg",
+                "https://media.birdweather.com/species/787/SummerTanager-png200-927270a88581d9d7b4298b7e68afb368.png",
+                "https://media.birdweather.com/species/787/SummerTanager-thumbnail-295dfc06fec97f10af4b57d73f0c8145.jpg"
               ],
               "hourly_activity": [
                 {
@@ -20872,7 +21261,7 @@
                 },
                 {
                   "hour": 11,
-                  "detections": 1
+                  "detections": 0
                 },
                 {
                   "hour": 12,
@@ -20888,7 +21277,7 @@
                 },
                 {
                   "hour": 15,
-                  "detections": 0
+                  "detections": 1
                 },
                 {
                   "hour": 16,
@@ -20930,9 +21319,9 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 70,
+              "detections": 75,
               "active_days": 1,
-              "average_confidence": 0.878,
+              "average_confidence": 0.88,
               "first_seen_date": "2026-08-12"
             },
             {
@@ -20954,10 +21343,18 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 11,
+              "detections": 13,
               "active_days": 1,
-              "average_confidence": 0.889,
+              "average_confidence": 0.876,
               "first_seen_date": "2026-08-12"
+            },
+            {
+              "common_name": "Gray-capped Flycatcher",
+              "scientific_name": "Myiozetetes granadensis",
+              "detections": 10,
+              "active_days": 1,
+              "average_confidence": 0.855,
+              "first_seen_date": "2026-08-23"
             },
             {
               "common_name": "White-winged Dove",
@@ -20966,14 +21363,6 @@
               "active_days": 1,
               "average_confidence": 0.832,
               "first_seen_date": "2026-08-12"
-            },
-            {
-              "common_name": "Gray-capped Flycatcher",
-              "scientific_name": "Myiozetetes granadensis",
-              "detections": 8,
-              "active_days": 1,
-              "average_confidence": 0.845,
-              "first_seen_date": "2026-08-23"
             },
             {
               "common_name": "Tropical Kingbird",
@@ -20992,6 +21381,14 @@
               "first_seen_date": "2026-08-13"
             },
             {
+              "common_name": "Streaked Flycatcher",
+              "scientific_name": "Myiodynastes maculatus",
+              "detections": 3,
+              "active_days": 1,
+              "average_confidence": 0.86,
+              "first_seen_date": "2026-09-04"
+            },
+            {
               "common_name": "Scarlet-rumped Tanager",
               "scientific_name": "Ramphocelus passerinii",
               "detections": 2,
@@ -21008,12 +21405,12 @@
               "first_seen_date": "2026-08-13"
             },
             {
-              "common_name": "Streaked Flycatcher",
-              "scientific_name": "Myiodynastes maculatus",
+              "common_name": "Summer Tanager",
+              "scientific_name": "Piranga rubra",
               "detections": 1,
               "active_days": 1,
-              "average_confidence": 0.768,
-              "first_seen_date": "2026-09-04"
+              "average_confidence": 0.784,
+              "first_seen_date": "2026-08-13"
             }
           ]
         },
@@ -21021,8 +21418,8 @@
           "label": "Last 30 days",
           "start_date": "2026-10-31",
           "end_date": "2026-11-29",
-          "total_detections": 3581,
-          "species_count": 51,
+          "total_detections": 3593,
+          "species_count": 52,
           "active_days": 9,
           "average_confidence": 0.879,
           "daily_activity": [
@@ -21173,8 +21570,8 @@
             },
             {
               "date": "2026-11-29",
-              "detections": 141,
-              "species_count": 11
+              "detections": 153,
+              "species_count": 12
             }
           ],
           "hourly_activity": [
@@ -21245,18 +21642,18 @@
             },
             {
               "hour": 13,
-              "detections": 62,
+              "detections": 63,
               "species_count": 8
             },
             {
               "hour": 14,
-              "detections": 79,
-              "species_count": 12
+              "detections": 89,
+              "species_count": 14
             },
             {
               "hour": 15,
-              "detections": 126,
-              "species_count": 9
+              "detections": 127,
+              "species_count": 10
             },
             {
               "hour": 16,
@@ -21307,9 +21704,9 @@
             "previous_start_date": "2026-10-01",
             "previous_end_date": "2026-10-30",
             "previous_detections": 16549,
-            "detection_change_percent": -78.4,
+            "detection_change_percent": -78.3,
             "previous_species_count": 84,
-            "species_change": -33
+            "species_change": -32
           },
           "new_species_count": 8,
           "new_species": [
@@ -21480,7 +21877,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2512,
+              "detections": 2517,
               "active_days": 9,
               "average_confidence": 0.868,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -21548,7 +21945,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 53
+                  "detections": 58
                 },
                 {
                   "hour": 15,
@@ -21704,9 +22101,9 @@
             {
               "common_name": "Gray-capped Flycatcher",
               "scientific_name": "Myiozetetes granadensis",
-              "detections": 116,
+              "detections": 118,
               "active_days": 9,
-              "average_confidence": 0.838,
+              "average_confidence": 0.839,
               "photo_url": "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
@@ -21768,11 +22165,11 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 12
+                  "detections": 13
                 },
                 {
                   "hour": 14,
-                  "detections": 4
+                  "detections": 5
                 },
                 {
                   "hour": 15,
@@ -21811,7 +22208,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -53.4
+              "change_percent": -52.6
             },
             {
               "common_name": "White-winged Dove",
@@ -22152,9 +22549,9 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 58,
+              "detections": 60,
               "active_days": 8,
-              "average_confidence": 0.875,
+              "average_confidence": 0.873,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -22220,7 +22617,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 0
+                  "detections": 2
                 },
                 {
                   "hour": 15,
@@ -22259,7 +22656,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -65.9
+              "change_percent": -64.7
             },
             {
               "common_name": "Melodious Blackbird",
@@ -22826,7 +23223,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2512,
+              "detections": 2517,
               "active_days": 9,
               "average_confidence": 0.868,
               "first_seen_date": "2026-08-12"
@@ -22842,9 +23239,9 @@
             {
               "common_name": "Gray-capped Flycatcher",
               "scientific_name": "Myiozetetes granadensis",
-              "detections": 116,
+              "detections": 118,
               "active_days": 9,
-              "average_confidence": 0.838,
+              "average_confidence": 0.839,
               "first_seen_date": "2026-08-23"
             },
             {
@@ -22874,9 +23271,9 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 58,
+              "detections": 60,
               "active_days": 8,
-              "average_confidence": 0.875,
+              "average_confidence": 0.873,
               "first_seen_date": "2026-08-12"
             },
             {
@@ -22944,6 +23341,14 @@
               "first_seen_date": "2026-08-17"
             },
             {
+              "common_name": "Streaked Flycatcher",
+              "scientific_name": "Myiodynastes maculatus",
+              "detections": 8,
+              "active_days": 4,
+              "average_confidence": 0.849,
+              "first_seen_date": "2026-09-04"
+            },
+            {
               "common_name": "Cinnamon-bellied Saltator",
               "scientific_name": "Saltator grandis",
               "detections": 7,
@@ -22966,14 +23371,6 @@
               "active_days": 4,
               "average_confidence": 0.857,
               "first_seen_date": "2026-08-31"
-            },
-            {
-              "common_name": "Streaked Flycatcher",
-              "scientific_name": "Myiodynastes maculatus",
-              "detections": 6,
-              "active_days": 4,
-              "average_confidence": 0.83,
-              "first_seen_date": "2026-09-04"
             },
             {
               "common_name": "Black-headed Saltator",
@@ -23208,6 +23605,14 @@
               "first_seen_date": "2026-10-09"
             },
             {
+              "common_name": "Summer Tanager",
+              "scientific_name": "Piranga rubra",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.784,
+              "first_seen_date": "2026-08-13"
+            },
+            {
               "common_name": "Yellow-bellied Sapsucker",
               "scientific_name": "Sphyrapicus varius",
               "detections": 1,
@@ -23237,7 +23642,7 @@
           "label": "All data",
           "start_date": "2026-08-12",
           "end_date": "2026-11-29",
-          "total_detections": 32660,
+          "total_detections": 32672,
           "species_count": 138,
           "active_days": 88,
           "average_confidence": 0.866,
@@ -23789,8 +24194,8 @@
             },
             {
               "date": "2026-11-29",
-              "detections": 141,
-              "species_count": 11
+              "detections": 153,
+              "species_count": 12
             }
           ],
           "hourly_activity": [
@@ -23861,18 +24266,18 @@
             },
             {
               "hour": 13,
-              "detections": 1828,
+              "detections": 1829,
               "species_count": 40
             },
             {
               "hour": 14,
-              "detections": 1595,
-              "species_count": 51
+              "detections": 1605,
+              "species_count": 52
             },
             {
               "hour": 15,
-              "detections": 1510,
-              "species_count": 39
+              "detections": 1511,
+              "species_count": 40
             },
             {
               "hour": 16,
@@ -23932,7 +24337,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 16319,
+              "detections": 16324,
               "first_seen_date": "2026-08-12",
               "average_confidence": 0.871,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -24023,7 +24428,7 @@
             {
               "common_name": "Gray-capped Flycatcher",
               "scientific_name": "Myiozetetes granadensis",
-              "detections": 372,
+              "detections": 374,
               "first_seen_date": "2026-08-23",
               "average_confidence": 0.839,
               "photo_url": "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
@@ -24049,7 +24454,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 325,
+              "detections": 327,
               "first_seen_date": "2026-08-12",
               "average_confidence": 0.832,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -24148,7 +24553,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 16319,
+              "detections": 16324,
               "active_days": 88,
               "average_confidence": 0.871,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -24216,7 +24621,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 875
+                  "detections": 880
                 },
                 {
                   "hour": 15,
@@ -24932,7 +25337,7 @@
             {
               "common_name": "Gray-capped Flycatcher",
               "scientific_name": "Myiozetetes granadensis",
-              "detections": 372,
+              "detections": 374,
               "active_days": 29,
               "average_confidence": 0.839,
               "photo_url": "https://media.birdweather.com/species/2254/Gray-cappedFlycatcher-standard-2b1d2e6068e69e7cc4d888a3eda49237.jpg",
@@ -24996,11 +25401,11 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 52
+                  "detections": 53
                 },
                 {
                   "hour": 14,
-                  "detections": 5
+                  "detections": 6
                 },
                 {
                   "hour": 15,
@@ -25156,7 +25561,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 325,
+              "detections": 327,
               "active_days": 66,
               "average_confidence": 0.832,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -25224,7 +25629,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 7
+                  "detections": 9
                 },
                 {
                   "hour": 15,
@@ -25494,7 +25899,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 16319,
+              "detections": 16324,
               "active_days": 88,
               "average_confidence": 0.871,
               "first_seen_date": "2026-08-12"
@@ -25550,7 +25955,7 @@
             {
               "common_name": "Gray-capped Flycatcher",
               "scientific_name": "Myiozetetes granadensis",
-              "detections": 372,
+              "detections": 374,
               "active_days": 29,
               "average_confidence": 0.839,
               "first_seen_date": "2026-08-23"
@@ -25566,7 +25971,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 325,
+              "detections": 327,
               "active_days": 66,
               "average_confidence": 0.832,
               "first_seen_date": "2026-08-12"
@@ -25710,9 +26115,9 @@
             {
               "common_name": "Streaked Flycatcher",
               "scientific_name": "Myiodynastes maculatus",
-              "detections": 60,
+              "detections": 62,
               "active_days": 22,
-              "average_confidence": 0.82,
+              "average_confidence": 0.822,
               "first_seen_date": "2026-09-04"
             },
             {
@@ -25774,9 +26179,9 @@
             {
               "common_name": "Summer Tanager",
               "scientific_name": "Piranga rubra",
-              "detections": 22,
-              "active_days": 20,
-              "average_confidence": 0.806,
+              "detections": 23,
+              "active_days": 21,
+              "average_confidence": 0.805,
               "first_seen_date": "2026-08-13"
             },
             {
