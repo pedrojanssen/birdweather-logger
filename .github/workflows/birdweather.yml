@@ -4,8 +4,14 @@ on:
   schedule:
     - cron: "5 1 * * *"
       timezone: "America/Costa_Rica"
-  # Allow manual run from the Actions tab
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/birdweather.yml"
+      - "scripts/archive_detections.py"
+      - "scripts/merge_detection_archive.py"
+      - "scripts/fetch_live_detections.py"
 
 permissions:
   contents: write
@@ -27,49 +33,51 @@ jobs:
           fetch-depth: 0
           ref: main
 
-      - name: Set up R
-        uses: r-lib/actions/setup-r@v2
+      - name: Test archive, dashboard generator and privacy guard
+        run: python3 -m unittest discover -s tests -v
 
-      - name: Install system libraries for curl
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y libcurl4-openssl-dev
-
-      - name: Install R packages
-        run: |
-          Rscript -e 'install.packages(c("httr","jsonlite","dplyr","lubridate","readr","ggplot2"), repos = "https://cloud.r-project.org")'
-
-      - name: Run daily BirdWeather script
+      - name: Backfill missing completed days
+        id: archive
+        continue-on-error: true
         env:
-          BW_API_KEY: ${{ secrets.BW_API_KEY }}
           BW_DEVICE_ID: ${{ secrets.BW_DEVICE_ID }}
+        run: python3 scripts/archive_detections.py
+
+      - name: Commit and push archived days
         run: |
-          Rscript scripts/birdweather_daily.R
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add -- 'data/????-??-??/detections.csv'
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive missing BirdWeather days"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Reconstruct master dataset in temporary storage
+        run: python3 scripts/merge_detection_archive.py --output "${RUNNER_TEMP}/master_detections.csv"
 
       - name: Download BirdNET seasonal probabilities to temporary storage
         run: |
           python3 scripts/fetch_seasonal_probabilities.py \
-            --input data/master_detections.csv \
+            --input "${RUNNER_TEMP}/master_detections.csv" \
             --output "${RUNNER_TEMP}/seasonal-probabilities.json"
 
       - name: Build privacy-limited dashboard JSON
         run: |
           python3 scripts/build_dashboard_json.py \
+            --input "${RUNNER_TEMP}/master_detections.csv" \
             --probabilities-input "${RUNNER_TEMP}/seasonal-probabilities.json"
 
-      - name: Test dashboard generator and privacy guard
+      - name: Publish dashboard
         run: |
-          python3 -m unittest discover -s tests -v
-
-      - name: Commit and push changes
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add data docs/data/dashboard.json
-          if git diff --cached --quiet; then
-            echo "No daily data or dashboard changes to commit"
-            exit 0
+          git add docs/data/dashboard.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update dashboard from daily archive"
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
-          git commit -m "Daily data and dashboard update"
-          git pull --rebase origin main
-          git push origin HEAD:main
+
+      - name: Flag incomplete archive
+        if: steps.archive.outcome == 'failure'
+        run: exit 1

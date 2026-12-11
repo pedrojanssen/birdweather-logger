@@ -45,7 +45,8 @@ JSON-level privacy does not hide existing repository content.
 
 ```bash
 python3 -m unittest discover -s tests -v
-python3 scripts/build_dashboard_json.py
+python3 scripts/merge_detection_archive.py --output /tmp/birdweather-master.csv
+python3 scripts/build_dashboard_json.py --input /tmp/birdweather-master.csv
 python3 -m http.server --directory docs 8000
 ```
 
@@ -60,8 +61,10 @@ Then open `http://localhost:8000`.
   dashboard JSON. The temporary detection rows, station reference and full
   probability response are never published as part of this job.
 - `.github/workflows/birdweather.yml` runs daily at 01:05 Costa Rica time,
-  downloads the previous local day, rebuilds the public JSON, tests it, and
-  commits both data and JSON.
+  fills missing completed local days from 9 November 2026 onward, tests the
+  code, commits individual daily CSVs and rebuilds the public JSON. The existing
+  master CSV is frozen through 8 November 2026; never append to it. Each workflow
+  reconstructs a deduplicated combined CSV in temporary storage, not Git.
 - `.github/workflows/birdweather_weekly_report.yml` runs Mondays after the daily
   update. It installs `libuv1-dev` before the R dependencies so `fs`, `sass`,
   `bslib`, and `rmarkdown` can install successfully, then renders and stores the

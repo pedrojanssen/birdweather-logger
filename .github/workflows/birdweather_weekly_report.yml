@@ -51,8 +51,12 @@ jobs:
             "rmarkdown"
           ), repos="https://cloud.r-project.org")'
 
+      - name: Reconstruct master dataset in temporary storage
+        run: python3 scripts/merge_detection_archive.py --output "${RUNNER_TEMP}/master_detections.csv"
+
       - name: Render weekly PDF report
         run: |
+          export BW_MASTER_CSV="${RUNNER_TEMP}/master_detections.csv"
           Rscript scripts/render_weekly_report.R
 
       - name: Find report filename

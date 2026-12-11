@@ -10,7 +10,7 @@ library(suncalc)
 
 # ---------------- CONFIG ----------------
 
-path_master <- "data/master_detections.csv"
+path_master <- Sys.getenv("BW_MASTER_CSV", unset = "data/master_detections.csv")
 
 tz_local   <- "America/Costa_Rica"
 output_dir <- "output"

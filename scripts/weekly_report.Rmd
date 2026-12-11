@@ -32,6 +32,7 @@ reason  <- NULL
 
 # We try both from repo root and from scripts/ (one level below)
 candidate_paths <- c(
+  Sys.getenv("BW_MASTER_CSV", unset = "data/master_detections.csv"),
   "data/master_detections.csv",
   "../data/master_detections.csv"
 )

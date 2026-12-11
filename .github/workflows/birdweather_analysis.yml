@@ -35,8 +35,12 @@ jobs:
         run: |
           Rscript -e 'install.packages(c("readr","dplyr","lubridate","ggplot2", "suncalc"), repos = "https://cloud.r-project.org")'
 
+      - name: Reconstruct master dataset in temporary storage
+        run: python3 scripts/merge_detection_archive.py --output "${RUNNER_TEMP}/master_detections.csv"
+
       - name: Run 4-weeks analysis script
         run: |
+          export BW_MASTER_CSV="${RUNNER_TEMP}/master_detections.csv"
           Rscript scripts/analyse_last4weeks.R
 
       - name: Commit and push analysis outputs

@@ -12,7 +12,7 @@ import csv
 import json
 import os
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, time as wall_time, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
@@ -85,9 +85,23 @@ def fetch_current_day(
 ) -> list[dict[str, Any]]:
     local_timezone = ZoneInfo(timezone_name)
     now = datetime.now(local_timezone)
-    start = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    return fetch_day(station_token, now.date(), timezone_name, avian_only=True, end=now)
+
+
+def fetch_day(
+    station_token: str,
+    day: date,
+    timezone_name: str = DEFAULT_TIMEZONE,
+    *,
+    avian_only: bool = False,
+    end: datetime | None = None,
+) -> list[dict[str, Any]]:
+    """Download a local calendar day, including all classifications by default."""
+    local_timezone = ZoneInfo(timezone_name)
+    start = datetime.combine(day, wall_time.min, tzinfo=local_timezone)
+    stop = end or (start + timedelta(days=1) - timedelta(microseconds=1))
     from_time = start.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
-    to_time = now.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
+    to_time = stop.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
     endpoint = f"{API_ROOT}/stations/{quote(station_token, safe='')}/detections"
 
     detections: list[dict[str, Any]] = []
@@ -99,15 +113,26 @@ def fetch_current_day(
             "from": from_time,
             "to": to_time,
             "order": "desc",
-            "classification": "avian",
         }
+        if avian_only:
+            query["classification"] = "avian"
         if cursor is not None:
             query["cursor"] = cursor
         payload = request_page(f"{endpoint}?{urlencode(query)}")
-        page = payload.get("detections") or []
+        page = payload.get("detections")
         if not isinstance(page, list):
             raise RuntimeError("BirdWeather API returned an unexpected detections shape")
-        detections.extend(item for item in page if isinstance(item, dict))
+        for item in page:
+            if not isinstance(item, dict) or item.get("id") is None:
+                raise RuntimeError("BirdWeather returned an invalid detection")
+            try:
+                observed = datetime.fromisoformat(str(item["timestamp"]).replace("Z", "+00:00"))
+                if observed.tzinfo is None:
+                    raise ValueError("missing timezone")
+            except (KeyError, ValueError) as error:
+                raise RuntimeError("BirdWeather returned an invalid timestamp") from error
+            if observed.astimezone(local_timezone).date() == day:
+                detections.append(item)
         if len(page) < PAGE_LIMIT:
             break
         last_id = page[-1].get("id") if isinstance(page[-1], dict) else None
