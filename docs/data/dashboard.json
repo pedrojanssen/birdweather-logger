@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generated_date": "2026-12-19",
-  "generated_hour": 12,
+  "generated_hour": 15,
   "timezone": "America/Costa_Rica",
   "latest_observation_date": "2026-12-19",
   "default_period": "7d",
@@ -29,8 +29,8 @@
       "label": "Last 7 days",
       "start_date": "2026-12-13",
       "end_date": "2026-12-19",
-      "total_detections": 4719,
-      "species_count": 41,
+      "total_detections": 4738,
+      "species_count": 42,
       "active_days": 7,
       "average_confidence": 0.886,
       "daily_activity": [
@@ -66,8 +66,8 @@
         },
         {
           "date": "2026-12-19",
-          "detections": 368,
-          "species_count": 13
+          "detections": 387,
+          "species_count": 15
         }
       ],
       "hourly_activity": [
@@ -133,22 +133,22 @@
         },
         {
           "hour": 12,
-          "detections": 264,
-          "species_count": 9
+          "detections": 269,
+          "species_count": 10
         },
         {
           "hour": 13,
-          "detections": 201,
+          "detections": 209,
           "species_count": 5
         },
         {
           "hour": 14,
-          "detections": 389,
-          "species_count": 6
+          "detections": 393,
+          "species_count": 7
         },
         {
           "hour": 15,
-          "detections": 466,
+          "detections": 468,
           "species_count": 9
         },
         {
@@ -200,12 +200,25 @@
         "previous_start_date": "2026-12-06",
         "previous_end_date": "2026-12-12",
         "previous_detections": 4918,
-        "detection_change_percent": -4.0,
+        "detection_change_percent": -3.7,
         "previous_species_count": 40,
-        "species_change": 1
+        "species_change": 2
       },
-      "new_species_count": 1,
+      "new_species_count": 2,
       "new_species": [
+        {
+          "common_name": "Rufous-and-white Wren",
+          "scientific_name": "Thryophilus rufalbus",
+          "detections": 1,
+          "first_seen_date": "2026-12-19",
+          "average_confidence": 0.733,
+          "photo_url": "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-standard-490849b956370e7dda0f154c0117d846.jpg",
+          "photo_urls": [
+            "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-standard-490849b956370e7dda0f154c0117d846.jpg",
+            "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-png200-65864425b29bf08cdbf8d6be75d227e9.png",
+            "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-thumbnail-24c98787697ef80c38ca3f49b342b8cf.jpg"
+          ]
+        },
         {
           "common_name": "Song Wren",
           "scientific_name": "Cyphorhinus phaeocephalus",
@@ -257,6 +270,13 @@
           "reason": "Lower aggregate confidence"
         },
         {
+          "common_name": "Rufous-and-white Wren",
+          "scientific_name": "Thryophilus rufalbus",
+          "detections": 1,
+          "average_confidence": 0.733,
+          "reason": "Lower aggregate confidence"
+        },
+        {
           "common_name": "Streaked Flycatcher",
           "scientific_name": "Myiodynastes maculatus",
           "detections": 4,
@@ -269,20 +289,13 @@
           "detections": 2,
           "average_confidence": 0.758,
           "reason": "Rare in this period"
-        },
-        {
-          "common_name": "Crimson-fronted Parakeet",
-          "scientific_name": "Psittacara finschi",
-          "detections": 1,
-          "average_confidence": 0.767,
-          "reason": "Rare in this period"
         }
       ],
       "top_species": [
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 2252,
+          "detections": 2258,
           "active_days": 7,
           "average_confidence": 0.88,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -346,7 +359,7 @@
             },
             {
               "hour": 13,
-              "detections": 70
+              "detections": 76
             },
             {
               "hour": 14,
@@ -389,14 +402,14 @@
               "detections": 0
             }
           ],
-          "change_percent": -38.1
+          "change_percent": -37.9
         },
         {
           "common_name": "White-winged Dove",
           "scientific_name": "Zenaida asiatica",
-          "detections": 1428,
+          "detections": 1434,
           "active_days": 7,
-          "average_confidence": 0.873,
+          "average_confidence": 0.872,
           "photo_url": "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
@@ -454,11 +467,11 @@
             },
             {
               "hour": 12,
-              "detections": 72
+              "detections": 76
             },
             {
               "hour": 13,
-              "detections": 108
+              "detections": 110
             },
             {
               "hour": 14,
@@ -501,7 +514,7 @@
               "detections": 0
             }
           ],
-          "change_percent": 374.4
+          "change_percent": 376.4
         },
         {
           "common_name": "Bats",
@@ -618,9 +631,9 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 111,
+          "detections": 115,
           "active_days": 7,
-          "average_confidence": 0.827,
+          "average_confidence": 0.828,
           "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -686,11 +699,11 @@
             },
             {
               "hour": 14,
-              "detections": 5
+              "detections": 7
             },
             {
               "hour": 15,
-              "detections": 4
+              "detections": 6
             },
             {
               "hour": 16,
@@ -725,12 +738,12 @@
               "detections": 0
             }
           ],
-          "change_percent": -36.9
+          "change_percent": -34.7
         },
         {
           "common_name": "Clay-colored Thrush",
           "scientific_name": "Turdus grayi",
-          "detections": 96,
+          "detections": 97,
           "active_days": 7,
           "average_confidence": 0.829,
           "photo_url": "https://media.birdweather.com/species/547/Clay-coloredThrush-standard-6bfc97468790235aef16f793d0f164d2.jpg",
@@ -798,7 +811,7 @@
             },
             {
               "hour": 14,
-              "detections": 5
+              "detections": 6
             },
             {
               "hour": 15,
@@ -837,7 +850,7 @@
               "detections": 0
             }
           ],
-          "change_percent": 585.7
+          "change_percent": 592.9
         },
         {
           "common_name": "Black-headed Saltator",
@@ -1628,7 +1641,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 2252,
+          "detections": 2258,
           "active_days": 7,
           "average_confidence": 0.88,
           "first_seen_date": "2026-05-30"
@@ -1636,9 +1649,9 @@
         {
           "common_name": "White-winged Dove",
           "scientific_name": "Zenaida asiatica",
-          "detections": 1428,
+          "detections": 1434,
           "active_days": 7,
-          "average_confidence": 0.873,
+          "average_confidence": 0.872,
           "first_seen_date": "2026-05-28"
         },
         {
@@ -1652,15 +1665,15 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 111,
+          "detections": 115,
           "active_days": 7,
-          "average_confidence": 0.827,
+          "average_confidence": 0.828,
           "first_seen_date": "2026-05-29"
         },
         {
           "common_name": "Clay-colored Thrush",
           "scientific_name": "Turdus grayi",
-          "detections": 96,
+          "detections": 97,
           "active_days": 7,
           "average_confidence": 0.829,
           "first_seen_date": "2026-05-28"
@@ -1740,9 +1753,9 @@
         {
           "common_name": "Tropical Kingbird",
           "scientific_name": "Tyrannus melancholicus",
-          "detections": 8,
-          "active_days": 3,
-          "average_confidence": 0.813,
+          "detections": 9,
+          "active_days": 4,
+          "average_confidence": 0.803,
           "first_seen_date": "2026-05-29"
         },
         {
@@ -1906,6 +1919,14 @@
           "first_seen_date": "2026-05-29"
         },
         {
+          "common_name": "Rufous-and-white Wren",
+          "scientific_name": "Thryophilus rufalbus",
+          "detections": 1,
+          "active_days": 1,
+          "average_confidence": 0.733,
+          "first_seen_date": "2026-12-19"
+        },
+        {
           "common_name": "Scarlet-rumped Tanager",
           "scientific_name": "Ramphocelus passerinii",
           "detections": 1,
@@ -1959,8 +1980,8 @@
       "label": "Last 30 days",
       "start_date": "2026-11-20",
       "end_date": "2026-12-19",
-      "total_detections": 16689,
-      "species_count": 71,
+      "total_detections": 16708,
+      "species_count": 72,
       "active_days": 30,
       "average_confidence": 0.884,
       "daily_activity": [
@@ -2111,8 +2132,8 @@
         },
         {
           "date": "2026-12-19",
-          "detections": 368,
-          "species_count": 13
+          "detections": 387,
+          "species_count": 15
         }
       ],
       "hourly_activity": [
@@ -2178,22 +2199,22 @@
         },
         {
           "hour": 12,
-          "detections": 645,
-          "species_count": 18
+          "detections": 650,
+          "species_count": 19
         },
         {
           "hour": 13,
-          "detections": 850,
+          "detections": 858,
           "species_count": 20
         },
         {
           "hour": 14,
-          "detections": 1368,
+          "detections": 1372,
           "species_count": 24
         },
         {
           "hour": 15,
-          "detections": 1410,
+          "detections": 1412,
           "species_count": 23
         },
         {
@@ -2245,11 +2266,11 @@
         "previous_start_date": "2026-10-21",
         "previous_end_date": "2026-11-19",
         "previous_detections": 13718,
-        "detection_change_percent": 21.7,
+        "detection_change_percent": 21.8,
         "previous_species_count": 76,
-        "species_change": -5
+        "species_change": -4
       },
-      "new_species_count": 4,
+      "new_species_count": 5,
       "new_species": [
         {
           "common_name": "Blue-winged Warbler",
@@ -2262,6 +2283,19 @@
             "https://media.birdweather.com/species/2954/Blue-wingedWarbler-standard-bf3173bcb83b43eaf2a3c46fe01da870.jpg",
             "https://media.birdweather.com/species/2954/Blue-wingedWarbler-png200-4629ccfd30ee4d8f0276673fc36bdb79.png",
             "https://media.birdweather.com/species/2954/Blue-wingedWarbler-thumbnail-da3a50f77360669e75bcff73f2f2c01c.jpg"
+          ]
+        },
+        {
+          "common_name": "Rufous-and-white Wren",
+          "scientific_name": "Thryophilus rufalbus",
+          "detections": 1,
+          "first_seen_date": "2026-12-19",
+          "average_confidence": 0.733,
+          "photo_url": "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-standard-490849b956370e7dda0f154c0117d846.jpg",
+          "photo_urls": [
+            "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-standard-490849b956370e7dda0f154c0117d846.jpg",
+            "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-png200-65864425b29bf08cdbf8d6be75d227e9.png",
+            "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-thumbnail-24c98787697ef80c38ca3f49b342b8cf.jpg"
           ]
         },
         {
@@ -2327,6 +2361,13 @@
           "reason": "Lower aggregate confidence"
         },
         {
+          "common_name": "Rufous-and-white Wren",
+          "scientific_name": "Thryophilus rufalbus",
+          "detections": 1,
+          "average_confidence": 0.733,
+          "reason": "Lower aggregate confidence"
+        },
+        {
           "common_name": "Pale-vented Pigeon",
           "scientific_name": "Patagioenas cayennensis",
           "detections": 2,
@@ -2353,20 +2394,13 @@
           "detections": 1,
           "average_confidence": 0.753,
           "reason": "Rare in this period"
-        },
-        {
-          "common_name": "Three-wattled Bellbird",
-          "scientific_name": "Procnias tricarunculatus",
-          "detections": 1,
-          "average_confidence": 0.767,
-          "reason": "Rare in this period"
         }
       ],
       "top_species": [
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 10044,
+          "detections": 10050,
           "active_days": 30,
           "average_confidence": 0.877,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -2430,7 +2464,7 @@
             },
             {
               "hour": 13,
-              "detections": 478
+              "detections": 484
             },
             {
               "hour": 14,
@@ -2473,12 +2507,12 @@
               "detections": 0
             }
           ],
-          "change_percent": 18.1
+          "change_percent": 18.2
         },
         {
           "common_name": "White-winged Dove",
           "scientific_name": "Zenaida asiatica",
-          "detections": 2055,
+          "detections": 2061,
           "active_days": 27,
           "average_confidence": 0.864,
           "photo_url": "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
@@ -2538,11 +2572,11 @@
             },
             {
               "hour": 12,
-              "detections": 97
+              "detections": 101
             },
             {
               "hour": 13,
-              "detections": 124
+              "detections": 126
             },
             {
               "hour": 14,
@@ -2585,7 +2619,7 @@
               "detections": 0
             }
           ],
-          "change_percent": 9.3
+          "change_percent": 9.6
         },
         {
           "common_name": "Bats",
@@ -2702,7 +2736,7 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 679,
+          "detections": 683,
           "active_days": 29,
           "average_confidence": 0.843,
           "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -2770,11 +2804,11 @@
             },
             {
               "hour": 14,
-              "detections": 41
+              "detections": 43
             },
             {
               "hour": 15,
-              "detections": 40
+              "detections": 42
             },
             {
               "hour": 16,
@@ -2809,7 +2843,7 @@
               "detections": 0
             }
           ],
-          "change_percent": 138.2
+          "change_percent": 139.6
         },
         {
           "common_name": "Blue-gray Tanager",
@@ -3262,9 +3296,9 @@
         {
           "common_name": "Clay-colored Thrush",
           "scientific_name": "Turdus grayi",
-          "detections": 147,
+          "detections": 148,
           "active_days": 16,
-          "average_confidence": 0.822,
+          "average_confidence": 0.823,
           "photo_url": "https://media.birdweather.com/species/547/Clay-coloredThrush-standard-6bfc97468790235aef16f793d0f164d2.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/547/Clay-coloredThrush-standard-6bfc97468790235aef16f793d0f164d2.jpg",
@@ -3330,7 +3364,7 @@
             },
             {
               "hour": 14,
-              "detections": 9
+              "detections": 10
             },
             {
               "hour": 15,
@@ -3369,7 +3403,7 @@
               "detections": 0
             }
           ],
-          "change_percent": 101.4
+          "change_percent": 102.7
         },
         {
           "common_name": "Tropical Mockingbird",
@@ -3712,7 +3746,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 10044,
+          "detections": 10050,
           "active_days": 30,
           "average_confidence": 0.877,
           "first_seen_date": "2026-05-30"
@@ -3720,7 +3754,7 @@
         {
           "common_name": "White-winged Dove",
           "scientific_name": "Zenaida asiatica",
-          "detections": 2055,
+          "detections": 2061,
           "active_days": 27,
           "average_confidence": 0.864,
           "first_seen_date": "2026-05-28"
@@ -3736,7 +3770,7 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 679,
+          "detections": 683,
           "active_days": 29,
           "average_confidence": 0.843,
           "first_seen_date": "2026-05-29"
@@ -3776,9 +3810,9 @@
         {
           "common_name": "Clay-colored Thrush",
           "scientific_name": "Turdus grayi",
-          "detections": 147,
+          "detections": 148,
           "active_days": 16,
-          "average_confidence": 0.822,
+          "average_confidence": 0.823,
           "first_seen_date": "2026-05-28"
         },
         {
@@ -3816,9 +3850,9 @@
         {
           "common_name": "Tropical Kingbird",
           "scientific_name": "Tyrannus melancholicus",
-          "detections": 48,
-          "active_days": 12,
-          "average_confidence": 0.828,
+          "detections": 49,
+          "active_days": 13,
+          "average_confidence": 0.826,
           "first_seen_date": "2026-05-29"
         },
         {
@@ -4222,6 +4256,14 @@
           "first_seen_date": "2026-05-29"
         },
         {
+          "common_name": "Rufous-and-white Wren",
+          "scientific_name": "Thryophilus rufalbus",
+          "detections": 1,
+          "active_days": 1,
+          "average_confidence": 0.733,
+          "first_seen_date": "2026-12-19"
+        },
+        {
           "common_name": "Sharp-shinned Hawk",
           "scientific_name": "Accipiter striatus",
           "detections": 1,
@@ -4283,8 +4325,8 @@
       "label": "All data",
       "start_date": "2025-12-03",
       "end_date": "2026-12-19",
-      "total_detections": 177307,
-      "species_count": 319,
+      "total_detections": 177326,
+      "species_count": 320,
       "active_days": 350,
       "average_confidence": 0.84,
       "daily_activity": [
@@ -6195,8 +6237,8 @@
         },
         {
           "date": "2026-12-19",
-          "detections": 368,
-          "species_count": 13
+          "detections": 387,
+          "species_count": 15
         }
       ],
       "hourly_activity": [
@@ -6262,22 +6304,22 @@
         },
         {
           "hour": 12,
-          "detections": 5140,
-          "species_count": 130
+          "detections": 5145,
+          "species_count": 131
         },
         {
           "hour": 13,
-          "detections": 5201,
+          "detections": 5209,
           "species_count": 114
         },
         {
           "hour": 14,
-          "detections": 5188,
+          "detections": 5192,
           "species_count": 109
         },
         {
           "hour": 15,
-          "detections": 4759,
+          "detections": 4761,
           "species_count": 94
         },
         {
@@ -6333,12 +6375,12 @@
         "previous_species_count": null,
         "species_change": null
       },
-      "new_species_count": 319,
+      "new_species_count": 320,
       "new_species": [
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 30688,
+          "detections": 30694,
           "first_seen_date": "2026-05-30",
           "average_confidence": 0.874,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -6390,7 +6432,7 @@
         {
           "common_name": "White-winged Dove",
           "scientific_name": "Zenaida asiatica",
-          "detections": 11033,
+          "detections": 11039,
           "first_seen_date": "2026-05-28",
           "average_confidence": 0.854,
           "photo_url": "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
@@ -6554,7 +6596,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 30688,
+          "detections": 30694,
           "active_days": 160,
           "average_confidence": 0.874,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -6618,7 +6660,7 @@
             },
             {
               "hour": 13,
-              "detections": 1963
+              "detections": 1969
             },
             {
               "hour": 14,
@@ -7002,7 +7044,7 @@
         {
           "common_name": "White-winged Dove",
           "scientific_name": "Zenaida asiatica",
-          "detections": 11033,
+          "detections": 11039,
           "active_days": 175,
           "average_confidence": 0.854,
           "photo_url": "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
@@ -7062,11 +7104,11 @@
             },
             {
               "hour": 12,
-              "detections": 230
+              "detections": 234
             },
             {
               "hour": 13,
-              "detections": 537
+              "detections": 539
             },
             {
               "hour": 14,
@@ -7900,7 +7942,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 30688,
+          "detections": 30694,
           "active_days": 160,
           "average_confidence": 0.874,
           "first_seen_date": "2026-05-30"
@@ -7932,7 +7974,7 @@
         {
           "common_name": "White-winged Dove",
           "scientific_name": "Zenaida asiatica",
-          "detections": 11033,
+          "detections": 11039,
           "active_days": 175,
           "average_confidence": 0.854,
           "first_seen_date": "2026-05-28"
@@ -8012,7 +8054,7 @@
         {
           "common_name": "Clay-colored Thrush",
           "scientific_name": "Turdus grayi",
-          "detections": 1601,
+          "detections": 1602,
           "active_days": 111,
           "average_confidence": 0.814,
           "first_seen_date": "2026-05-28"
@@ -8036,7 +8078,7 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 1253,
+          "detections": 1257,
           "active_days": 140,
           "average_confidence": 0.837,
           "first_seen_date": "2026-05-29"
@@ -8060,8 +8102,8 @@
         {
           "common_name": "Tropical Kingbird",
           "scientific_name": "Tyrannus melancholicus",
-          "detections": 927,
-          "active_days": 99,
+          "detections": 928,
+          "active_days": 100,
           "average_confidence": 0.852,
           "first_seen_date": "2026-05-29"
         },
@@ -10282,6 +10324,14 @@
           "first_seen_date": "2026-05-31"
         },
         {
+          "common_name": "Rufous-and-white Wren",
+          "scientific_name": "Thryophilus rufalbus",
+          "detections": 1,
+          "active_days": 1,
+          "average_confidence": 0.733,
+          "first_seen_date": "2026-12-19"
+        },
+        {
           "common_name": "Scaly-breasted Hummingbird",
           "scientific_name": "Phaeochroa cuvierii",
           "detections": 1,
@@ -10464,8 +10514,8 @@
           "label": "Last 7 days",
           "start_date": "2026-12-13",
           "end_date": "2026-12-19",
-          "total_detections": 4719,
-          "species_count": 41,
+          "total_detections": 4738,
+          "species_count": 42,
           "active_days": 7,
           "average_confidence": 0.886,
           "daily_activity": [
@@ -10501,8 +10551,8 @@
             },
             {
               "date": "2026-12-19",
-              "detections": 368,
-              "species_count": 13
+              "detections": 387,
+              "species_count": 15
             }
           ],
           "hourly_activity": [
@@ -10568,22 +10618,22 @@
             },
             {
               "hour": 12,
-              "detections": 264,
-              "species_count": 9
+              "detections": 269,
+              "species_count": 10
             },
             {
               "hour": 13,
-              "detections": 201,
+              "detections": 209,
               "species_count": 5
             },
             {
               "hour": 14,
-              "detections": 389,
-              "species_count": 6
+              "detections": 393,
+              "species_count": 7
             },
             {
               "hour": 15,
-              "detections": 466,
+              "detections": 468,
               "species_count": 9
             },
             {
@@ -10635,12 +10685,25 @@
             "previous_start_date": "2026-12-06",
             "previous_end_date": "2026-12-12",
             "previous_detections": 4918,
-            "detection_change_percent": -4.0,
+            "detection_change_percent": -3.7,
             "previous_species_count": 40,
-            "species_change": 1
+            "species_change": 2
           },
-          "new_species_count": 1,
+          "new_species_count": 2,
           "new_species": [
+            {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "first_seen_date": "2026-12-19",
+              "average_confidence": 0.733,
+              "photo_url": "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-standard-490849b956370e7dda0f154c0117d846.jpg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-standard-490849b956370e7dda0f154c0117d846.jpg",
+                "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-png200-65864425b29bf08cdbf8d6be75d227e9.png",
+                "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-thumbnail-24c98787697ef80c38ca3f49b342b8cf.jpg"
+              ]
+            },
             {
               "common_name": "Song Wren",
               "scientific_name": "Cyphorhinus phaeocephalus",
@@ -10692,6 +10755,13 @@
               "reason": "Lower aggregate confidence"
             },
             {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "average_confidence": 0.733,
+              "reason": "Lower aggregate confidence"
+            },
+            {
               "common_name": "Streaked Flycatcher",
               "scientific_name": "Myiodynastes maculatus",
               "detections": 4,
@@ -10704,20 +10774,13 @@
               "detections": 2,
               "average_confidence": 0.758,
               "reason": "Rare in this period"
-            },
-            {
-              "common_name": "Crimson-fronted Parakeet",
-              "scientific_name": "Psittacara finschi",
-              "detections": 1,
-              "average_confidence": 0.767,
-              "reason": "Rare in this period"
             }
           ],
           "top_species": [
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2252,
+              "detections": 2258,
               "active_days": 7,
               "average_confidence": 0.88,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -10781,7 +10844,7 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 70
+                  "detections": 76
                 },
                 {
                   "hour": 14,
@@ -10824,14 +10887,14 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -38.1
+              "change_percent": -37.9
             },
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 1428,
+              "detections": 1434,
               "active_days": 7,
-              "average_confidence": 0.873,
+              "average_confidence": 0.872,
               "photo_url": "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
@@ -10889,11 +10952,11 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 72
+                  "detections": 76
                 },
                 {
                   "hour": 13,
-                  "detections": 108
+                  "detections": 110
                 },
                 {
                   "hour": 14,
@@ -10936,7 +10999,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 374.4
+              "change_percent": 376.4
             },
             {
               "common_name": "Bats",
@@ -11053,9 +11116,9 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 111,
+              "detections": 115,
               "active_days": 7,
-              "average_confidence": 0.827,
+              "average_confidence": 0.828,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -11121,11 +11184,11 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 5
+                  "detections": 7
                 },
                 {
                   "hour": 15,
-                  "detections": 4
+                  "detections": 6
                 },
                 {
                   "hour": 16,
@@ -11160,12 +11223,12 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -36.9
+              "change_percent": -34.7
             },
             {
               "common_name": "Clay-colored Thrush",
               "scientific_name": "Turdus grayi",
-              "detections": 96,
+              "detections": 97,
               "active_days": 7,
               "average_confidence": 0.829,
               "photo_url": "https://media.birdweather.com/species/547/Clay-coloredThrush-standard-6bfc97468790235aef16f793d0f164d2.jpg",
@@ -11233,7 +11296,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 5
+                  "detections": 6
                 },
                 {
                   "hour": 15,
@@ -11272,7 +11335,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 585.7
+              "change_percent": 592.9
             },
             {
               "common_name": "Black-headed Saltator",
@@ -12063,7 +12126,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2252,
+              "detections": 2258,
               "active_days": 7,
               "average_confidence": 0.88,
               "first_seen_date": "2026-05-30"
@@ -12071,9 +12134,9 @@
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 1428,
+              "detections": 1434,
               "active_days": 7,
-              "average_confidence": 0.873,
+              "average_confidence": 0.872,
               "first_seen_date": "2026-05-28"
             },
             {
@@ -12087,15 +12150,15 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 111,
+              "detections": 115,
               "active_days": 7,
-              "average_confidence": 0.827,
+              "average_confidence": 0.828,
               "first_seen_date": "2026-05-29"
             },
             {
               "common_name": "Clay-colored Thrush",
               "scientific_name": "Turdus grayi",
-              "detections": 96,
+              "detections": 97,
               "active_days": 7,
               "average_confidence": 0.829,
               "first_seen_date": "2026-05-28"
@@ -12175,9 +12238,9 @@
             {
               "common_name": "Tropical Kingbird",
               "scientific_name": "Tyrannus melancholicus",
-              "detections": 8,
-              "active_days": 3,
-              "average_confidence": 0.813,
+              "detections": 9,
+              "active_days": 4,
+              "average_confidence": 0.803,
               "first_seen_date": "2026-05-29"
             },
             {
@@ -12341,6 +12404,14 @@
               "first_seen_date": "2026-05-29"
             },
             {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.733,
+              "first_seen_date": "2026-12-19"
+            },
+            {
               "common_name": "Scarlet-rumped Tanager",
               "scientific_name": "Ramphocelus passerinii",
               "detections": 1,
@@ -12394,8 +12465,8 @@
           "label": "Last 30 days",
           "start_date": "2026-11-20",
           "end_date": "2026-12-19",
-          "total_detections": 16689,
-          "species_count": 71,
+          "total_detections": 16708,
+          "species_count": 72,
           "active_days": 30,
           "average_confidence": 0.884,
           "daily_activity": [
@@ -12546,8 +12617,8 @@
             },
             {
               "date": "2026-12-19",
-              "detections": 368,
-              "species_count": 13
+              "detections": 387,
+              "species_count": 15
             }
           ],
           "hourly_activity": [
@@ -12613,22 +12684,22 @@
             },
             {
               "hour": 12,
-              "detections": 645,
-              "species_count": 18
+              "detections": 650,
+              "species_count": 19
             },
             {
               "hour": 13,
-              "detections": 850,
+              "detections": 858,
               "species_count": 20
             },
             {
               "hour": 14,
-              "detections": 1368,
+              "detections": 1372,
               "species_count": 24
             },
             {
               "hour": 15,
-              "detections": 1410,
+              "detections": 1412,
               "species_count": 23
             },
             {
@@ -12680,11 +12751,11 @@
             "previous_start_date": "2026-10-21",
             "previous_end_date": "2026-11-19",
             "previous_detections": 13718,
-            "detection_change_percent": 21.7,
+            "detection_change_percent": 21.8,
             "previous_species_count": 76,
-            "species_change": -5
+            "species_change": -4
           },
-          "new_species_count": 4,
+          "new_species_count": 5,
           "new_species": [
             {
               "common_name": "Blue-winged Warbler",
@@ -12697,6 +12768,19 @@
                 "https://media.birdweather.com/species/2954/Blue-wingedWarbler-standard-bf3173bcb83b43eaf2a3c46fe01da870.jpg",
                 "https://media.birdweather.com/species/2954/Blue-wingedWarbler-png200-4629ccfd30ee4d8f0276673fc36bdb79.png",
                 "https://media.birdweather.com/species/2954/Blue-wingedWarbler-thumbnail-da3a50f77360669e75bcff73f2f2c01c.jpg"
+              ]
+            },
+            {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "first_seen_date": "2026-12-19",
+              "average_confidence": 0.733,
+              "photo_url": "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-standard-490849b956370e7dda0f154c0117d846.jpg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-standard-490849b956370e7dda0f154c0117d846.jpg",
+                "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-png200-65864425b29bf08cdbf8d6be75d227e9.png",
+                "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-thumbnail-24c98787697ef80c38ca3f49b342b8cf.jpg"
               ]
             },
             {
@@ -12762,6 +12846,13 @@
               "reason": "Lower aggregate confidence"
             },
             {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "average_confidence": 0.733,
+              "reason": "Lower aggregate confidence"
+            },
+            {
               "common_name": "Pale-vented Pigeon",
               "scientific_name": "Patagioenas cayennensis",
               "detections": 2,
@@ -12788,20 +12879,13 @@
               "detections": 1,
               "average_confidence": 0.753,
               "reason": "Rare in this period"
-            },
-            {
-              "common_name": "Three-wattled Bellbird",
-              "scientific_name": "Procnias tricarunculatus",
-              "detections": 1,
-              "average_confidence": 0.767,
-              "reason": "Rare in this period"
             }
           ],
           "top_species": [
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 10044,
+              "detections": 10050,
               "active_days": 30,
               "average_confidence": 0.877,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -12865,7 +12949,7 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 478
+                  "detections": 484
                 },
                 {
                   "hour": 14,
@@ -12908,12 +12992,12 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 18.1
+              "change_percent": 18.2
             },
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 2055,
+              "detections": 2061,
               "active_days": 27,
               "average_confidence": 0.864,
               "photo_url": "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
@@ -12973,11 +13057,11 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 97
+                  "detections": 101
                 },
                 {
                   "hour": 13,
-                  "detections": 124
+                  "detections": 126
                 },
                 {
                   "hour": 14,
@@ -13020,7 +13104,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 9.3
+              "change_percent": 9.6
             },
             {
               "common_name": "Bats",
@@ -13137,7 +13221,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 679,
+              "detections": 683,
               "active_days": 29,
               "average_confidence": 0.843,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -13205,11 +13289,11 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 41
+                  "detections": 43
                 },
                 {
                   "hour": 15,
-                  "detections": 40
+                  "detections": 42
                 },
                 {
                   "hour": 16,
@@ -13244,7 +13328,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 138.2
+              "change_percent": 139.6
             },
             {
               "common_name": "Blue-gray Tanager",
@@ -13697,9 +13781,9 @@
             {
               "common_name": "Clay-colored Thrush",
               "scientific_name": "Turdus grayi",
-              "detections": 147,
+              "detections": 148,
               "active_days": 16,
-              "average_confidence": 0.822,
+              "average_confidence": 0.823,
               "photo_url": "https://media.birdweather.com/species/547/Clay-coloredThrush-standard-6bfc97468790235aef16f793d0f164d2.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/547/Clay-coloredThrush-standard-6bfc97468790235aef16f793d0f164d2.jpg",
@@ -13765,7 +13849,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 9
+                  "detections": 10
                 },
                 {
                   "hour": 15,
@@ -13804,7 +13888,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 101.4
+              "change_percent": 102.7
             },
             {
               "common_name": "Tropical Mockingbird",
@@ -14147,7 +14231,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 10044,
+              "detections": 10050,
               "active_days": 30,
               "average_confidence": 0.877,
               "first_seen_date": "2026-05-30"
@@ -14155,7 +14239,7 @@
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 2055,
+              "detections": 2061,
               "active_days": 27,
               "average_confidence": 0.864,
               "first_seen_date": "2026-05-28"
@@ -14171,7 +14255,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 679,
+              "detections": 683,
               "active_days": 29,
               "average_confidence": 0.843,
               "first_seen_date": "2026-05-29"
@@ -14211,9 +14295,9 @@
             {
               "common_name": "Clay-colored Thrush",
               "scientific_name": "Turdus grayi",
-              "detections": 147,
+              "detections": 148,
               "active_days": 16,
-              "average_confidence": 0.822,
+              "average_confidence": 0.823,
               "first_seen_date": "2026-05-28"
             },
             {
@@ -14251,9 +14335,9 @@
             {
               "common_name": "Tropical Kingbird",
               "scientific_name": "Tyrannus melancholicus",
-              "detections": 48,
-              "active_days": 12,
-              "average_confidence": 0.828,
+              "detections": 49,
+              "active_days": 13,
+              "average_confidence": 0.826,
               "first_seen_date": "2026-05-29"
             },
             {
@@ -14657,6 +14741,14 @@
               "first_seen_date": "2026-05-29"
             },
             {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.733,
+              "first_seen_date": "2026-12-19"
+            },
+            {
               "common_name": "Sharp-shinned Hawk",
               "scientific_name": "Accipiter striatus",
               "detections": 1,
@@ -14718,8 +14810,8 @@
           "label": "All data",
           "start_date": "2025-12-03",
           "end_date": "2026-12-19",
-          "total_detections": 177307,
-          "species_count": 319,
+          "total_detections": 177326,
+          "species_count": 320,
           "active_days": 350,
           "average_confidence": 0.84,
           "daily_activity": [
@@ -16630,8 +16722,8 @@
             },
             {
               "date": "2026-12-19",
-              "detections": 368,
-              "species_count": 13
+              "detections": 387,
+              "species_count": 15
             }
           ],
           "hourly_activity": [
@@ -16697,22 +16789,22 @@
             },
             {
               "hour": 12,
-              "detections": 5140,
-              "species_count": 130
+              "detections": 5145,
+              "species_count": 131
             },
             {
               "hour": 13,
-              "detections": 5201,
+              "detections": 5209,
               "species_count": 114
             },
             {
               "hour": 14,
-              "detections": 5188,
+              "detections": 5192,
               "species_count": 109
             },
             {
               "hour": 15,
-              "detections": 4759,
+              "detections": 4761,
               "species_count": 94
             },
             {
@@ -16768,12 +16860,12 @@
             "previous_species_count": null,
             "species_change": null
           },
-          "new_species_count": 319,
+          "new_species_count": 320,
           "new_species": [
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 30688,
+              "detections": 30694,
               "first_seen_date": "2026-05-30",
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -16825,7 +16917,7 @@
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 11033,
+              "detections": 11039,
               "first_seen_date": "2026-05-28",
               "average_confidence": 0.854,
               "photo_url": "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
@@ -16989,7 +17081,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 30688,
+              "detections": 30694,
               "active_days": 160,
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -17053,7 +17145,7 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 1963
+                  "detections": 1969
                 },
                 {
                   "hour": 14,
@@ -17437,7 +17529,7 @@
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 11033,
+              "detections": 11039,
               "active_days": 175,
               "average_confidence": 0.854,
               "photo_url": "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
@@ -17497,11 +17589,11 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 230
+                  "detections": 234
                 },
                 {
                   "hour": 13,
-                  "detections": 537
+                  "detections": 539
                 },
                 {
                   "hour": 14,
@@ -18335,7 +18427,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 30688,
+              "detections": 30694,
               "active_days": 160,
               "average_confidence": 0.874,
               "first_seen_date": "2026-05-30"
@@ -18367,7 +18459,7 @@
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 11033,
+              "detections": 11039,
               "active_days": 175,
               "average_confidence": 0.854,
               "first_seen_date": "2026-05-28"
@@ -18447,7 +18539,7 @@
             {
               "common_name": "Clay-colored Thrush",
               "scientific_name": "Turdus grayi",
-              "detections": 1601,
+              "detections": 1602,
               "active_days": 111,
               "average_confidence": 0.814,
               "first_seen_date": "2026-05-28"
@@ -18471,7 +18563,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 1253,
+              "detections": 1257,
               "active_days": 140,
               "average_confidence": 0.837,
               "first_seen_date": "2026-05-29"
@@ -18495,8 +18587,8 @@
             {
               "common_name": "Tropical Kingbird",
               "scientific_name": "Tyrannus melancholicus",
-              "detections": 927,
-              "active_days": 99,
+              "detections": 928,
+              "active_days": 100,
               "average_confidence": 0.852,
               "first_seen_date": "2026-05-29"
             },
@@ -20717,6 +20809,14 @@
               "first_seen_date": "2026-05-31"
             },
             {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.733,
+              "first_seen_date": "2026-12-19"
+            },
+            {
               "common_name": "Scaly-breasted Hummingbird",
               "scientific_name": "Phaeochroa cuvierii",
               "detections": 1,
@@ -20899,8 +20999,8 @@
           "label": "Last 7 days",
           "start_date": "2026-12-13",
           "end_date": "2026-12-19",
-          "total_detections": 4719,
-          "species_count": 41,
+          "total_detections": 4738,
+          "species_count": 42,
           "active_days": 7,
           "average_confidence": 0.886,
           "daily_activity": [
@@ -20936,8 +21036,8 @@
             },
             {
               "date": "2026-12-19",
-              "detections": 368,
-              "species_count": 13
+              "detections": 387,
+              "species_count": 15
             }
           ],
           "hourly_activity": [
@@ -21003,22 +21103,22 @@
             },
             {
               "hour": 12,
-              "detections": 264,
-              "species_count": 9
+              "detections": 269,
+              "species_count": 10
             },
             {
               "hour": 13,
-              "detections": 201,
+              "detections": 209,
               "species_count": 5
             },
             {
               "hour": 14,
-              "detections": 389,
-              "species_count": 6
+              "detections": 393,
+              "species_count": 7
             },
             {
               "hour": 15,
-              "detections": 466,
+              "detections": 468,
               "species_count": 9
             },
             {
@@ -21070,12 +21170,25 @@
             "previous_start_date": "2026-12-06",
             "previous_end_date": "2026-12-12",
             "previous_detections": 4918,
-            "detection_change_percent": -4.0,
+            "detection_change_percent": -3.7,
             "previous_species_count": 40,
-            "species_change": 1
+            "species_change": 2
           },
-          "new_species_count": 1,
+          "new_species_count": 2,
           "new_species": [
+            {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "first_seen_date": "2026-12-19",
+              "average_confidence": 0.733,
+              "photo_url": "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-standard-490849b956370e7dda0f154c0117d846.jpg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-standard-490849b956370e7dda0f154c0117d846.jpg",
+                "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-png200-65864425b29bf08cdbf8d6be75d227e9.png",
+                "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-thumbnail-24c98787697ef80c38ca3f49b342b8cf.jpg"
+              ]
+            },
             {
               "common_name": "Song Wren",
               "scientific_name": "Cyphorhinus phaeocephalus",
@@ -21127,6 +21240,13 @@
               "reason": "Lower aggregate confidence"
             },
             {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "average_confidence": 0.733,
+              "reason": "Lower aggregate confidence"
+            },
+            {
               "common_name": "Streaked Flycatcher",
               "scientific_name": "Myiodynastes maculatus",
               "detections": 4,
@@ -21139,20 +21259,13 @@
               "detections": 2,
               "average_confidence": 0.758,
               "reason": "Rare in this period"
-            },
-            {
-              "common_name": "Crimson-fronted Parakeet",
-              "scientific_name": "Psittacara finschi",
-              "detections": 1,
-              "average_confidence": 0.767,
-              "reason": "Rare in this period"
             }
           ],
           "top_species": [
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2252,
+              "detections": 2258,
               "active_days": 7,
               "average_confidence": 0.88,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -21216,7 +21329,7 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 70
+                  "detections": 76
                 },
                 {
                   "hour": 14,
@@ -21259,14 +21372,14 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -38.1
+              "change_percent": -37.9
             },
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 1428,
+              "detections": 1434,
               "active_days": 7,
-              "average_confidence": 0.873,
+              "average_confidence": 0.872,
               "photo_url": "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
@@ -21324,11 +21437,11 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 72
+                  "detections": 76
                 },
                 {
                   "hour": 13,
-                  "detections": 108
+                  "detections": 110
                 },
                 {
                   "hour": 14,
@@ -21371,7 +21484,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 374.4
+              "change_percent": 376.4
             },
             {
               "common_name": "Bats",
@@ -21488,9 +21601,9 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 111,
+              "detections": 115,
               "active_days": 7,
-              "average_confidence": 0.827,
+              "average_confidence": 0.828,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -21556,11 +21669,11 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 5
+                  "detections": 7
                 },
                 {
                   "hour": 15,
-                  "detections": 4
+                  "detections": 6
                 },
                 {
                   "hour": 16,
@@ -21595,12 +21708,12 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -36.9
+              "change_percent": -34.7
             },
             {
               "common_name": "Clay-colored Thrush",
               "scientific_name": "Turdus grayi",
-              "detections": 96,
+              "detections": 97,
               "active_days": 7,
               "average_confidence": 0.829,
               "photo_url": "https://media.birdweather.com/species/547/Clay-coloredThrush-standard-6bfc97468790235aef16f793d0f164d2.jpg",
@@ -21668,7 +21781,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 5
+                  "detections": 6
                 },
                 {
                   "hour": 15,
@@ -21707,7 +21820,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 585.7
+              "change_percent": 592.9
             },
             {
               "common_name": "Black-headed Saltator",
@@ -22498,7 +22611,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2252,
+              "detections": 2258,
               "active_days": 7,
               "average_confidence": 0.88,
               "first_seen_date": "2026-08-12"
@@ -22506,9 +22619,9 @@
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 1428,
+              "detections": 1434,
               "active_days": 7,
-              "average_confidence": 0.873,
+              "average_confidence": 0.872,
               "first_seen_date": "2026-08-12"
             },
             {
@@ -22522,15 +22635,15 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 111,
+              "detections": 115,
               "active_days": 7,
-              "average_confidence": 0.827,
+              "average_confidence": 0.828,
               "first_seen_date": "2026-08-12"
             },
             {
               "common_name": "Clay-colored Thrush",
               "scientific_name": "Turdus grayi",
-              "detections": 96,
+              "detections": 97,
               "active_days": 7,
               "average_confidence": 0.829,
               "first_seen_date": "2026-08-21"
@@ -22610,9 +22723,9 @@
             {
               "common_name": "Tropical Kingbird",
               "scientific_name": "Tyrannus melancholicus",
-              "detections": 8,
-              "active_days": 3,
-              "average_confidence": 0.813,
+              "detections": 9,
+              "active_days": 4,
+              "average_confidence": 0.803,
               "first_seen_date": "2026-08-14"
             },
             {
@@ -22776,6 +22889,14 @@
               "first_seen_date": "2026-10-16"
             },
             {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.733,
+              "first_seen_date": "2026-12-19"
+            },
+            {
               "common_name": "Scarlet-rumped Tanager",
               "scientific_name": "Ramphocelus passerinii",
               "detections": 1,
@@ -22829,8 +22950,8 @@
           "label": "Last 30 days",
           "start_date": "2026-11-20",
           "end_date": "2026-12-19",
-          "total_detections": 16689,
-          "species_count": 71,
+          "total_detections": 16708,
+          "species_count": 72,
           "active_days": 30,
           "average_confidence": 0.884,
           "daily_activity": [
@@ -22981,8 +23102,8 @@
             },
             {
               "date": "2026-12-19",
-              "detections": 368,
-              "species_count": 13
+              "detections": 387,
+              "species_count": 15
             }
           ],
           "hourly_activity": [
@@ -23048,22 +23169,22 @@
             },
             {
               "hour": 12,
-              "detections": 645,
-              "species_count": 18
+              "detections": 650,
+              "species_count": 19
             },
             {
               "hour": 13,
-              "detections": 850,
+              "detections": 858,
               "species_count": 20
             },
             {
               "hour": 14,
-              "detections": 1368,
+              "detections": 1372,
               "species_count": 24
             },
             {
               "hour": 15,
-              "detections": 1410,
+              "detections": 1412,
               "species_count": 23
             },
             {
@@ -23115,11 +23236,11 @@
             "previous_start_date": "2026-10-21",
             "previous_end_date": "2026-11-19",
             "previous_detections": 13718,
-            "detection_change_percent": 21.7,
+            "detection_change_percent": 21.8,
             "previous_species_count": 76,
-            "species_change": -5
+            "species_change": -4
           },
-          "new_species_count": 7,
+          "new_species_count": 8,
           "new_species": [
             {
               "common_name": "Bare-crowned Antbird",
@@ -23171,6 +23292,19 @@
                 "https://media.birdweather.com/species/2954/Blue-wingedWarbler-standard-bf3173bcb83b43eaf2a3c46fe01da870.jpg",
                 "https://media.birdweather.com/species/2954/Blue-wingedWarbler-png200-4629ccfd30ee4d8f0276673fc36bdb79.png",
                 "https://media.birdweather.com/species/2954/Blue-wingedWarbler-thumbnail-da3a50f77360669e75bcff73f2f2c01c.jpg"
+              ]
+            },
+            {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "first_seen_date": "2026-12-19",
+              "average_confidence": 0.733,
+              "photo_url": "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-standard-490849b956370e7dda0f154c0117d846.jpg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-standard-490849b956370e7dda0f154c0117d846.jpg",
+                "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-png200-65864425b29bf08cdbf8d6be75d227e9.png",
+                "https://media.birdweather.com/species/2869/Rufous-and-whiteWren-thumbnail-24c98787697ef80c38ca3f49b342b8cf.jpg"
               ]
             },
             {
@@ -23236,6 +23370,13 @@
               "reason": "Lower aggregate confidence"
             },
             {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "average_confidence": 0.733,
+              "reason": "Lower aggregate confidence"
+            },
+            {
               "common_name": "Pale-vented Pigeon",
               "scientific_name": "Patagioenas cayennensis",
               "detections": 2,
@@ -23262,20 +23403,13 @@
               "detections": 1,
               "average_confidence": 0.753,
               "reason": "Rare in this period"
-            },
-            {
-              "common_name": "Three-wattled Bellbird",
-              "scientific_name": "Procnias tricarunculatus",
-              "detections": 1,
-              "average_confidence": 0.767,
-              "reason": "Rare in this period"
             }
           ],
           "top_species": [
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 10044,
+              "detections": 10050,
               "active_days": 30,
               "average_confidence": 0.877,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -23339,7 +23473,7 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 478
+                  "detections": 484
                 },
                 {
                   "hour": 14,
@@ -23382,12 +23516,12 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 18.1
+              "change_percent": 18.2
             },
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 2055,
+              "detections": 2061,
               "active_days": 27,
               "average_confidence": 0.864,
               "photo_url": "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
@@ -23447,11 +23581,11 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 97
+                  "detections": 101
                 },
                 {
                   "hour": 13,
-                  "detections": 124
+                  "detections": 126
                 },
                 {
                   "hour": 14,
@@ -23494,7 +23628,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 9.3
+              "change_percent": 9.6
             },
             {
               "common_name": "Bats",
@@ -23611,7 +23745,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 679,
+              "detections": 683,
               "active_days": 29,
               "average_confidence": 0.843,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -23679,11 +23813,11 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 41
+                  "detections": 43
                 },
                 {
                   "hour": 15,
-                  "detections": 40
+                  "detections": 42
                 },
                 {
                   "hour": 16,
@@ -23718,7 +23852,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 138.2
+              "change_percent": 139.6
             },
             {
               "common_name": "Blue-gray Tanager",
@@ -24171,9 +24305,9 @@
             {
               "common_name": "Clay-colored Thrush",
               "scientific_name": "Turdus grayi",
-              "detections": 147,
+              "detections": 148,
               "active_days": 16,
-              "average_confidence": 0.822,
+              "average_confidence": 0.823,
               "photo_url": "https://media.birdweather.com/species/547/Clay-coloredThrush-standard-6bfc97468790235aef16f793d0f164d2.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/547/Clay-coloredThrush-standard-6bfc97468790235aef16f793d0f164d2.jpg",
@@ -24239,7 +24373,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 9
+                  "detections": 10
                 },
                 {
                   "hour": 15,
@@ -24278,7 +24412,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 101.4
+              "change_percent": 102.7
             },
             {
               "common_name": "Tropical Mockingbird",
@@ -24621,7 +24755,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 10044,
+              "detections": 10050,
               "active_days": 30,
               "average_confidence": 0.877,
               "first_seen_date": "2026-08-12"
@@ -24629,7 +24763,7 @@
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 2055,
+              "detections": 2061,
               "active_days": 27,
               "average_confidence": 0.864,
               "first_seen_date": "2026-08-12"
@@ -24645,7 +24779,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 679,
+              "detections": 683,
               "active_days": 29,
               "average_confidence": 0.843,
               "first_seen_date": "2026-08-12"
@@ -24685,9 +24819,9 @@
             {
               "common_name": "Clay-colored Thrush",
               "scientific_name": "Turdus grayi",
-              "detections": 147,
+              "detections": 148,
               "active_days": 16,
-              "average_confidence": 0.822,
+              "average_confidence": 0.823,
               "first_seen_date": "2026-08-21"
             },
             {
@@ -24725,9 +24859,9 @@
             {
               "common_name": "Tropical Kingbird",
               "scientific_name": "Tyrannus melancholicus",
-              "detections": 48,
-              "active_days": 12,
-              "average_confidence": 0.828,
+              "detections": 49,
+              "active_days": 13,
+              "average_confidence": 0.826,
               "first_seen_date": "2026-08-14"
             },
             {
@@ -25131,6 +25265,14 @@
               "first_seen_date": "2026-10-16"
             },
             {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.733,
+              "first_seen_date": "2026-12-19"
+            },
+            {
               "common_name": "Sharp-shinned Hawk",
               "scientific_name": "Accipiter striatus",
               "detections": 1,
@@ -25192,8 +25334,8 @@
           "label": "All data",
           "start_date": "2026-08-12",
           "end_date": "2026-12-19",
-          "total_detections": 55193,
-          "species_count": 146,
+          "total_detections": 55212,
+          "species_count": 147,
           "active_days": 128,
           "average_confidence": 0.874,
           "daily_activity": [
@@ -25844,8 +25986,8 @@
             },
             {
               "date": "2026-12-19",
-              "detections": 368,
-              "species_count": 13
+              "detections": 387,
+              "species_count": 15
             }
           ],
           "hourly_activity": [
@@ -25911,22 +26053,22 @@
             },
             {
               "hour": 12,
-              "detections": 2399,
-              "species_count": 48
+              "detections": 2404,
+              "species_count": 49
             },
             {
               "hour": 13,
-              "detections": 3306,
+              "detections": 3314,
               "species_count": 47
             },
             {
               "hour": 14,
-              "detections": 3338,
+              "detections": 3342,
               "species_count": 56
             },
             {
               "hour": 15,
-              "detections": 3055,
+              "detections": 3057,
               "species_count": 46
             },
             {
@@ -25982,12 +26124,12 @@
             "previous_species_count": null,
             "species_change": null
           },
-          "new_species_count": 146,
+          "new_species_count": 147,
           "new_species": [
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 30387,
+              "detections": 30393,
               "first_seen_date": "2026-08-12",
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -26000,7 +26142,7 @@
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 10044,
+              "detections": 10050,
               "first_seen_date": "2026-08-12",
               "average_confidence": 0.857,
               "photo_url": "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
@@ -26052,7 +26194,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 1171,
+              "detections": 1175,
               "first_seen_date": "2026-08-12",
               "average_confidence": 0.84,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -26091,7 +26233,7 @@
             {
               "common_name": "Clay-colored Thrush",
               "scientific_name": "Turdus grayi",
-              "detections": 619,
+              "detections": 620,
               "first_seen_date": "2026-08-21",
               "average_confidence": 0.847,
               "photo_url": "https://media.birdweather.com/species/547/Clay-coloredThrush-standard-6bfc97468790235aef16f793d0f164d2.jpg",
@@ -26185,17 +26327,17 @@
               "reason": "Lower aggregate confidence"
             },
             {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "average_confidence": 0.733,
+              "reason": "Lower aggregate confidence"
+            },
+            {
               "common_name": "Osprey",
               "scientific_name": "Pandion haliaetus",
               "detections": 4,
               "average_confidence": 0.737,
-              "reason": "Lower aggregate confidence"
-            },
-            {
-              "common_name": "Indigo Bunting",
-              "scientific_name": "Passerina cyanea",
-              "detections": 7,
-              "average_confidence": 0.739,
               "reason": "Lower aggregate confidence"
             }
           ],
@@ -26203,7 +26345,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 30387,
+              "detections": 30393,
               "active_days": 128,
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -26267,7 +26409,7 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 1954
+                  "detections": 1960
                 },
                 {
                   "hour": 14,
@@ -26315,7 +26457,7 @@
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 10044,
+              "detections": 10050,
               "active_days": 123,
               "average_confidence": 0.857,
               "photo_url": "https://media.birdweather.com/species/501/White-wingedDove-standard-6528ef689b07d5a91f1c2275cdef19c9.jpg",
@@ -26375,11 +26517,11 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 207
+                  "detections": 211
                 },
                 {
                   "hour": 13,
-                  "detections": 533
+                  "detections": 535
                 },
                 {
                   "hour": 14,
@@ -26763,7 +26905,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 1171,
+              "detections": 1175,
               "active_days": 105,
               "average_confidence": 0.84,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -26831,11 +26973,11 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 54
+                  "detections": 56
                 },
                 {
                   "hour": 15,
-                  "detections": 71
+                  "detections": 73
                 },
                 {
                   "hour": 16,
@@ -27099,7 +27241,7 @@
             {
               "common_name": "Clay-colored Thrush",
               "scientific_name": "Turdus grayi",
-              "detections": 619,
+              "detections": 620,
               "active_days": 51,
               "average_confidence": 0.847,
               "photo_url": "https://media.birdweather.com/species/547/Clay-coloredThrush-standard-6bfc97468790235aef16f793d0f164d2.jpg",
@@ -27167,7 +27309,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 19
+                  "detections": 20
                 },
                 {
                   "hour": 15,
@@ -27549,7 +27691,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 30387,
+              "detections": 30393,
               "active_days": 128,
               "average_confidence": 0.874,
               "first_seen_date": "2026-08-12"
@@ -27557,7 +27699,7 @@
             {
               "common_name": "White-winged Dove",
               "scientific_name": "Zenaida asiatica",
-              "detections": 10044,
+              "detections": 10050,
               "active_days": 123,
               "average_confidence": 0.857,
               "first_seen_date": "2026-08-12"
@@ -27589,7 +27731,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 1171,
+              "detections": 1175,
               "active_days": 105,
               "average_confidence": 0.84,
               "first_seen_date": "2026-08-12"
@@ -27613,7 +27755,7 @@
             {
               "common_name": "Clay-colored Thrush",
               "scientific_name": "Turdus grayi",
-              "detections": 619,
+              "detections": 620,
               "active_days": 51,
               "average_confidence": 0.847,
               "first_seen_date": "2026-08-21"
@@ -27645,8 +27787,8 @@
             {
               "common_name": "Tropical Kingbird",
               "scientific_name": "Tyrannus melancholicus",
-              "detections": 300,
-              "active_days": 49,
+              "detections": 301,
+              "active_days": 50,
               "average_confidence": 0.88,
               "first_seen_date": "2026-08-14"
             },
@@ -28609,6 +28751,14 @@
               "active_days": 1,
               "average_confidence": 0.811,
               "first_seen_date": "2026-09-06"
+            },
+            {
+              "common_name": "Rufous-and-white Wren",
+              "scientific_name": "Thryophilus rufalbus",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.733,
+              "first_seen_date": "2026-12-19"
             },
             {
               "common_name": "Scaly-throated Foliage-gleaner",
