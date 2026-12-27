@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generated_date": "2026-12-27",
-  "generated_hour": 9,
+  "generated_hour": 14,
   "timezone": "America/Costa_Rica",
   "latest_observation_date": "2026-12-27",
   "default_period": "7d",
@@ -29,7 +29,7 @@
       "label": "Last 7 days",
       "start_date": "2026-12-21",
       "end_date": "2026-12-27",
-      "total_detections": 3267,
+      "total_detections": 3318,
       "species_count": 41,
       "active_days": 7,
       "average_confidence": 0.88,
@@ -66,8 +66,8 @@
         },
         {
           "date": "2026-12-27",
-          "detections": 85,
-          "species_count": 5
+          "detections": 136,
+          "species_count": 8
         }
       ],
       "hourly_activity": [
@@ -123,28 +123,28 @@
         },
         {
           "hour": 10,
-          "detections": 102,
+          "detections": 112,
           "species_count": 10
         },
         {
           "hour": 11,
-          "detections": 136,
+          "detections": 152,
           "species_count": 9
         },
         {
           "hour": 12,
-          "detections": 93,
-          "species_count": 5
+          "detections": 108,
+          "species_count": 6
         },
         {
           "hour": 13,
-          "detections": 110,
+          "detections": 116,
           "species_count": 7
         },
         {
           "hour": 14,
-          "detections": 307,
-          "species_count": 10
+          "detections": 311,
+          "species_count": 11
         },
         {
           "hour": 15,
@@ -200,7 +200,7 @@
         "previous_start_date": "2026-12-14",
         "previous_end_date": "2026-12-20",
         "previous_detections": 4774,
-        "detection_change_percent": -31.6,
+        "detection_change_percent": -30.5,
         "previous_species_count": 44,
         "species_change": -3
       },
@@ -249,13 +249,6 @@
           "reason": "Lower aggregate confidence"
         },
         {
-          "common_name": "Yellow-bellied Sapsucker",
-          "scientific_name": "Sphyrapicus varius",
-          "detections": 1,
-          "average_confidence": 0.746,
-          "reason": "Lower aggregate confidence"
-        },
-        {
           "common_name": "Green Honeycreeper",
           "scientific_name": "Chlorophanes spiza",
           "detections": 1,
@@ -267,6 +260,13 @@
           "scientific_name": "Melanerpes rubricapillus",
           "detections": 1,
           "average_confidence": 0.758,
+          "reason": "Rare in this period"
+        },
+        {
+          "common_name": "Yellow-bellied Sapsucker",
+          "scientific_name": "Sphyrapicus varius",
+          "detections": 2,
+          "average_confidence": 0.762,
           "reason": "Rare in this period"
         },
         {
@@ -295,7 +295,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 2280,
+          "detections": 2317,
           "active_days": 7,
           "average_confidence": 0.881,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -347,23 +347,23 @@
             },
             {
               "hour": 10,
-              "detections": 66
+              "detections": 73
             },
             {
               "hour": 11,
-              "detections": 86
+              "detections": 98
             },
             {
               "hour": 12,
-              "detections": 71
+              "detections": 84
             },
             {
               "hour": 13,
-              "detections": 44
+              "detections": 47
             },
             {
               "hour": 14,
-              "detections": 238
+              "detections": 240
             },
             {
               "hour": 15,
@@ -402,7 +402,7 @@
               "detections": 0
             }
           ],
-          "change_percent": 2.5
+          "change_percent": 4.2
         },
         {
           "common_name": "Bats",
@@ -629,11 +629,123 @@
           "change_percent": -90.4
         },
         {
+          "common_name": "Great-tailed Grackle",
+          "scientific_name": "Quiscalus mexicanus",
+          "detections": 129,
+          "active_days": 7,
+          "average_confidence": 0.828,
+          "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
+          "photo_urls": [
+            "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
+            "https://media.birdweather.com/species/254/Great-tailedGrackle-png200-ca2dc12559d8d2db107eefc8eff73513.png",
+            "https://media.birdweather.com/species/254/Great-tailedGrackle-thumbnail-388529862f53a8a975b80daf9e76e3ac.jpg"
+          ],
+          "hourly_activity": [
+            {
+              "hour": 0,
+              "detections": 0
+            },
+            {
+              "hour": 1,
+              "detections": 0
+            },
+            {
+              "hour": 2,
+              "detections": 0
+            },
+            {
+              "hour": 3,
+              "detections": 0
+            },
+            {
+              "hour": 4,
+              "detections": 0
+            },
+            {
+              "hour": 5,
+              "detections": 3
+            },
+            {
+              "hour": 6,
+              "detections": 16
+            },
+            {
+              "hour": 7,
+              "detections": 13
+            },
+            {
+              "hour": 8,
+              "detections": 12
+            },
+            {
+              "hour": 9,
+              "detections": 13
+            },
+            {
+              "hour": 10,
+              "detections": 14
+            },
+            {
+              "hour": 11,
+              "detections": 13
+            },
+            {
+              "hour": 12,
+              "detections": 10
+            },
+            {
+              "hour": 13,
+              "detections": 14
+            },
+            {
+              "hour": 14,
+              "detections": 6
+            },
+            {
+              "hour": 15,
+              "detections": 3
+            },
+            {
+              "hour": 16,
+              "detections": 12
+            },
+            {
+              "hour": 17,
+              "detections": 0
+            },
+            {
+              "hour": 18,
+              "detections": 0
+            },
+            {
+              "hour": 19,
+              "detections": 0
+            },
+            {
+              "hour": 20,
+              "detections": 0
+            },
+            {
+              "hour": 21,
+              "detections": 0
+            },
+            {
+              "hour": 22,
+              "detections": 0
+            },
+            {
+              "hour": 23,
+              "detections": 0
+            }
+          ],
+          "change_percent": 24.0
+        },
+        {
           "common_name": "Social Flycatcher",
           "scientific_name": "Myiozetetes similis",
-          "detections": 127,
-          "active_days": 6,
-          "average_confidence": 0.839,
+          "detections": 129,
+          "active_days": 7,
+          "average_confidence": 0.84,
           "photo_url": "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
@@ -695,7 +807,7 @@
             },
             {
               "hour": 13,
-              "detections": 7
+              "detections": 9
             },
             {
               "hour": 14,
@@ -738,126 +850,14 @@
               "detections": 0
             }
           ],
-          "change_percent": 7.6
-        },
-        {
-          "common_name": "Great-tailed Grackle",
-          "scientific_name": "Quiscalus mexicanus",
-          "detections": 120,
-          "active_days": 7,
-          "average_confidence": 0.829,
-          "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
-          "photo_urls": [
-            "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
-            "https://media.birdweather.com/species/254/Great-tailedGrackle-png200-ca2dc12559d8d2db107eefc8eff73513.png",
-            "https://media.birdweather.com/species/254/Great-tailedGrackle-thumbnail-388529862f53a8a975b80daf9e76e3ac.jpg"
-          ],
-          "hourly_activity": [
-            {
-              "hour": 0,
-              "detections": 0
-            },
-            {
-              "hour": 1,
-              "detections": 0
-            },
-            {
-              "hour": 2,
-              "detections": 0
-            },
-            {
-              "hour": 3,
-              "detections": 0
-            },
-            {
-              "hour": 4,
-              "detections": 0
-            },
-            {
-              "hour": 5,
-              "detections": 3
-            },
-            {
-              "hour": 6,
-              "detections": 16
-            },
-            {
-              "hour": 7,
-              "detections": 13
-            },
-            {
-              "hour": 8,
-              "detections": 12
-            },
-            {
-              "hour": 9,
-              "detections": 13
-            },
-            {
-              "hour": 10,
-              "detections": 11
-            },
-            {
-              "hour": 11,
-              "detections": 9
-            },
-            {
-              "hour": 12,
-              "detections": 9
-            },
-            {
-              "hour": 13,
-              "detections": 13
-            },
-            {
-              "hour": 14,
-              "detections": 6
-            },
-            {
-              "hour": 15,
-              "detections": 3
-            },
-            {
-              "hour": 16,
-              "detections": 12
-            },
-            {
-              "hour": 17,
-              "detections": 0
-            },
-            {
-              "hour": 18,
-              "detections": 0
-            },
-            {
-              "hour": 19,
-              "detections": 0
-            },
-            {
-              "hour": 20,
-              "detections": 0
-            },
-            {
-              "hour": 21,
-              "detections": 0
-            },
-            {
-              "hour": 22,
-              "detections": 0
-            },
-            {
-              "hour": 23,
-              "detections": 0
-            }
-          ],
-          "change_percent": 15.4
+          "change_percent": 9.3
         },
         {
           "common_name": "Blue-gray Tanager",
           "scientific_name": "Thraupis episcopus",
-          "detections": 60,
+          "detections": 61,
           "active_days": 7,
-          "average_confidence": 0.858,
+          "average_confidence": 0.857,
           "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -923,7 +923,7 @@
             },
             {
               "hour": 14,
-              "detections": 6
+              "detections": 7
             },
             {
               "hour": 15,
@@ -962,7 +962,7 @@
               "detections": 0
             }
           ],
-          "change_percent": 160.9
+          "change_percent": 165.2
         },
         {
           "common_name": "Yellow-throated Toucan",
@@ -1527,9 +1527,9 @@
         {
           "common_name": "Black-headed Saltator",
           "scientific_name": "Saltator atriceps",
-          "detections": 16,
-          "active_days": 1,
-          "average_confidence": 0.9,
+          "detections": 17,
+          "active_days": 2,
+          "average_confidence": 0.897,
           "photo_url": "https://media.birdweather.com/species/1104/Black-headedSaltator-standard-3159be3001c869c7db8f9d22173fe6d6.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/1104/Black-headedSaltator-standard-3159be3001c869c7db8f9d22173fe6d6.jpg",
@@ -1587,7 +1587,7 @@
             },
             {
               "hour": 12,
-              "detections": 0
+              "detections": 1
             },
             {
               "hour": 13,
@@ -1634,14 +1634,14 @@
               "detections": 0
             }
           ],
-          "change_percent": -80.0
+          "change_percent": -78.8
         }
       ],
       "species": [
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 2280,
+          "detections": 2317,
           "active_days": 7,
           "average_confidence": 0.881,
           "first_seen_date": "2026-05-30"
@@ -1663,27 +1663,27 @@
           "first_seen_date": "2026-05-28"
         },
         {
-          "common_name": "Social Flycatcher",
-          "scientific_name": "Myiozetetes similis",
-          "detections": 127,
-          "active_days": 6,
-          "average_confidence": 0.839,
-          "first_seen_date": "2026-05-28"
-        },
-        {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 120,
+          "detections": 129,
           "active_days": 7,
-          "average_confidence": 0.829,
+          "average_confidence": 0.828,
           "first_seen_date": "2026-05-29"
+        },
+        {
+          "common_name": "Social Flycatcher",
+          "scientific_name": "Myiozetetes similis",
+          "detections": 129,
+          "active_days": 7,
+          "average_confidence": 0.84,
+          "first_seen_date": "2026-05-28"
         },
         {
           "common_name": "Blue-gray Tanager",
           "scientific_name": "Thraupis episcopus",
-          "detections": 60,
+          "detections": 61,
           "active_days": 7,
-          "average_confidence": 0.858,
+          "average_confidence": 0.857,
           "first_seen_date": "2026-05-28"
         },
         {
@@ -1729,9 +1729,9 @@
         {
           "common_name": "Black-headed Saltator",
           "scientific_name": "Saltator atriceps",
-          "detections": 16,
-          "active_days": 1,
-          "average_confidence": 0.9,
+          "detections": 17,
+          "active_days": 2,
+          "average_confidence": 0.897,
           "first_seen_date": "2026-08-14"
         },
         {
@@ -1871,6 +1871,14 @@
           "first_seen_date": "2026-09-19"
         },
         {
+          "common_name": "Yellow-bellied Sapsucker",
+          "scientific_name": "Sphyrapicus varius",
+          "detections": 2,
+          "active_days": 2,
+          "average_confidence": 0.762,
+          "first_seen_date": "2026-09-28"
+        },
+        {
           "common_name": "Black-cheeked Woodpecker",
           "scientific_name": "Melanerpes pucherani",
           "detections": 1,
@@ -1957,14 +1965,6 @@
           "active_days": 1,
           "average_confidence": 0.728,
           "first_seen_date": "2026-08-16"
-        },
-        {
-          "common_name": "Yellow-bellied Sapsucker",
-          "scientific_name": "Sphyrapicus varius",
-          "detections": 1,
-          "active_days": 1,
-          "average_confidence": 0.746,
-          "first_seen_date": "2026-09-28"
         }
       ]
     },
@@ -1972,7 +1972,7 @@
       "label": "Last 30 days",
       "start_date": "2026-11-28",
       "end_date": "2026-12-27",
-      "total_detections": 16243,
+      "total_detections": 16294,
       "species_count": 70,
       "active_days": 30,
       "average_confidence": 0.886,
@@ -2124,8 +2124,8 @@
         },
         {
           "date": "2026-12-27",
-          "detections": 85,
-          "species_count": 5
+          "detections": 136,
+          "species_count": 8
         }
       ],
       "hourly_activity": [
@@ -2181,28 +2181,28 @@
         },
         {
           "hour": 10,
-          "detections": 564,
+          "detections": 574,
           "species_count": 23
         },
         {
           "hour": 11,
-          "detections": 763,
+          "detections": 779,
           "species_count": 24
         },
         {
           "hour": 12,
-          "detections": 508,
+          "detections": 523,
           "species_count": 20
         },
         {
           "hour": 13,
-          "detections": 700,
+          "detections": 706,
           "species_count": 16
         },
         {
           "hour": 14,
-          "detections": 1440,
-          "species_count": 22
+          "detections": 1444,
+          "species_count": 23
         },
         {
           "hour": 15,
@@ -2258,7 +2258,7 @@
         "previous_start_date": "2026-10-29",
         "previous_end_date": "2026-11-27",
         "previous_detections": 14470,
-        "detection_change_percent": 12.3,
+        "detection_change_percent": 12.6,
         "previous_species_count": 78,
         "species_change": -8
       },
@@ -2392,7 +2392,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 9848,
+          "detections": 9885,
           "active_days": 30,
           "average_confidence": 0.881,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -2444,23 +2444,23 @@
             },
             {
               "hour": 10,
-              "detections": 277
+              "detections": 284
             },
             {
               "hour": 11,
-              "detections": 384
+              "detections": 396
             },
             {
               "hour": 12,
-              "detections": 299
+              "detections": 312
             },
             {
               "hour": 13,
-              "detections": 332
+              "detections": 335
             },
             {
               "hour": 14,
-              "detections": 1183
+              "detections": 1185
             },
             {
               "hour": 15,
@@ -2499,7 +2499,7 @@
               "detections": 0
             }
           ],
-          "change_percent": 0.4
+          "change_percent": 0.8
         },
         {
           "common_name": "White-winged Dove",
@@ -2728,7 +2728,7 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 623,
+          "detections": 632,
           "active_days": 29,
           "average_confidence": 0.843,
           "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -2780,19 +2780,19 @@
             },
             {
               "hour": 10,
-              "detections": 70
+              "detections": 73
             },
             {
               "hour": 11,
-              "detections": 67
+              "detections": 71
             },
             {
               "hour": 12,
-              "detections": 41
+              "detections": 42
             },
             {
               "hour": 13,
-              "detections": 40
+              "detections": 41
             },
             {
               "hour": 14,
@@ -2835,13 +2835,13 @@
               "detections": 0
             }
           ],
-          "change_percent": 41.6
+          "change_percent": 43.6
         },
         {
           "common_name": "Social Flycatcher",
           "scientific_name": "Myiozetetes similis",
-          "detections": 397,
-          "active_days": 23,
+          "detections": 399,
+          "active_days": 24,
           "average_confidence": 0.844,
           "photo_url": "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
           "photo_urls": [
@@ -2904,7 +2904,7 @@
             },
             {
               "hour": 13,
-              "detections": 91
+              "detections": 93
             },
             {
               "hour": 14,
@@ -2947,7 +2947,7 @@
               "detections": 0
             }
           ],
-          "change_percent": 77.2
+          "change_percent": 78.1
         },
         {
           "common_name": "Clay-colored Thrush",
@@ -3064,9 +3064,9 @@
         {
           "common_name": "Blue-gray Tanager",
           "scientific_name": "Thraupis episcopus",
-          "detections": 145,
+          "detections": 146,
           "active_days": 25,
-          "average_confidence": 0.842,
+          "average_confidence": 0.841,
           "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
           "photo_urls": [
             "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -3132,7 +3132,7 @@
             },
             {
               "hour": 14,
-              "detections": 8
+              "detections": 9
             },
             {
               "hour": 15,
@@ -3171,13 +3171,13 @@
               "detections": 0
             }
           ],
-          "change_percent": -72.9
+          "change_percent": -72.8
         },
         {
           "common_name": "Black-headed Saltator",
           "scientific_name": "Saltator atriceps",
-          "detections": 141,
-          "active_days": 12,
+          "detections": 142,
+          "active_days": 13,
           "average_confidence": 0.892,
           "photo_url": "https://media.birdweather.com/species/1104/Black-headedSaltator-standard-3159be3001c869c7db8f9d22173fe6d6.jpg",
           "photo_urls": [
@@ -3236,7 +3236,7 @@
             },
             {
               "hour": 12,
-              "detections": 6
+              "detections": 7
             },
             {
               "hour": 13,
@@ -3283,7 +3283,7 @@
               "detections": 0
             }
           ],
-          "change_percent": 1466.7
+          "change_percent": 1477.8
         },
         {
           "common_name": "Tropical Mockingbird",
@@ -3738,7 +3738,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 9848,
+          "detections": 9885,
           "active_days": 30,
           "average_confidence": 0.881,
           "first_seen_date": "2026-05-30"
@@ -3762,7 +3762,7 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 623,
+          "detections": 632,
           "active_days": 29,
           "average_confidence": 0.843,
           "first_seen_date": "2026-05-29"
@@ -3770,8 +3770,8 @@
         {
           "common_name": "Social Flycatcher",
           "scientific_name": "Myiozetetes similis",
-          "detections": 397,
-          "active_days": 23,
+          "detections": 399,
+          "active_days": 24,
           "average_confidence": 0.844,
           "first_seen_date": "2026-05-28"
         },
@@ -3786,16 +3786,16 @@
         {
           "common_name": "Blue-gray Tanager",
           "scientific_name": "Thraupis episcopus",
-          "detections": 145,
+          "detections": 146,
           "active_days": 25,
-          "average_confidence": 0.842,
+          "average_confidence": 0.841,
           "first_seen_date": "2026-05-28"
         },
         {
           "common_name": "Black-headed Saltator",
           "scientific_name": "Saltator atriceps",
-          "detections": 141,
-          "active_days": 12,
+          "detections": 142,
+          "active_days": 13,
           "average_confidence": 0.892,
           "first_seen_date": "2026-08-14"
         },
@@ -4072,6 +4072,14 @@
           "first_seen_date": "2026-09-20"
         },
         {
+          "common_name": "Yellow-bellied Sapsucker",
+          "scientific_name": "Sphyrapicus varius",
+          "detections": 4,
+          "active_days": 3,
+          "average_confidence": 0.765,
+          "first_seen_date": "2026-09-28"
+        },
+        {
           "common_name": "Blue-black Grassquit",
           "scientific_name": "Volatinia jacarina",
           "detections": 3,
@@ -4094,14 +4102,6 @@
           "active_days": 3,
           "average_confidence": 0.739,
           "first_seen_date": "2026-05-30"
-        },
-        {
-          "common_name": "Yellow-bellied Sapsucker",
-          "scientific_name": "Sphyrapicus varius",
-          "detections": 3,
-          "active_days": 2,
-          "average_confidence": 0.76,
-          "first_seen_date": "2026-09-28"
         },
         {
           "common_name": "Green Honeycreeper",
@@ -4301,7 +4301,7 @@
       "label": "All data",
       "start_date": "2025-12-03",
       "end_date": "2026-12-27",
-      "total_detections": 181274,
+      "total_detections": 181325,
       "species_count": 322,
       "active_days": 358,
       "average_confidence": 0.841,
@@ -6253,8 +6253,8 @@
         },
         {
           "date": "2026-12-27",
-          "detections": 85,
-          "species_count": 5
+          "detections": 136,
+          "species_count": 8
         }
       ],
       "hourly_activity": [
@@ -6310,27 +6310,27 @@
         },
         {
           "hour": 10,
-          "detections": 6264,
+          "detections": 6274,
           "species_count": 135
         },
         {
           "hour": 11,
-          "detections": 6823,
+          "detections": 6839,
           "species_count": 145
         },
         {
           "hour": 12,
-          "detections": 5247,
+          "detections": 5262,
           "species_count": 132
         },
         {
           "hour": 13,
-          "detections": 5328,
+          "detections": 5334,
           "species_count": 115
         },
         {
           "hour": 14,
-          "detections": 5549,
+          "detections": 5553,
           "species_count": 109
         },
         {
@@ -6396,7 +6396,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 33357,
+          "detections": 33394,
           "first_seen_date": "2026-05-30",
           "average_confidence": 0.874,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -6500,7 +6500,7 @@
         {
           "common_name": "Blue-gray Tanager",
           "scientific_name": "Thraupis episcopus",
-          "detections": 5631,
+          "detections": 5632,
           "first_seen_date": "2026-05-28",
           "average_confidence": 0.852,
           "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -6526,7 +6526,7 @@
         {
           "common_name": "Social Flycatcher",
           "scientific_name": "Myiozetetes similis",
-          "detections": 3430,
+          "detections": 3432,
           "first_seen_date": "2026-05-28",
           "average_confidence": 0.846,
           "photo_url": "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
@@ -6612,7 +6612,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 33357,
+          "detections": 33394,
           "active_days": 168,
           "average_confidence": 0.874,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -6664,23 +6664,23 @@
             },
             {
               "hour": 10,
-              "detections": 1426
+              "detections": 1433
             },
             {
               "hour": 11,
-              "detections": 1821
+              "detections": 1833
             },
             {
               "hour": 12,
-              "detections": 1641
+              "detections": 1654
             },
             {
               "hour": 13,
-              "detections": 2017
+              "detections": 2020
             },
             {
               "hour": 14,
-              "detections": 2447
+              "detections": 2449
             },
             {
               "hour": 15,
@@ -7508,7 +7508,7 @@
         {
           "common_name": "Blue-gray Tanager",
           "scientific_name": "Thraupis episcopus",
-          "detections": 5631,
+          "detections": 5632,
           "active_days": 170,
           "average_confidence": 0.852,
           "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -7576,7 +7576,7 @@
             },
             {
               "hour": 14,
-              "detections": 493
+              "detections": 494
             },
             {
               "hour": 15,
@@ -7732,8 +7732,8 @@
         {
           "common_name": "Social Flycatcher",
           "scientific_name": "Myiozetetes similis",
-          "detections": 3430,
-          "active_days": 176,
+          "detections": 3432,
+          "active_days": 177,
           "average_confidence": 0.846,
           "photo_url": "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
           "photo_urls": [
@@ -7796,7 +7796,7 @@
             },
             {
               "hour": 13,
-              "detections": 298
+              "detections": 300
             },
             {
               "hour": 14,
@@ -7958,7 +7958,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 33357,
+          "detections": 33394,
           "active_days": 168,
           "average_confidence": 0.874,
           "first_seen_date": "2026-05-30"
@@ -8022,7 +8022,7 @@
         {
           "common_name": "Blue-gray Tanager",
           "scientific_name": "Thraupis episcopus",
-          "detections": 5631,
+          "detections": 5632,
           "active_days": 170,
           "average_confidence": 0.852,
           "first_seen_date": "2026-05-28"
@@ -8038,8 +8038,8 @@
         {
           "common_name": "Social Flycatcher",
           "scientific_name": "Myiozetetes similis",
-          "detections": 3430,
-          "active_days": 176,
+          "detections": 3432,
+          "active_days": 177,
           "average_confidence": 0.846,
           "first_seen_date": "2026-05-28"
         },
@@ -8078,7 +8078,7 @@
         {
           "common_name": "Great-tailed Grackle",
           "scientific_name": "Quiscalus mexicanus",
-          "detections": 1392,
+          "detections": 1401,
           "active_days": 148,
           "average_confidence": 0.837,
           "first_seen_date": "2026-05-29"
@@ -8222,8 +8222,8 @@
         {
           "common_name": "Black-headed Saltator",
           "scientific_name": "Saltator atriceps",
-          "detections": 394,
-          "active_days": 30,
+          "detections": 395,
+          "active_days": 31,
           "average_confidence": 0.895,
           "first_seen_date": "2026-08-14"
         },
@@ -9236,6 +9236,14 @@
           "first_seen_date": "2026-06-13"
         },
         {
+          "common_name": "Yellow-bellied Sapsucker",
+          "scientific_name": "Sphyrapicus varius",
+          "detections": 11,
+          "active_days": 10,
+          "average_confidence": 0.757,
+          "first_seen_date": "2026-09-28"
+        },
+        {
           "common_name": "Common Greenshank",
           "scientific_name": "Tringa nebularia",
           "detections": 10,
@@ -9258,14 +9266,6 @@
           "active_days": 8,
           "average_confidence": 0.815,
           "first_seen_date": "2026-06-20"
-        },
-        {
-          "common_name": "Yellow-bellied Sapsucker",
-          "scientific_name": "Sphyrapicus varius",
-          "detections": 10,
-          "active_days": 9,
-          "average_confidence": 0.754,
-          "first_seen_date": "2026-09-28"
         },
         {
           "common_name": "Eurasian Wigeon",
@@ -10546,7 +10546,7 @@
           "label": "Last 7 days",
           "start_date": "2026-12-21",
           "end_date": "2026-12-27",
-          "total_detections": 3267,
+          "total_detections": 3318,
           "species_count": 41,
           "active_days": 7,
           "average_confidence": 0.88,
@@ -10583,8 +10583,8 @@
             },
             {
               "date": "2026-12-27",
-              "detections": 85,
-              "species_count": 5
+              "detections": 136,
+              "species_count": 8
             }
           ],
           "hourly_activity": [
@@ -10640,28 +10640,28 @@
             },
             {
               "hour": 10,
-              "detections": 102,
+              "detections": 112,
               "species_count": 10
             },
             {
               "hour": 11,
-              "detections": 136,
+              "detections": 152,
               "species_count": 9
             },
             {
               "hour": 12,
-              "detections": 93,
-              "species_count": 5
+              "detections": 108,
+              "species_count": 6
             },
             {
               "hour": 13,
-              "detections": 110,
+              "detections": 116,
               "species_count": 7
             },
             {
               "hour": 14,
-              "detections": 307,
-              "species_count": 10
+              "detections": 311,
+              "species_count": 11
             },
             {
               "hour": 15,
@@ -10717,7 +10717,7 @@
             "previous_start_date": "2026-12-14",
             "previous_end_date": "2026-12-20",
             "previous_detections": 4774,
-            "detection_change_percent": -31.6,
+            "detection_change_percent": -30.5,
             "previous_species_count": 44,
             "species_change": -3
           },
@@ -10766,13 +10766,6 @@
               "reason": "Lower aggregate confidence"
             },
             {
-              "common_name": "Yellow-bellied Sapsucker",
-              "scientific_name": "Sphyrapicus varius",
-              "detections": 1,
-              "average_confidence": 0.746,
-              "reason": "Lower aggregate confidence"
-            },
-            {
               "common_name": "Green Honeycreeper",
               "scientific_name": "Chlorophanes spiza",
               "detections": 1,
@@ -10784,6 +10777,13 @@
               "scientific_name": "Melanerpes rubricapillus",
               "detections": 1,
               "average_confidence": 0.758,
+              "reason": "Rare in this period"
+            },
+            {
+              "common_name": "Yellow-bellied Sapsucker",
+              "scientific_name": "Sphyrapicus varius",
+              "detections": 2,
+              "average_confidence": 0.762,
               "reason": "Rare in this period"
             },
             {
@@ -10812,7 +10812,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2280,
+              "detections": 2317,
               "active_days": 7,
               "average_confidence": 0.881,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -10864,23 +10864,23 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 66
+                  "detections": 73
                 },
                 {
                   "hour": 11,
-                  "detections": 86
+                  "detections": 98
                 },
                 {
                   "hour": 12,
-                  "detections": 71
+                  "detections": 84
                 },
                 {
                   "hour": 13,
-                  "detections": 44
+                  "detections": 47
                 },
                 {
                   "hour": 14,
-                  "detections": 238
+                  "detections": 240
                 },
                 {
                   "hour": 15,
@@ -10919,7 +10919,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 2.5
+              "change_percent": 4.2
             },
             {
               "common_name": "Bats",
@@ -11146,11 +11146,123 @@
               "change_percent": -90.4
             },
             {
+              "common_name": "Great-tailed Grackle",
+              "scientific_name": "Quiscalus mexicanus",
+              "detections": 129,
+              "active_days": 7,
+              "average_confidence": 0.828,
+              "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
+                "https://media.birdweather.com/species/254/Great-tailedGrackle-png200-ca2dc12559d8d2db107eefc8eff73513.png",
+                "https://media.birdweather.com/species/254/Great-tailedGrackle-thumbnail-388529862f53a8a975b80daf9e76e3ac.jpg"
+              ],
+              "hourly_activity": [
+                {
+                  "hour": 0,
+                  "detections": 0
+                },
+                {
+                  "hour": 1,
+                  "detections": 0
+                },
+                {
+                  "hour": 2,
+                  "detections": 0
+                },
+                {
+                  "hour": 3,
+                  "detections": 0
+                },
+                {
+                  "hour": 4,
+                  "detections": 0
+                },
+                {
+                  "hour": 5,
+                  "detections": 3
+                },
+                {
+                  "hour": 6,
+                  "detections": 16
+                },
+                {
+                  "hour": 7,
+                  "detections": 13
+                },
+                {
+                  "hour": 8,
+                  "detections": 12
+                },
+                {
+                  "hour": 9,
+                  "detections": 13
+                },
+                {
+                  "hour": 10,
+                  "detections": 14
+                },
+                {
+                  "hour": 11,
+                  "detections": 13
+                },
+                {
+                  "hour": 12,
+                  "detections": 10
+                },
+                {
+                  "hour": 13,
+                  "detections": 14
+                },
+                {
+                  "hour": 14,
+                  "detections": 6
+                },
+                {
+                  "hour": 15,
+                  "detections": 3
+                },
+                {
+                  "hour": 16,
+                  "detections": 12
+                },
+                {
+                  "hour": 17,
+                  "detections": 0
+                },
+                {
+                  "hour": 18,
+                  "detections": 0
+                },
+                {
+                  "hour": 19,
+                  "detections": 0
+                },
+                {
+                  "hour": 20,
+                  "detections": 0
+                },
+                {
+                  "hour": 21,
+                  "detections": 0
+                },
+                {
+                  "hour": 22,
+                  "detections": 0
+                },
+                {
+                  "hour": 23,
+                  "detections": 0
+                }
+              ],
+              "change_percent": 24.0
+            },
+            {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
-              "detections": 127,
-              "active_days": 6,
-              "average_confidence": 0.839,
+              "detections": 129,
+              "active_days": 7,
+              "average_confidence": 0.84,
               "photo_url": "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
@@ -11212,7 +11324,7 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 7
+                  "detections": 9
                 },
                 {
                   "hour": 14,
@@ -11255,126 +11367,14 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 7.6
-            },
-            {
-              "common_name": "Great-tailed Grackle",
-              "scientific_name": "Quiscalus mexicanus",
-              "detections": 120,
-              "active_days": 7,
-              "average_confidence": 0.829,
-              "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
-              "photo_urls": [
-                "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
-                "https://media.birdweather.com/species/254/Great-tailedGrackle-png200-ca2dc12559d8d2db107eefc8eff73513.png",
-                "https://media.birdweather.com/species/254/Great-tailedGrackle-thumbnail-388529862f53a8a975b80daf9e76e3ac.jpg"
-              ],
-              "hourly_activity": [
-                {
-                  "hour": 0,
-                  "detections": 0
-                },
-                {
-                  "hour": 1,
-                  "detections": 0
-                },
-                {
-                  "hour": 2,
-                  "detections": 0
-                },
-                {
-                  "hour": 3,
-                  "detections": 0
-                },
-                {
-                  "hour": 4,
-                  "detections": 0
-                },
-                {
-                  "hour": 5,
-                  "detections": 3
-                },
-                {
-                  "hour": 6,
-                  "detections": 16
-                },
-                {
-                  "hour": 7,
-                  "detections": 13
-                },
-                {
-                  "hour": 8,
-                  "detections": 12
-                },
-                {
-                  "hour": 9,
-                  "detections": 13
-                },
-                {
-                  "hour": 10,
-                  "detections": 11
-                },
-                {
-                  "hour": 11,
-                  "detections": 9
-                },
-                {
-                  "hour": 12,
-                  "detections": 9
-                },
-                {
-                  "hour": 13,
-                  "detections": 13
-                },
-                {
-                  "hour": 14,
-                  "detections": 6
-                },
-                {
-                  "hour": 15,
-                  "detections": 3
-                },
-                {
-                  "hour": 16,
-                  "detections": 12
-                },
-                {
-                  "hour": 17,
-                  "detections": 0
-                },
-                {
-                  "hour": 18,
-                  "detections": 0
-                },
-                {
-                  "hour": 19,
-                  "detections": 0
-                },
-                {
-                  "hour": 20,
-                  "detections": 0
-                },
-                {
-                  "hour": 21,
-                  "detections": 0
-                },
-                {
-                  "hour": 22,
-                  "detections": 0
-                },
-                {
-                  "hour": 23,
-                  "detections": 0
-                }
-              ],
-              "change_percent": 15.4
+              "change_percent": 9.3
             },
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 60,
+              "detections": 61,
               "active_days": 7,
-              "average_confidence": 0.858,
+              "average_confidence": 0.857,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -11440,7 +11440,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 6
+                  "detections": 7
                 },
                 {
                   "hour": 15,
@@ -11479,7 +11479,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 160.9
+              "change_percent": 165.2
             },
             {
               "common_name": "Yellow-throated Toucan",
@@ -12044,9 +12044,9 @@
             {
               "common_name": "Black-headed Saltator",
               "scientific_name": "Saltator atriceps",
-              "detections": 16,
-              "active_days": 1,
-              "average_confidence": 0.9,
+              "detections": 17,
+              "active_days": 2,
+              "average_confidence": 0.897,
               "photo_url": "https://media.birdweather.com/species/1104/Black-headedSaltator-standard-3159be3001c869c7db8f9d22173fe6d6.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/1104/Black-headedSaltator-standard-3159be3001c869c7db8f9d22173fe6d6.jpg",
@@ -12104,7 +12104,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 0
+                  "detections": 1
                 },
                 {
                   "hour": 13,
@@ -12151,14 +12151,14 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -80.0
+              "change_percent": -78.8
             }
           ],
           "species": [
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2280,
+              "detections": 2317,
               "active_days": 7,
               "average_confidence": 0.881,
               "first_seen_date": "2026-05-30"
@@ -12180,27 +12180,27 @@
               "first_seen_date": "2026-05-28"
             },
             {
-              "common_name": "Social Flycatcher",
-              "scientific_name": "Myiozetetes similis",
-              "detections": 127,
-              "active_days": 6,
-              "average_confidence": 0.839,
-              "first_seen_date": "2026-05-28"
-            },
-            {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 120,
+              "detections": 129,
               "active_days": 7,
-              "average_confidence": 0.829,
+              "average_confidence": 0.828,
               "first_seen_date": "2026-05-29"
+            },
+            {
+              "common_name": "Social Flycatcher",
+              "scientific_name": "Myiozetetes similis",
+              "detections": 129,
+              "active_days": 7,
+              "average_confidence": 0.84,
+              "first_seen_date": "2026-05-28"
             },
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 60,
+              "detections": 61,
               "active_days": 7,
-              "average_confidence": 0.858,
+              "average_confidence": 0.857,
               "first_seen_date": "2026-05-28"
             },
             {
@@ -12246,9 +12246,9 @@
             {
               "common_name": "Black-headed Saltator",
               "scientific_name": "Saltator atriceps",
-              "detections": 16,
-              "active_days": 1,
-              "average_confidence": 0.9,
+              "detections": 17,
+              "active_days": 2,
+              "average_confidence": 0.897,
               "first_seen_date": "2026-08-14"
             },
             {
@@ -12388,6 +12388,14 @@
               "first_seen_date": "2026-09-19"
             },
             {
+              "common_name": "Yellow-bellied Sapsucker",
+              "scientific_name": "Sphyrapicus varius",
+              "detections": 2,
+              "active_days": 2,
+              "average_confidence": 0.762,
+              "first_seen_date": "2026-09-28"
+            },
+            {
               "common_name": "Black-cheeked Woodpecker",
               "scientific_name": "Melanerpes pucherani",
               "detections": 1,
@@ -12474,14 +12482,6 @@
               "active_days": 1,
               "average_confidence": 0.728,
               "first_seen_date": "2026-08-16"
-            },
-            {
-              "common_name": "Yellow-bellied Sapsucker",
-              "scientific_name": "Sphyrapicus varius",
-              "detections": 1,
-              "active_days": 1,
-              "average_confidence": 0.746,
-              "first_seen_date": "2026-09-28"
             }
           ]
         },
@@ -12489,7 +12489,7 @@
           "label": "Last 30 days",
           "start_date": "2026-11-28",
           "end_date": "2026-12-27",
-          "total_detections": 16243,
+          "total_detections": 16294,
           "species_count": 70,
           "active_days": 30,
           "average_confidence": 0.886,
@@ -12641,8 +12641,8 @@
             },
             {
               "date": "2026-12-27",
-              "detections": 85,
-              "species_count": 5
+              "detections": 136,
+              "species_count": 8
             }
           ],
           "hourly_activity": [
@@ -12698,28 +12698,28 @@
             },
             {
               "hour": 10,
-              "detections": 564,
+              "detections": 574,
               "species_count": 23
             },
             {
               "hour": 11,
-              "detections": 763,
+              "detections": 779,
               "species_count": 24
             },
             {
               "hour": 12,
-              "detections": 508,
+              "detections": 523,
               "species_count": 20
             },
             {
               "hour": 13,
-              "detections": 700,
+              "detections": 706,
               "species_count": 16
             },
             {
               "hour": 14,
-              "detections": 1440,
-              "species_count": 22
+              "detections": 1444,
+              "species_count": 23
             },
             {
               "hour": 15,
@@ -12775,7 +12775,7 @@
             "previous_start_date": "2026-10-29",
             "previous_end_date": "2026-11-27",
             "previous_detections": 14470,
-            "detection_change_percent": 12.3,
+            "detection_change_percent": 12.6,
             "previous_species_count": 78,
             "species_change": -8
           },
@@ -12909,7 +12909,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 9848,
+              "detections": 9885,
               "active_days": 30,
               "average_confidence": 0.881,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -12961,23 +12961,23 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 277
+                  "detections": 284
                 },
                 {
                   "hour": 11,
-                  "detections": 384
+                  "detections": 396
                 },
                 {
                   "hour": 12,
-                  "detections": 299
+                  "detections": 312
                 },
                 {
                   "hour": 13,
-                  "detections": 332
+                  "detections": 335
                 },
                 {
                   "hour": 14,
-                  "detections": 1183
+                  "detections": 1185
                 },
                 {
                   "hour": 15,
@@ -13016,7 +13016,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 0.4
+              "change_percent": 0.8
             },
             {
               "common_name": "White-winged Dove",
@@ -13245,7 +13245,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 623,
+              "detections": 632,
               "active_days": 29,
               "average_confidence": 0.843,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -13297,19 +13297,19 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 70
+                  "detections": 73
                 },
                 {
                   "hour": 11,
-                  "detections": 67
+                  "detections": 71
                 },
                 {
                   "hour": 12,
-                  "detections": 41
+                  "detections": 42
                 },
                 {
                   "hour": 13,
-                  "detections": 40
+                  "detections": 41
                 },
                 {
                   "hour": 14,
@@ -13352,13 +13352,13 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 41.6
+              "change_percent": 43.6
             },
             {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
-              "detections": 397,
-              "active_days": 23,
+              "detections": 399,
+              "active_days": 24,
               "average_confidence": 0.844,
               "photo_url": "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
               "photo_urls": [
@@ -13421,7 +13421,7 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 91
+                  "detections": 93
                 },
                 {
                   "hour": 14,
@@ -13464,7 +13464,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 77.2
+              "change_percent": 78.1
             },
             {
               "common_name": "Clay-colored Thrush",
@@ -13581,9 +13581,9 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 145,
+              "detections": 146,
               "active_days": 25,
-              "average_confidence": 0.842,
+              "average_confidence": 0.841,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -13649,7 +13649,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 8
+                  "detections": 9
                 },
                 {
                   "hour": 15,
@@ -13688,13 +13688,13 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -72.9
+              "change_percent": -72.8
             },
             {
               "common_name": "Black-headed Saltator",
               "scientific_name": "Saltator atriceps",
-              "detections": 141,
-              "active_days": 12,
+              "detections": 142,
+              "active_days": 13,
               "average_confidence": 0.892,
               "photo_url": "https://media.birdweather.com/species/1104/Black-headedSaltator-standard-3159be3001c869c7db8f9d22173fe6d6.jpg",
               "photo_urls": [
@@ -13753,7 +13753,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 6
+                  "detections": 7
                 },
                 {
                   "hour": 13,
@@ -13800,7 +13800,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 1466.7
+              "change_percent": 1477.8
             },
             {
               "common_name": "Tropical Mockingbird",
@@ -14255,7 +14255,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 9848,
+              "detections": 9885,
               "active_days": 30,
               "average_confidence": 0.881,
               "first_seen_date": "2026-05-30"
@@ -14279,7 +14279,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 623,
+              "detections": 632,
               "active_days": 29,
               "average_confidence": 0.843,
               "first_seen_date": "2026-05-29"
@@ -14287,8 +14287,8 @@
             {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
-              "detections": 397,
-              "active_days": 23,
+              "detections": 399,
+              "active_days": 24,
               "average_confidence": 0.844,
               "first_seen_date": "2026-05-28"
             },
@@ -14303,16 +14303,16 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 145,
+              "detections": 146,
               "active_days": 25,
-              "average_confidence": 0.842,
+              "average_confidence": 0.841,
               "first_seen_date": "2026-05-28"
             },
             {
               "common_name": "Black-headed Saltator",
               "scientific_name": "Saltator atriceps",
-              "detections": 141,
-              "active_days": 12,
+              "detections": 142,
+              "active_days": 13,
               "average_confidence": 0.892,
               "first_seen_date": "2026-08-14"
             },
@@ -14589,6 +14589,14 @@
               "first_seen_date": "2026-09-20"
             },
             {
+              "common_name": "Yellow-bellied Sapsucker",
+              "scientific_name": "Sphyrapicus varius",
+              "detections": 4,
+              "active_days": 3,
+              "average_confidence": 0.765,
+              "first_seen_date": "2026-09-28"
+            },
+            {
               "common_name": "Blue-black Grassquit",
               "scientific_name": "Volatinia jacarina",
               "detections": 3,
@@ -14611,14 +14619,6 @@
               "active_days": 3,
               "average_confidence": 0.739,
               "first_seen_date": "2026-05-30"
-            },
-            {
-              "common_name": "Yellow-bellied Sapsucker",
-              "scientific_name": "Sphyrapicus varius",
-              "detections": 3,
-              "active_days": 2,
-              "average_confidence": 0.76,
-              "first_seen_date": "2026-09-28"
             },
             {
               "common_name": "Green Honeycreeper",
@@ -14818,7 +14818,7 @@
           "label": "All data",
           "start_date": "2025-12-03",
           "end_date": "2026-12-27",
-          "total_detections": 181274,
+          "total_detections": 181325,
           "species_count": 322,
           "active_days": 358,
           "average_confidence": 0.841,
@@ -16770,8 +16770,8 @@
             },
             {
               "date": "2026-12-27",
-              "detections": 85,
-              "species_count": 5
+              "detections": 136,
+              "species_count": 8
             }
           ],
           "hourly_activity": [
@@ -16827,27 +16827,27 @@
             },
             {
               "hour": 10,
-              "detections": 6264,
+              "detections": 6274,
               "species_count": 135
             },
             {
               "hour": 11,
-              "detections": 6823,
+              "detections": 6839,
               "species_count": 145
             },
             {
               "hour": 12,
-              "detections": 5247,
+              "detections": 5262,
               "species_count": 132
             },
             {
               "hour": 13,
-              "detections": 5328,
+              "detections": 5334,
               "species_count": 115
             },
             {
               "hour": 14,
-              "detections": 5549,
+              "detections": 5553,
               "species_count": 109
             },
             {
@@ -16913,7 +16913,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 33357,
+              "detections": 33394,
               "first_seen_date": "2026-05-30",
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -17017,7 +17017,7 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 5631,
+              "detections": 5632,
               "first_seen_date": "2026-05-28",
               "average_confidence": 0.852,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -17043,7 +17043,7 @@
             {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
-              "detections": 3430,
+              "detections": 3432,
               "first_seen_date": "2026-05-28",
               "average_confidence": 0.846,
               "photo_url": "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
@@ -17129,7 +17129,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 33357,
+              "detections": 33394,
               "active_days": 168,
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -17181,23 +17181,23 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 1426
+                  "detections": 1433
                 },
                 {
                   "hour": 11,
-                  "detections": 1821
+                  "detections": 1833
                 },
                 {
                   "hour": 12,
-                  "detections": 1641
+                  "detections": 1654
                 },
                 {
                   "hour": 13,
-                  "detections": 2017
+                  "detections": 2020
                 },
                 {
                   "hour": 14,
-                  "detections": 2447
+                  "detections": 2449
                 },
                 {
                   "hour": 15,
@@ -18025,7 +18025,7 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 5631,
+              "detections": 5632,
               "active_days": 170,
               "average_confidence": 0.852,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -18093,7 +18093,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 493
+                  "detections": 494
                 },
                 {
                   "hour": 15,
@@ -18249,8 +18249,8 @@
             {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
-              "detections": 3430,
-              "active_days": 176,
+              "detections": 3432,
+              "active_days": 177,
               "average_confidence": 0.846,
               "photo_url": "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
               "photo_urls": [
@@ -18313,7 +18313,7 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 298
+                  "detections": 300
                 },
                 {
                   "hour": 14,
@@ -18475,7 +18475,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 33357,
+              "detections": 33394,
               "active_days": 168,
               "average_confidence": 0.874,
               "first_seen_date": "2026-05-30"
@@ -18539,7 +18539,7 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 5631,
+              "detections": 5632,
               "active_days": 170,
               "average_confidence": 0.852,
               "first_seen_date": "2026-05-28"
@@ -18555,8 +18555,8 @@
             {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
-              "detections": 3430,
-              "active_days": 176,
+              "detections": 3432,
+              "active_days": 177,
               "average_confidence": 0.846,
               "first_seen_date": "2026-05-28"
             },
@@ -18595,7 +18595,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 1392,
+              "detections": 1401,
               "active_days": 148,
               "average_confidence": 0.837,
               "first_seen_date": "2026-05-29"
@@ -18739,8 +18739,8 @@
             {
               "common_name": "Black-headed Saltator",
               "scientific_name": "Saltator atriceps",
-              "detections": 394,
-              "active_days": 30,
+              "detections": 395,
+              "active_days": 31,
               "average_confidence": 0.895,
               "first_seen_date": "2026-08-14"
             },
@@ -19753,6 +19753,14 @@
               "first_seen_date": "2026-06-13"
             },
             {
+              "common_name": "Yellow-bellied Sapsucker",
+              "scientific_name": "Sphyrapicus varius",
+              "detections": 11,
+              "active_days": 10,
+              "average_confidence": 0.757,
+              "first_seen_date": "2026-09-28"
+            },
+            {
               "common_name": "Common Greenshank",
               "scientific_name": "Tringa nebularia",
               "detections": 10,
@@ -19775,14 +19783,6 @@
               "active_days": 8,
               "average_confidence": 0.815,
               "first_seen_date": "2026-06-20"
-            },
-            {
-              "common_name": "Yellow-bellied Sapsucker",
-              "scientific_name": "Sphyrapicus varius",
-              "detections": 10,
-              "active_days": 9,
-              "average_confidence": 0.754,
-              "first_seen_date": "2026-09-28"
             },
             {
               "common_name": "Eurasian Wigeon",
@@ -21063,7 +21063,7 @@
           "label": "Last 7 days",
           "start_date": "2026-12-21",
           "end_date": "2026-12-27",
-          "total_detections": 3267,
+          "total_detections": 3318,
           "species_count": 41,
           "active_days": 7,
           "average_confidence": 0.88,
@@ -21100,8 +21100,8 @@
             },
             {
               "date": "2026-12-27",
-              "detections": 85,
-              "species_count": 5
+              "detections": 136,
+              "species_count": 8
             }
           ],
           "hourly_activity": [
@@ -21157,28 +21157,28 @@
             },
             {
               "hour": 10,
-              "detections": 102,
+              "detections": 112,
               "species_count": 10
             },
             {
               "hour": 11,
-              "detections": 136,
+              "detections": 152,
               "species_count": 9
             },
             {
               "hour": 12,
-              "detections": 93,
-              "species_count": 5
+              "detections": 108,
+              "species_count": 6
             },
             {
               "hour": 13,
-              "detections": 110,
+              "detections": 116,
               "species_count": 7
             },
             {
               "hour": 14,
-              "detections": 307,
-              "species_count": 10
+              "detections": 311,
+              "species_count": 11
             },
             {
               "hour": 15,
@@ -21234,7 +21234,7 @@
             "previous_start_date": "2026-12-14",
             "previous_end_date": "2026-12-20",
             "previous_detections": 4774,
-            "detection_change_percent": -31.6,
+            "detection_change_percent": -30.5,
             "previous_species_count": 44,
             "species_change": -3
           },
@@ -21283,13 +21283,6 @@
               "reason": "Lower aggregate confidence"
             },
             {
-              "common_name": "Yellow-bellied Sapsucker",
-              "scientific_name": "Sphyrapicus varius",
-              "detections": 1,
-              "average_confidence": 0.746,
-              "reason": "Lower aggregate confidence"
-            },
-            {
               "common_name": "Green Honeycreeper",
               "scientific_name": "Chlorophanes spiza",
               "detections": 1,
@@ -21301,6 +21294,13 @@
               "scientific_name": "Melanerpes rubricapillus",
               "detections": 1,
               "average_confidence": 0.758,
+              "reason": "Rare in this period"
+            },
+            {
+              "common_name": "Yellow-bellied Sapsucker",
+              "scientific_name": "Sphyrapicus varius",
+              "detections": 2,
+              "average_confidence": 0.762,
               "reason": "Rare in this period"
             },
             {
@@ -21329,7 +21329,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2280,
+              "detections": 2317,
               "active_days": 7,
               "average_confidence": 0.881,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -21381,23 +21381,23 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 66
+                  "detections": 73
                 },
                 {
                   "hour": 11,
-                  "detections": 86
+                  "detections": 98
                 },
                 {
                   "hour": 12,
-                  "detections": 71
+                  "detections": 84
                 },
                 {
                   "hour": 13,
-                  "detections": 44
+                  "detections": 47
                 },
                 {
                   "hour": 14,
-                  "detections": 238
+                  "detections": 240
                 },
                 {
                   "hour": 15,
@@ -21436,7 +21436,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 2.5
+              "change_percent": 4.2
             },
             {
               "common_name": "Bats",
@@ -21663,11 +21663,123 @@
               "change_percent": -90.4
             },
             {
+              "common_name": "Great-tailed Grackle",
+              "scientific_name": "Quiscalus mexicanus",
+              "detections": 129,
+              "active_days": 7,
+              "average_confidence": 0.828,
+              "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
+              "photo_urls": [
+                "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
+                "https://media.birdweather.com/species/254/Great-tailedGrackle-png200-ca2dc12559d8d2db107eefc8eff73513.png",
+                "https://media.birdweather.com/species/254/Great-tailedGrackle-thumbnail-388529862f53a8a975b80daf9e76e3ac.jpg"
+              ],
+              "hourly_activity": [
+                {
+                  "hour": 0,
+                  "detections": 0
+                },
+                {
+                  "hour": 1,
+                  "detections": 0
+                },
+                {
+                  "hour": 2,
+                  "detections": 0
+                },
+                {
+                  "hour": 3,
+                  "detections": 0
+                },
+                {
+                  "hour": 4,
+                  "detections": 0
+                },
+                {
+                  "hour": 5,
+                  "detections": 3
+                },
+                {
+                  "hour": 6,
+                  "detections": 16
+                },
+                {
+                  "hour": 7,
+                  "detections": 13
+                },
+                {
+                  "hour": 8,
+                  "detections": 12
+                },
+                {
+                  "hour": 9,
+                  "detections": 13
+                },
+                {
+                  "hour": 10,
+                  "detections": 14
+                },
+                {
+                  "hour": 11,
+                  "detections": 13
+                },
+                {
+                  "hour": 12,
+                  "detections": 10
+                },
+                {
+                  "hour": 13,
+                  "detections": 14
+                },
+                {
+                  "hour": 14,
+                  "detections": 6
+                },
+                {
+                  "hour": 15,
+                  "detections": 3
+                },
+                {
+                  "hour": 16,
+                  "detections": 12
+                },
+                {
+                  "hour": 17,
+                  "detections": 0
+                },
+                {
+                  "hour": 18,
+                  "detections": 0
+                },
+                {
+                  "hour": 19,
+                  "detections": 0
+                },
+                {
+                  "hour": 20,
+                  "detections": 0
+                },
+                {
+                  "hour": 21,
+                  "detections": 0
+                },
+                {
+                  "hour": 22,
+                  "detections": 0
+                },
+                {
+                  "hour": 23,
+                  "detections": 0
+                }
+              ],
+              "change_percent": 24.0
+            },
+            {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
-              "detections": 127,
-              "active_days": 6,
-              "average_confidence": 0.839,
+              "detections": 129,
+              "active_days": 7,
+              "average_confidence": 0.84,
               "photo_url": "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
@@ -21729,7 +21841,7 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 7
+                  "detections": 9
                 },
                 {
                   "hour": 14,
@@ -21772,126 +21884,14 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 7.6
-            },
-            {
-              "common_name": "Great-tailed Grackle",
-              "scientific_name": "Quiscalus mexicanus",
-              "detections": 120,
-              "active_days": 7,
-              "average_confidence": 0.829,
-              "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
-              "photo_urls": [
-                "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
-                "https://media.birdweather.com/species/254/Great-tailedGrackle-png200-ca2dc12559d8d2db107eefc8eff73513.png",
-                "https://media.birdweather.com/species/254/Great-tailedGrackle-thumbnail-388529862f53a8a975b80daf9e76e3ac.jpg"
-              ],
-              "hourly_activity": [
-                {
-                  "hour": 0,
-                  "detections": 0
-                },
-                {
-                  "hour": 1,
-                  "detections": 0
-                },
-                {
-                  "hour": 2,
-                  "detections": 0
-                },
-                {
-                  "hour": 3,
-                  "detections": 0
-                },
-                {
-                  "hour": 4,
-                  "detections": 0
-                },
-                {
-                  "hour": 5,
-                  "detections": 3
-                },
-                {
-                  "hour": 6,
-                  "detections": 16
-                },
-                {
-                  "hour": 7,
-                  "detections": 13
-                },
-                {
-                  "hour": 8,
-                  "detections": 12
-                },
-                {
-                  "hour": 9,
-                  "detections": 13
-                },
-                {
-                  "hour": 10,
-                  "detections": 11
-                },
-                {
-                  "hour": 11,
-                  "detections": 9
-                },
-                {
-                  "hour": 12,
-                  "detections": 9
-                },
-                {
-                  "hour": 13,
-                  "detections": 13
-                },
-                {
-                  "hour": 14,
-                  "detections": 6
-                },
-                {
-                  "hour": 15,
-                  "detections": 3
-                },
-                {
-                  "hour": 16,
-                  "detections": 12
-                },
-                {
-                  "hour": 17,
-                  "detections": 0
-                },
-                {
-                  "hour": 18,
-                  "detections": 0
-                },
-                {
-                  "hour": 19,
-                  "detections": 0
-                },
-                {
-                  "hour": 20,
-                  "detections": 0
-                },
-                {
-                  "hour": 21,
-                  "detections": 0
-                },
-                {
-                  "hour": 22,
-                  "detections": 0
-                },
-                {
-                  "hour": 23,
-                  "detections": 0
-                }
-              ],
-              "change_percent": 15.4
+              "change_percent": 9.3
             },
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 60,
+              "detections": 61,
               "active_days": 7,
-              "average_confidence": 0.858,
+              "average_confidence": 0.857,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -21957,7 +21957,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 6
+                  "detections": 7
                 },
                 {
                   "hour": 15,
@@ -21996,7 +21996,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 160.9
+              "change_percent": 165.2
             },
             {
               "common_name": "Yellow-throated Toucan",
@@ -22561,9 +22561,9 @@
             {
               "common_name": "Black-headed Saltator",
               "scientific_name": "Saltator atriceps",
-              "detections": 16,
-              "active_days": 1,
-              "average_confidence": 0.9,
+              "detections": 17,
+              "active_days": 2,
+              "average_confidence": 0.897,
               "photo_url": "https://media.birdweather.com/species/1104/Black-headedSaltator-standard-3159be3001c869c7db8f9d22173fe6d6.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/1104/Black-headedSaltator-standard-3159be3001c869c7db8f9d22173fe6d6.jpg",
@@ -22621,7 +22621,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 0
+                  "detections": 1
                 },
                 {
                   "hour": 13,
@@ -22668,14 +22668,14 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -80.0
+              "change_percent": -78.8
             }
           ],
           "species": [
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2280,
+              "detections": 2317,
               "active_days": 7,
               "average_confidence": 0.881,
               "first_seen_date": "2026-08-12"
@@ -22697,27 +22697,27 @@
               "first_seen_date": "2026-08-12"
             },
             {
-              "common_name": "Social Flycatcher",
-              "scientific_name": "Myiozetetes similis",
-              "detections": 127,
-              "active_days": 6,
-              "average_confidence": 0.839,
+              "common_name": "Great-tailed Grackle",
+              "scientific_name": "Quiscalus mexicanus",
+              "detections": 129,
+              "active_days": 7,
+              "average_confidence": 0.828,
               "first_seen_date": "2026-08-12"
             },
             {
-              "common_name": "Great-tailed Grackle",
-              "scientific_name": "Quiscalus mexicanus",
-              "detections": 120,
+              "common_name": "Social Flycatcher",
+              "scientific_name": "Myiozetetes similis",
+              "detections": 129,
               "active_days": 7,
-              "average_confidence": 0.829,
+              "average_confidence": 0.84,
               "first_seen_date": "2026-08-12"
             },
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 60,
+              "detections": 61,
               "active_days": 7,
-              "average_confidence": 0.858,
+              "average_confidence": 0.857,
               "first_seen_date": "2026-08-13"
             },
             {
@@ -22763,9 +22763,9 @@
             {
               "common_name": "Black-headed Saltator",
               "scientific_name": "Saltator atriceps",
-              "detections": 16,
-              "active_days": 1,
-              "average_confidence": 0.9,
+              "detections": 17,
+              "active_days": 2,
+              "average_confidence": 0.897,
               "first_seen_date": "2026-08-14"
             },
             {
@@ -22905,6 +22905,14 @@
               "first_seen_date": "2026-09-19"
             },
             {
+              "common_name": "Yellow-bellied Sapsucker",
+              "scientific_name": "Sphyrapicus varius",
+              "detections": 2,
+              "active_days": 2,
+              "average_confidence": 0.762,
+              "first_seen_date": "2026-09-28"
+            },
+            {
               "common_name": "Black-cheeked Woodpecker",
               "scientific_name": "Melanerpes pucherani",
               "detections": 1,
@@ -22991,14 +22999,6 @@
               "active_days": 1,
               "average_confidence": 0.728,
               "first_seen_date": "2026-08-16"
-            },
-            {
-              "common_name": "Yellow-bellied Sapsucker",
-              "scientific_name": "Sphyrapicus varius",
-              "detections": 1,
-              "active_days": 1,
-              "average_confidence": 0.746,
-              "first_seen_date": "2026-09-28"
             }
           ]
         },
@@ -23006,7 +23006,7 @@
           "label": "Last 30 days",
           "start_date": "2026-11-28",
           "end_date": "2026-12-27",
-          "total_detections": 16243,
+          "total_detections": 16294,
           "species_count": 70,
           "active_days": 30,
           "average_confidence": 0.886,
@@ -23158,8 +23158,8 @@
             },
             {
               "date": "2026-12-27",
-              "detections": 85,
-              "species_count": 5
+              "detections": 136,
+              "species_count": 8
             }
           ],
           "hourly_activity": [
@@ -23215,28 +23215,28 @@
             },
             {
               "hour": 10,
-              "detections": 564,
+              "detections": 574,
               "species_count": 23
             },
             {
               "hour": 11,
-              "detections": 763,
+              "detections": 779,
               "species_count": 24
             },
             {
               "hour": 12,
-              "detections": 508,
+              "detections": 523,
               "species_count": 20
             },
             {
               "hour": 13,
-              "detections": 700,
+              "detections": 706,
               "species_count": 16
             },
             {
               "hour": 14,
-              "detections": 1440,
-              "species_count": 22
+              "detections": 1444,
+              "species_count": 23
             },
             {
               "hour": 15,
@@ -23292,7 +23292,7 @@
             "previous_start_date": "2026-10-29",
             "previous_end_date": "2026-11-27",
             "previous_detections": 14470,
-            "detection_change_percent": 12.3,
+            "detection_change_percent": 12.6,
             "previous_species_count": 78,
             "species_change": -8
           },
@@ -23465,7 +23465,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 9848,
+              "detections": 9885,
               "active_days": 30,
               "average_confidence": 0.881,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -23517,23 +23517,23 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 277
+                  "detections": 284
                 },
                 {
                   "hour": 11,
-                  "detections": 384
+                  "detections": 396
                 },
                 {
                   "hour": 12,
-                  "detections": 299
+                  "detections": 312
                 },
                 {
                   "hour": 13,
-                  "detections": 332
+                  "detections": 335
                 },
                 {
                   "hour": 14,
-                  "detections": 1183
+                  "detections": 1185
                 },
                 {
                   "hour": 15,
@@ -23572,7 +23572,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 0.4
+              "change_percent": 0.8
             },
             {
               "common_name": "White-winged Dove",
@@ -23801,7 +23801,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 623,
+              "detections": 632,
               "active_days": 29,
               "average_confidence": 0.843,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -23853,19 +23853,19 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 70
+                  "detections": 73
                 },
                 {
                   "hour": 11,
-                  "detections": 67
+                  "detections": 71
                 },
                 {
                   "hour": 12,
-                  "detections": 41
+                  "detections": 42
                 },
                 {
                   "hour": 13,
-                  "detections": 40
+                  "detections": 41
                 },
                 {
                   "hour": 14,
@@ -23908,13 +23908,13 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 41.6
+              "change_percent": 43.6
             },
             {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
-              "detections": 397,
-              "active_days": 23,
+              "detections": 399,
+              "active_days": 24,
               "average_confidence": 0.844,
               "photo_url": "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
               "photo_urls": [
@@ -23977,7 +23977,7 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 91
+                  "detections": 93
                 },
                 {
                   "hour": 14,
@@ -24020,7 +24020,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 77.2
+              "change_percent": 78.1
             },
             {
               "common_name": "Clay-colored Thrush",
@@ -24137,9 +24137,9 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 145,
+              "detections": 146,
               "active_days": 25,
-              "average_confidence": 0.842,
+              "average_confidence": 0.841,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -24205,7 +24205,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 8
+                  "detections": 9
                 },
                 {
                   "hour": 15,
@@ -24244,13 +24244,13 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -72.9
+              "change_percent": -72.8
             },
             {
               "common_name": "Black-headed Saltator",
               "scientific_name": "Saltator atriceps",
-              "detections": 141,
-              "active_days": 12,
+              "detections": 142,
+              "active_days": 13,
               "average_confidence": 0.892,
               "photo_url": "https://media.birdweather.com/species/1104/Black-headedSaltator-standard-3159be3001c869c7db8f9d22173fe6d6.jpg",
               "photo_urls": [
@@ -24309,7 +24309,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 6
+                  "detections": 7
                 },
                 {
                   "hour": 13,
@@ -24356,7 +24356,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 1466.7
+              "change_percent": 1477.8
             },
             {
               "common_name": "Tropical Mockingbird",
@@ -24811,7 +24811,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 9848,
+              "detections": 9885,
               "active_days": 30,
               "average_confidence": 0.881,
               "first_seen_date": "2026-08-12"
@@ -24835,7 +24835,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 623,
+              "detections": 632,
               "active_days": 29,
               "average_confidence": 0.843,
               "first_seen_date": "2026-08-12"
@@ -24843,8 +24843,8 @@
             {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
-              "detections": 397,
-              "active_days": 23,
+              "detections": 399,
+              "active_days": 24,
               "average_confidence": 0.844,
               "first_seen_date": "2026-08-12"
             },
@@ -24859,16 +24859,16 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 145,
+              "detections": 146,
               "active_days": 25,
-              "average_confidence": 0.842,
+              "average_confidence": 0.841,
               "first_seen_date": "2026-08-13"
             },
             {
               "common_name": "Black-headed Saltator",
               "scientific_name": "Saltator atriceps",
-              "detections": 141,
-              "active_days": 12,
+              "detections": 142,
+              "active_days": 13,
               "average_confidence": 0.892,
               "first_seen_date": "2026-08-14"
             },
@@ -25145,6 +25145,14 @@
               "first_seen_date": "2026-09-20"
             },
             {
+              "common_name": "Yellow-bellied Sapsucker",
+              "scientific_name": "Sphyrapicus varius",
+              "detections": 4,
+              "active_days": 3,
+              "average_confidence": 0.765,
+              "first_seen_date": "2026-09-28"
+            },
+            {
               "common_name": "Blue-black Grassquit",
               "scientific_name": "Volatinia jacarina",
               "detections": 3,
@@ -25167,14 +25175,6 @@
               "active_days": 3,
               "average_confidence": 0.739,
               "first_seen_date": "2026-09-11"
-            },
-            {
-              "common_name": "Yellow-bellied Sapsucker",
-              "scientific_name": "Sphyrapicus varius",
-              "detections": 3,
-              "active_days": 2,
-              "average_confidence": 0.76,
-              "first_seen_date": "2026-09-28"
             },
             {
               "common_name": "Green Honeycreeper",
@@ -25374,7 +25374,7 @@
           "label": "All data",
           "start_date": "2026-08-12",
           "end_date": "2026-12-27",
-          "total_detections": 59160,
+          "total_detections": 59211,
           "species_count": 149,
           "active_days": 136,
           "average_confidence": 0.874,
@@ -26066,8 +26066,8 @@
             },
             {
               "date": "2026-12-27",
-              "detections": 85,
-              "species_count": 5
+              "detections": 136,
+              "species_count": 8
             }
           ],
           "hourly_activity": [
@@ -26123,27 +26123,27 @@
             },
             {
               "hour": 10,
-              "detections": 2745,
+              "detections": 2755,
               "species_count": 52
             },
             {
               "hour": 11,
-              "detections": 2912,
+              "detections": 2928,
               "species_count": 50
             },
             {
               "hour": 12,
-              "detections": 2506,
+              "detections": 2521,
               "species_count": 50
             },
             {
               "hour": 13,
-              "detections": 3433,
+              "detections": 3439,
               "species_count": 48
             },
             {
               "hour": 14,
-              "detections": 3699,
+              "detections": 3703,
               "species_count": 56
             },
             {
@@ -26209,7 +26209,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 33056,
+              "detections": 33093,
               "first_seen_date": "2026-08-12",
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -26261,9 +26261,9 @@
             {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
-              "detections": 1528,
+              "detections": 1530,
               "first_seen_date": "2026-08-12",
-              "average_confidence": 0.846,
+              "average_confidence": 0.847,
               "photo_url": "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
@@ -26274,7 +26274,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 1310,
+              "detections": 1319,
               "first_seen_date": "2026-08-12",
               "average_confidence": 0.839,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -26287,7 +26287,7 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 966,
+              "detections": 967,
               "first_seen_date": "2026-08-13",
               "average_confidence": 0.836,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -26352,7 +26352,7 @@
             {
               "common_name": "Black-headed Saltator",
               "scientific_name": "Saltator atriceps",
-              "detections": 394,
+              "detections": 395,
               "first_seen_date": "2026-08-14",
               "average_confidence": 0.895,
               "photo_url": "https://media.birdweather.com/species/1104/Black-headedSaltator-standard-3159be3001c869c7db8f9d22173fe6d6.jpg",
@@ -26425,7 +26425,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 33056,
+              "detections": 33093,
               "active_days": 136,
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -26477,23 +26477,23 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 1418
+                  "detections": 1425
                 },
                 {
                   "hour": 11,
-                  "detections": 1814
+                  "detections": 1826
                 },
                 {
                   "hour": 12,
-                  "detections": 1607
+                  "detections": 1620
                 },
                 {
                   "hour": 13,
-                  "detections": 2008
+                  "detections": 2011
                 },
                 {
                   "hour": 14,
-                  "detections": 2416
+                  "detections": 2418
                 },
                 {
                   "hour": 15,
@@ -26873,9 +26873,9 @@
             {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
-              "detections": 1528,
-              "active_days": 114,
-              "average_confidence": 0.846,
+              "detections": 1530,
+              "active_days": 115,
+              "average_confidence": 0.847,
               "photo_url": "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
               "photo_urls": [
                 "https://media.birdweather.com/species/121/SocialFlycatcher-standard-6e107581e61c9f556b3a0af5200f486a.jpg",
@@ -26937,7 +26937,7 @@
                 },
                 {
                   "hour": 13,
-                  "detections": 161
+                  "detections": 163
                 },
                 {
                   "hour": 14,
@@ -26985,7 +26985,7 @@
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 1310,
+              "detections": 1319,
               "active_days": 113,
               "average_confidence": 0.839,
               "photo_url": "https://media.birdweather.com/species/254/Great-tailedGrackle-standard-84167b7e46a2aae7f30286e714478461.jpg",
@@ -27037,19 +27037,19 @@
                 },
                 {
                   "hour": 10,
-                  "detections": 110
+                  "detections": 113
                 },
                 {
                   "hour": 11,
-                  "detections": 93
+                  "detections": 97
                 },
                 {
                   "hour": 12,
-                  "detections": 65
+                  "detections": 66
                 },
                 {
                   "hour": 13,
-                  "detections": 59
+                  "detections": 60
                 },
                 {
                   "hour": 14,
@@ -27097,7 +27097,7 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 966,
+              "detections": 967,
               "active_days": 108,
               "average_confidence": 0.836,
               "photo_url": "https://media.birdweather.com/species/451/Blue-grayTanager-standard-04bc83ed9930251b50b0a08bf40fec04.jpg",
@@ -27165,7 +27165,7 @@
                 },
                 {
                   "hour": 14,
-                  "detections": 191
+                  "detections": 192
                 },
                 {
                   "hour": 15,
@@ -27657,8 +27657,8 @@
             {
               "common_name": "Black-headed Saltator",
               "scientific_name": "Saltator atriceps",
-              "detections": 394,
-              "active_days": 30,
+              "detections": 395,
+              "active_days": 31,
               "average_confidence": 0.895,
               "photo_url": "https://media.birdweather.com/species/1104/Black-headedSaltator-standard-3159be3001c869c7db8f9d22173fe6d6.jpg",
               "photo_urls": [
@@ -27717,7 +27717,7 @@
                 },
                 {
                   "hour": 12,
-                  "detections": 42
+                  "detections": 43
                 },
                 {
                   "hour": 13,
@@ -27771,7 +27771,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 33056,
+              "detections": 33093,
               "active_days": 136,
               "average_confidence": 0.874,
               "first_seen_date": "2026-08-12"
@@ -27803,15 +27803,15 @@
             {
               "common_name": "Social Flycatcher",
               "scientific_name": "Myiozetetes similis",
-              "detections": 1528,
-              "active_days": 114,
-              "average_confidence": 0.846,
+              "detections": 1530,
+              "active_days": 115,
+              "average_confidence": 0.847,
               "first_seen_date": "2026-08-12"
             },
             {
               "common_name": "Great-tailed Grackle",
               "scientific_name": "Quiscalus mexicanus",
-              "detections": 1310,
+              "detections": 1319,
               "active_days": 113,
               "average_confidence": 0.839,
               "first_seen_date": "2026-08-12"
@@ -27819,7 +27819,7 @@
             {
               "common_name": "Blue-gray Tanager",
               "scientific_name": "Thraupis episcopus",
-              "detections": 966,
+              "detections": 967,
               "active_days": 108,
               "average_confidence": 0.836,
               "first_seen_date": "2026-08-13"
@@ -27859,8 +27859,8 @@
             {
               "common_name": "Black-headed Saltator",
               "scientific_name": "Saltator atriceps",
-              "detections": 394,
-              "active_days": 30,
+              "detections": 395,
+              "active_days": 31,
               "average_confidence": 0.895,
               "first_seen_date": "2026-08-14"
             },
@@ -28187,9 +28187,9 @@
             {
               "common_name": "Yellow-bellied Sapsucker",
               "scientific_name": "Sphyrapicus varius",
-              "detections": 10,
-              "active_days": 9,
-              "average_confidence": 0.754,
+              "detections": 11,
+              "active_days": 10,
+              "average_confidence": 0.757,
               "first_seen_date": "2026-09-28"
             },
             {
