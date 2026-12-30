@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generated_date": "2026-12-29",
-  "generated_hour": 16,
+  "generated_hour": 20,
   "timezone": "America/Costa_Rica",
   "latest_observation_date": "2026-12-29",
   "default_period": "7d",
@@ -29,8 +29,8 @@
       "label": "Last 7 days",
       "start_date": "2026-12-23",
       "end_date": "2026-12-29",
-      "total_detections": 2945,
-      "species_count": 42,
+      "total_detections": 2949,
+      "species_count": 43,
       "active_days": 7,
       "average_confidence": 0.878,
       "daily_activity": [
@@ -66,8 +66,8 @@
         },
         {
           "date": "2026-12-29",
-          "detections": 348,
-          "species_count": 15
+          "detections": 352,
+          "species_count": 16
         }
       ],
       "hourly_activity": [
@@ -153,8 +153,8 @@
         },
         {
           "hour": 16,
-          "detections": 82,
-          "species_count": 11
+          "detections": 86,
+          "species_count": 12
         },
         {
           "hour": 17,
@@ -200,9 +200,9 @@
         "previous_start_date": "2026-12-16",
         "previous_end_date": "2026-12-22",
         "previous_detections": 4649,
-        "detection_change_percent": -36.7,
+        "detection_change_percent": -36.6,
         "previous_species_count": 42,
-        "species_change": 0
+        "species_change": 1
       },
       "new_species_count": 1,
       "new_species": [
@@ -233,6 +233,13 @@
           "scientific_name": "Pionus senilis",
           "detections": 1,
           "average_confidence": 0.728,
+          "reason": "Lower aggregate confidence"
+        },
+        {
+          "common_name": "Common Pauraque",
+          "scientific_name": "Nyctidromus albicollis",
+          "detections": 1,
+          "average_confidence": 0.748,
           "reason": "Lower aggregate confidence"
         },
         {
@@ -269,20 +276,13 @@
           "detections": 1,
           "average_confidence": 0.781,
           "reason": "Rare in this period"
-        },
-        {
-          "common_name": "Sandwich Tern",
-          "scientific_name": "Thalasseus sandvicensis",
-          "detections": 1,
-          "average_confidence": 0.787,
-          "reason": "Rare in this period"
         }
       ],
       "top_species": [
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 2079,
+          "detections": 2082,
           "active_days": 7,
           "average_confidence": 0.877,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -358,7 +358,7 @@
             },
             {
               "hour": 16,
-              "detections": 35
+              "detections": 38
             },
             {
               "hour": 17,
@@ -389,7 +389,7 @@
               "detections": 0
             }
           ],
-          "change_percent": -7.6
+          "change_percent": -7.5
         },
         {
           "common_name": "Bats",
@@ -1628,7 +1628,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 2079,
+          "detections": 2082,
           "active_days": 7,
           "average_confidence": 0.877,
           "first_seen_date": "2026-05-30"
@@ -1874,6 +1874,14 @@
           "first_seen_date": "2026-10-21"
         },
         {
+          "common_name": "Common Pauraque",
+          "scientific_name": "Nyctidromus albicollis",
+          "detections": 1,
+          "active_days": 1,
+          "average_confidence": 0.748,
+          "first_seen_date": "2026-05-28"
+        },
+        {
           "common_name": "Great Horned Owl",
           "scientific_name": "Bubo virginianus",
           "detections": 1,
@@ -1967,7 +1975,7 @@
       "label": "Last 30 days",
       "start_date": "2026-11-30",
       "end_date": "2026-12-29",
-      "total_detections": 16650,
+      "total_detections": 16654,
       "species_count": 74,
       "active_days": 30,
       "average_confidence": 0.885,
@@ -2119,8 +2127,8 @@
         },
         {
           "date": "2026-12-29",
-          "detections": 348,
-          "species_count": 15
+          "detections": 352,
+          "species_count": 16
         }
       ],
       "hourly_activity": [
@@ -2206,8 +2214,8 @@
         },
         {
           "hour": 16,
-          "detections": 766,
-          "species_count": 23
+          "detections": 770,
+          "species_count": 24
         },
         {
           "hour": 17,
@@ -2387,7 +2395,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 10264,
+          "detections": 10267,
           "active_days": 30,
           "average_confidence": 0.881,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -2463,7 +2471,7 @@
             },
             {
               "hour": 16,
-              "detections": 524
+              "detections": 527
             },
             {
               "hour": 17,
@@ -2494,7 +2502,7 @@
               "detections": 0
             }
           ],
-          "change_percent": 6.3
+          "change_percent": 6.4
         },
         {
           "common_name": "White-winged Dove",
@@ -3733,7 +3741,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 10264,
+          "detections": 10267,
           "active_days": 30,
           "average_confidence": 0.881,
           "first_seen_date": "2026-05-30"
@@ -4099,6 +4107,14 @@
           "first_seen_date": "2026-05-30"
         },
         {
+          "common_name": "Common Pauraque",
+          "scientific_name": "Nyctidromus albicollis",
+          "detections": 2,
+          "active_days": 2,
+          "average_confidence": 0.819,
+          "first_seen_date": "2026-05-28"
+        },
+        {
           "common_name": "Green Honeycreeper",
           "scientific_name": "Chlorophanes spiza",
           "detections": 2,
@@ -4161,14 +4177,6 @@
           "active_days": 1,
           "average_confidence": 0.743,
           "first_seen_date": "2026-12-12"
-        },
-        {
-          "common_name": "Common Pauraque",
-          "scientific_name": "Nyctidromus albicollis",
-          "detections": 1,
-          "active_days": 1,
-          "average_confidence": 0.89,
-          "first_seen_date": "2026-05-28"
         },
         {
           "common_name": "Eastern Bluebird",
@@ -4328,7 +4336,7 @@
       "label": "All data",
       "start_date": "2025-12-03",
       "end_date": "2026-12-29",
-      "total_detections": 182135,
+      "total_detections": 182139,
       "species_count": 322,
       "active_days": 360,
       "average_confidence": 0.841,
@@ -6290,8 +6298,8 @@
         },
         {
           "date": "2026-12-29",
-          "detections": 348,
-          "species_count": 15
+          "detections": 352,
+          "species_count": 16
         }
       ],
       "hourly_activity": [
@@ -6377,7 +6385,7 @@
         },
         {
           "hour": 16,
-          "detections": 3986,
+          "detections": 3990,
           "species_count": 108
         },
         {
@@ -6433,7 +6441,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 34025,
+          "detections": 34028,
           "first_seen_date": "2026-05-30",
           "average_confidence": 0.874,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -6649,7 +6657,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 34025,
+          "detections": 34028,
           "active_days": 170,
           "average_confidence": 0.874,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -6725,7 +6733,7 @@
             },
             {
               "hour": 16,
-              "detections": 1221
+              "detections": 1224
             },
             {
               "hour": 17,
@@ -7995,7 +8003,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 34025,
+          "detections": 34028,
           "active_days": 170,
           "average_confidence": 0.874,
           "first_seen_date": "2026-05-30"
@@ -8747,9 +8755,9 @@
         {
           "common_name": "Common Pauraque",
           "scientific_name": "Nyctidromus albicollis",
-          "detections": 56,
-          "active_days": 35,
-          "average_confidence": 0.839,
+          "detections": 57,
+          "active_days": 36,
+          "average_confidence": 0.837,
           "first_seen_date": "2026-05-28"
         },
         {
@@ -10583,8 +10591,8 @@
           "label": "Last 7 days",
           "start_date": "2026-12-23",
           "end_date": "2026-12-29",
-          "total_detections": 2945,
-          "species_count": 42,
+          "total_detections": 2949,
+          "species_count": 43,
           "active_days": 7,
           "average_confidence": 0.878,
           "daily_activity": [
@@ -10620,8 +10628,8 @@
             },
             {
               "date": "2026-12-29",
-              "detections": 348,
-              "species_count": 15
+              "detections": 352,
+              "species_count": 16
             }
           ],
           "hourly_activity": [
@@ -10707,8 +10715,8 @@
             },
             {
               "hour": 16,
-              "detections": 82,
-              "species_count": 11
+              "detections": 86,
+              "species_count": 12
             },
             {
               "hour": 17,
@@ -10754,9 +10762,9 @@
             "previous_start_date": "2026-12-16",
             "previous_end_date": "2026-12-22",
             "previous_detections": 4649,
-            "detection_change_percent": -36.7,
+            "detection_change_percent": -36.6,
             "previous_species_count": 42,
-            "species_change": 0
+            "species_change": 1
           },
           "new_species_count": 1,
           "new_species": [
@@ -10787,6 +10795,13 @@
               "scientific_name": "Pionus senilis",
               "detections": 1,
               "average_confidence": 0.728,
+              "reason": "Lower aggregate confidence"
+            },
+            {
+              "common_name": "Common Pauraque",
+              "scientific_name": "Nyctidromus albicollis",
+              "detections": 1,
+              "average_confidence": 0.748,
               "reason": "Lower aggregate confidence"
             },
             {
@@ -10823,20 +10838,13 @@
               "detections": 1,
               "average_confidence": 0.781,
               "reason": "Rare in this period"
-            },
-            {
-              "common_name": "Sandwich Tern",
-              "scientific_name": "Thalasseus sandvicensis",
-              "detections": 1,
-              "average_confidence": 0.787,
-              "reason": "Rare in this period"
             }
           ],
           "top_species": [
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2079,
+              "detections": 2082,
               "active_days": 7,
               "average_confidence": 0.877,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -10912,7 +10920,7 @@
                 },
                 {
                   "hour": 16,
-                  "detections": 35
+                  "detections": 38
                 },
                 {
                   "hour": 17,
@@ -10943,7 +10951,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -7.6
+              "change_percent": -7.5
             },
             {
               "common_name": "Bats",
@@ -12182,7 +12190,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2079,
+              "detections": 2082,
               "active_days": 7,
               "average_confidence": 0.877,
               "first_seen_date": "2026-05-30"
@@ -12428,6 +12436,14 @@
               "first_seen_date": "2026-10-21"
             },
             {
+              "common_name": "Common Pauraque",
+              "scientific_name": "Nyctidromus albicollis",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.748,
+              "first_seen_date": "2026-05-28"
+            },
+            {
               "common_name": "Great Horned Owl",
               "scientific_name": "Bubo virginianus",
               "detections": 1,
@@ -12521,7 +12537,7 @@
           "label": "Last 30 days",
           "start_date": "2026-11-30",
           "end_date": "2026-12-29",
-          "total_detections": 16650,
+          "total_detections": 16654,
           "species_count": 74,
           "active_days": 30,
           "average_confidence": 0.885,
@@ -12673,8 +12689,8 @@
             },
             {
               "date": "2026-12-29",
-              "detections": 348,
-              "species_count": 15
+              "detections": 352,
+              "species_count": 16
             }
           ],
           "hourly_activity": [
@@ -12760,8 +12776,8 @@
             },
             {
               "hour": 16,
-              "detections": 766,
-              "species_count": 23
+              "detections": 770,
+              "species_count": 24
             },
             {
               "hour": 17,
@@ -12941,7 +12957,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 10264,
+              "detections": 10267,
               "active_days": 30,
               "average_confidence": 0.881,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -13017,7 +13033,7 @@
                 },
                 {
                   "hour": 16,
-                  "detections": 524
+                  "detections": 527
                 },
                 {
                   "hour": 17,
@@ -13048,7 +13064,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 6.3
+              "change_percent": 6.4
             },
             {
               "common_name": "White-winged Dove",
@@ -14287,7 +14303,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 10264,
+              "detections": 10267,
               "active_days": 30,
               "average_confidence": 0.881,
               "first_seen_date": "2026-05-30"
@@ -14653,6 +14669,14 @@
               "first_seen_date": "2026-05-30"
             },
             {
+              "common_name": "Common Pauraque",
+              "scientific_name": "Nyctidromus albicollis",
+              "detections": 2,
+              "active_days": 2,
+              "average_confidence": 0.819,
+              "first_seen_date": "2026-05-28"
+            },
+            {
               "common_name": "Green Honeycreeper",
               "scientific_name": "Chlorophanes spiza",
               "detections": 2,
@@ -14715,14 +14739,6 @@
               "active_days": 1,
               "average_confidence": 0.743,
               "first_seen_date": "2026-12-12"
-            },
-            {
-              "common_name": "Common Pauraque",
-              "scientific_name": "Nyctidromus albicollis",
-              "detections": 1,
-              "active_days": 1,
-              "average_confidence": 0.89,
-              "first_seen_date": "2026-05-28"
             },
             {
               "common_name": "Eastern Bluebird",
@@ -14882,7 +14898,7 @@
           "label": "All data",
           "start_date": "2025-12-03",
           "end_date": "2026-12-29",
-          "total_detections": 182135,
+          "total_detections": 182139,
           "species_count": 322,
           "active_days": 360,
           "average_confidence": 0.841,
@@ -16844,8 +16860,8 @@
             },
             {
               "date": "2026-12-29",
-              "detections": 348,
-              "species_count": 15
+              "detections": 352,
+              "species_count": 16
             }
           ],
           "hourly_activity": [
@@ -16931,7 +16947,7 @@
             },
             {
               "hour": 16,
-              "detections": 3986,
+              "detections": 3990,
               "species_count": 108
             },
             {
@@ -16987,7 +17003,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 34025,
+              "detections": 34028,
               "first_seen_date": "2026-05-30",
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -17203,7 +17219,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 34025,
+              "detections": 34028,
               "active_days": 170,
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -17279,7 +17295,7 @@
                 },
                 {
                   "hour": 16,
-                  "detections": 1221
+                  "detections": 1224
                 },
                 {
                   "hour": 17,
@@ -18549,7 +18565,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 34025,
+              "detections": 34028,
               "active_days": 170,
               "average_confidence": 0.874,
               "first_seen_date": "2026-05-30"
@@ -19301,9 +19317,9 @@
             {
               "common_name": "Common Pauraque",
               "scientific_name": "Nyctidromus albicollis",
-              "detections": 56,
-              "active_days": 35,
-              "average_confidence": 0.839,
+              "detections": 57,
+              "active_days": 36,
+              "average_confidence": 0.837,
               "first_seen_date": "2026-05-28"
             },
             {
@@ -21137,8 +21153,8 @@
           "label": "Last 7 days",
           "start_date": "2026-12-23",
           "end_date": "2026-12-29",
-          "total_detections": 2945,
-          "species_count": 42,
+          "total_detections": 2949,
+          "species_count": 43,
           "active_days": 7,
           "average_confidence": 0.878,
           "daily_activity": [
@@ -21174,8 +21190,8 @@
             },
             {
               "date": "2026-12-29",
-              "detections": 348,
-              "species_count": 15
+              "detections": 352,
+              "species_count": 16
             }
           ],
           "hourly_activity": [
@@ -21261,8 +21277,8 @@
             },
             {
               "hour": 16,
-              "detections": 82,
-              "species_count": 11
+              "detections": 86,
+              "species_count": 12
             },
             {
               "hour": 17,
@@ -21308,9 +21324,9 @@
             "previous_start_date": "2026-12-16",
             "previous_end_date": "2026-12-22",
             "previous_detections": 4649,
-            "detection_change_percent": -36.7,
+            "detection_change_percent": -36.6,
             "previous_species_count": 42,
-            "species_change": 0
+            "species_change": 1
           },
           "new_species_count": 2,
           "new_species": [
@@ -21357,6 +21373,13 @@
               "reason": "Lower aggregate confidence"
             },
             {
+              "common_name": "Common Pauraque",
+              "scientific_name": "Nyctidromus albicollis",
+              "detections": 1,
+              "average_confidence": 0.748,
+              "reason": "Lower aggregate confidence"
+            },
+            {
               "common_name": "Green Honeycreeper",
               "scientific_name": "Chlorophanes spiza",
               "detections": 1,
@@ -21390,20 +21413,13 @@
               "detections": 1,
               "average_confidence": 0.781,
               "reason": "Rare in this period"
-            },
-            {
-              "common_name": "Sandwich Tern",
-              "scientific_name": "Thalasseus sandvicensis",
-              "detections": 1,
-              "average_confidence": 0.787,
-              "reason": "Rare in this period"
             }
           ],
           "top_species": [
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2079,
+              "detections": 2082,
               "active_days": 7,
               "average_confidence": 0.877,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -21479,7 +21495,7 @@
                 },
                 {
                   "hour": 16,
-                  "detections": 35
+                  "detections": 38
                 },
                 {
                   "hour": 17,
@@ -21510,7 +21526,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -7.6
+              "change_percent": -7.5
             },
             {
               "common_name": "Bats",
@@ -22749,7 +22765,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 2079,
+              "detections": 2082,
               "active_days": 7,
               "average_confidence": 0.877,
               "first_seen_date": "2026-08-12"
@@ -22995,6 +23011,14 @@
               "first_seen_date": "2026-10-21"
             },
             {
+              "common_name": "Common Pauraque",
+              "scientific_name": "Nyctidromus albicollis",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.748,
+              "first_seen_date": "2026-08-15"
+            },
+            {
               "common_name": "Great Horned Owl",
               "scientific_name": "Bubo virginianus",
               "detections": 1,
@@ -23088,7 +23112,7 @@
           "label": "Last 30 days",
           "start_date": "2026-11-30",
           "end_date": "2026-12-29",
-          "total_detections": 16650,
+          "total_detections": 16654,
           "species_count": 74,
           "active_days": 30,
           "average_confidence": 0.885,
@@ -23240,8 +23264,8 @@
             },
             {
               "date": "2026-12-29",
-              "detections": 348,
-              "species_count": 15
+              "detections": 352,
+              "species_count": 16
             }
           ],
           "hourly_activity": [
@@ -23327,8 +23351,8 @@
             },
             {
               "hour": 16,
-              "detections": 766,
-              "species_count": 23
+              "detections": 770,
+              "species_count": 24
             },
             {
               "hour": 17,
@@ -23560,7 +23584,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 10264,
+              "detections": 10267,
               "active_days": 30,
               "average_confidence": 0.881,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -23636,7 +23660,7 @@
                 },
                 {
                   "hour": 16,
-                  "detections": 524
+                  "detections": 527
                 },
                 {
                   "hour": 17,
@@ -23667,7 +23691,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 6.3
+              "change_percent": 6.4
             },
             {
               "common_name": "White-winged Dove",
@@ -24906,7 +24930,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 10264,
+              "detections": 10267,
               "active_days": 30,
               "average_confidence": 0.881,
               "first_seen_date": "2026-08-12"
@@ -25272,6 +25296,14 @@
               "first_seen_date": "2026-09-11"
             },
             {
+              "common_name": "Common Pauraque",
+              "scientific_name": "Nyctidromus albicollis",
+              "detections": 2,
+              "active_days": 2,
+              "average_confidence": 0.819,
+              "first_seen_date": "2026-08-15"
+            },
+            {
               "common_name": "Green Honeycreeper",
               "scientific_name": "Chlorophanes spiza",
               "detections": 2,
@@ -25334,14 +25366,6 @@
               "active_days": 1,
               "average_confidence": 0.743,
               "first_seen_date": "2026-12-12"
-            },
-            {
-              "common_name": "Common Pauraque",
-              "scientific_name": "Nyctidromus albicollis",
-              "detections": 1,
-              "active_days": 1,
-              "average_confidence": 0.89,
-              "first_seen_date": "2026-08-15"
             },
             {
               "common_name": "Eastern Bluebird",
@@ -25501,7 +25525,7 @@
           "label": "All data",
           "start_date": "2026-08-12",
           "end_date": "2026-12-29",
-          "total_detections": 60021,
+          "total_detections": 60025,
           "species_count": 150,
           "active_days": 138,
           "average_confidence": 0.874,
@@ -26203,8 +26227,8 @@
             },
             {
               "date": "2026-12-29",
-              "detections": 348,
-              "species_count": 15
+              "detections": 352,
+              "species_count": 16
             }
           ],
           "hourly_activity": [
@@ -26290,7 +26314,7 @@
             },
             {
               "hour": 16,
-              "detections": 2062,
+              "detections": 2066,
               "species_count": 51
             },
             {
@@ -26346,7 +26370,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 33724,
+              "detections": 33727,
               "first_seen_date": "2026-08-12",
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -26562,7 +26586,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 33724,
+              "detections": 33727,
               "active_days": 138,
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -26638,7 +26662,7 @@
                 },
                 {
                   "hour": 16,
-                  "detections": 1209
+                  "detections": 1212
                 },
                 {
                   "hour": 17,
@@ -27908,7 +27932,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 33724,
+              "detections": 33727,
               "active_days": 138,
               "average_confidence": 0.874,
               "first_seen_date": "2026-08-12"
@@ -28164,9 +28188,9 @@
             {
               "common_name": "Common Pauraque",
               "scientific_name": "Nyctidromus albicollis",
-              "detections": 51,
-              "active_days": 30,
-              "average_confidence": 0.842,
+              "detections": 52,
+              "active_days": 31,
+              "average_confidence": 0.841,
               "first_seen_date": "2026-08-15"
             },
             {
