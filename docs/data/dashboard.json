@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generated_date": "2027-01-01",
-  "generated_hour": 10,
+  "generated_hour": 16,
   "timezone": "America/Costa_Rica",
   "latest_observation_date": "2027-01-01",
   "default_period": "7d",
@@ -29,8 +29,8 @@
       "label": "Last 7 days",
       "start_date": "2026-12-26",
       "end_date": "2027-01-01",
-      "total_detections": 2574,
-      "species_count": 38,
+      "total_detections": 2592,
+      "species_count": 42,
       "active_days": 7,
       "average_confidence": 0.88,
       "daily_activity": [
@@ -66,8 +66,8 @@
         },
         {
           "date": "2027-01-01",
-          "detections": 96,
-          "species_count": 7
+          "detections": 114,
+          "species_count": 12
         }
       ],
       "hourly_activity": [
@@ -128,18 +128,18 @@
         },
         {
           "hour": 11,
-          "detections": 118,
-          "species_count": 10
+          "detections": 121,
+          "species_count": 11
         },
         {
           "hour": 12,
-          "detections": 88,
+          "detections": 91,
           "species_count": 6
         },
         {
           "hour": 13,
-          "detections": 110,
-          "species_count": 7
+          "detections": 112,
+          "species_count": 9
         },
         {
           "hour": 14,
@@ -148,8 +148,8 @@
         },
         {
           "hour": 15,
-          "detections": 81,
-          "species_count": 8
+          "detections": 91,
+          "species_count": 11
         },
         {
           "hour": 16,
@@ -200,9 +200,9 @@
         "previous_start_date": "2026-12-19",
         "previous_end_date": "2026-12-25",
         "previous_detections": 3653,
-        "detection_change_percent": -29.5,
+        "detection_change_percent": -29.0,
         "previous_species_count": 41,
-        "species_change": -3
+        "species_change": 1
       },
       "new_species_count": 3,
       "new_species": [
@@ -262,6 +262,20 @@
           "reason": "Rare in this period"
         },
         {
+          "common_name": "Crested Guan",
+          "scientific_name": "Penelope purpurascens",
+          "detections": 1,
+          "average_confidence": 0.753,
+          "reason": "Rare in this period"
+        },
+        {
+          "common_name": "Bare-throated Tiger-Heron",
+          "scientific_name": "Tigrisoma mexicanum",
+          "detections": 1,
+          "average_confidence": 0.754,
+          "reason": "Rare in this period"
+        },
+        {
           "common_name": "White-throated Thrush",
           "scientific_name": "Turdus assimilis",
           "detections": 1,
@@ -283,24 +297,10 @@
           "reason": "Rare in this period"
         },
         {
-          "common_name": "Sandwich Tern",
-          "scientific_name": "Thalasseus sandvicensis",
-          "detections": 1,
-          "average_confidence": 0.787,
-          "reason": "Rare in this period"
-        },
-        {
-          "common_name": "Collared Aracari",
-          "scientific_name": "Pteroglossus torquatus",
-          "detections": 1,
-          "average_confidence": 0.788,
-          "reason": "Rare in this period"
-        },
-        {
-          "common_name": "Black-cheeked Woodpecker",
-          "scientific_name": "Melanerpes pucherani",
-          "detections": 1,
-          "average_confidence": 0.8,
+          "common_name": "Red-lored Parrot",
+          "scientific_name": "Amazona autumnalis",
+          "detections": 2,
+          "average_confidence": 0.786,
           "reason": "Rare in this period"
         }
       ],
@@ -308,7 +308,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 1981,
+          "detections": 1991,
           "active_days": 7,
           "average_confidence": 0.875,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -364,11 +364,11 @@
             },
             {
               "hour": 11,
-              "detections": 54
+              "detections": 55
             },
             {
               "hour": 12,
-              "detections": 61
+              "detections": 64
             },
             {
               "hour": 13,
@@ -380,7 +380,7 @@
             },
             {
               "hour": 15,
-              "detections": 56
+              "detections": 62
             },
             {
               "hour": 16,
@@ -415,7 +415,7 @@
               "detections": 0
             }
           ],
-          "change_percent": -17.1
+          "change_percent": -16.7
         },
         {
           "common_name": "Bats",
@@ -1654,7 +1654,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 1981,
+          "detections": 1991,
           "active_days": 7,
           "average_confidence": 0.875,
           "first_seen_date": "2026-05-30"
@@ -1750,17 +1750,17 @@
         {
           "common_name": "Melodious Blackbird",
           "scientific_name": "Dives dives",
-          "detections": 9,
-          "active_days": 2,
-          "average_confidence": 0.909,
+          "detections": 10,
+          "active_days": 3,
+          "average_confidence": 0.9,
           "first_seen_date": "2026-06-03"
         },
         {
           "common_name": "Yellow-winged Tanager",
           "scientific_name": "Thraupis abbas",
-          "detections": 9,
+          "detections": 10,
           "active_days": 3,
-          "average_confidence": 0.875,
+          "average_confidence": 0.871,
           "first_seen_date": "2026-09-24"
         },
         {
@@ -1820,12 +1820,28 @@
           "first_seen_date": "2026-05-28"
         },
         {
+          "common_name": "Merlin",
+          "scientific_name": "Falco columbarius",
+          "detections": 2,
+          "active_days": 1,
+          "average_confidence": 0.837,
+          "first_seen_date": "2025-12-31"
+        },
+        {
           "common_name": "Olive-throated Parakeet",
           "scientific_name": "Eupsittula nana",
           "detections": 2,
           "active_days": 2,
           "average_confidence": 0.835,
           "first_seen_date": "2026-08-14"
+        },
+        {
+          "common_name": "Red-lored Parrot",
+          "scientific_name": "Amazona autumnalis",
+          "detections": 2,
+          "active_days": 1,
+          "average_confidence": 0.786,
+          "first_seen_date": "2026-10-05"
         },
         {
           "common_name": "Sharp-shinned Hawk",
@@ -1842,6 +1858,14 @@
           "active_days": 1,
           "average_confidence": 0.89,
           "first_seen_date": "2026-09-19"
+        },
+        {
+          "common_name": "Bare-throated Tiger-Heron",
+          "scientific_name": "Tigrisoma mexicanum",
+          "detections": 1,
+          "active_days": 1,
+          "average_confidence": 0.754,
+          "first_seen_date": "2026-10-01"
         },
         {
           "common_name": "Belted Kingfisher",
@@ -1890,6 +1914,14 @@
           "active_days": 1,
           "average_confidence": 0.748,
           "first_seen_date": "2026-05-28"
+        },
+        {
+          "common_name": "Crested Guan",
+          "scientific_name": "Penelope purpurascens",
+          "detections": 1,
+          "active_days": 1,
+          "average_confidence": 0.753,
+          "first_seen_date": "2026-08-15"
         },
         {
           "common_name": "Great Horned Owl",
@@ -1961,8 +1993,8 @@
       "label": "Last 30 days",
       "start_date": "2026-12-03",
       "end_date": "2027-01-01",
-      "total_detections": 16941,
-      "species_count": 76,
+      "total_detections": 16959,
+      "species_count": 78,
       "active_days": 30,
       "average_confidence": 0.887,
       "daily_activity": [
@@ -2113,8 +2145,8 @@
         },
         {
           "date": "2027-01-01",
-          "detections": 96,
-          "species_count": 7
+          "detections": 114,
+          "species_count": 12
         }
       ],
       "hourly_activity": [
@@ -2175,18 +2207,18 @@
         },
         {
           "hour": 11,
-          "detections": 801,
+          "detections": 804,
           "species_count": 24
         },
         {
           "hour": 12,
-          "detections": 546,
+          "detections": 549,
           "species_count": 19
         },
         {
           "hour": 13,
-          "detections": 653,
-          "species_count": 14
+          "detections": 655,
+          "species_count": 16
         },
         {
           "hour": 14,
@@ -2195,8 +2227,8 @@
         },
         {
           "hour": 15,
-          "detections": 1625,
-          "species_count": 28
+          "detections": 1635,
+          "species_count": 30
         },
         {
           "hour": 16,
@@ -2247,9 +2279,9 @@
         "previous_start_date": "2026-11-03",
         "previous_end_date": "2026-12-02",
         "previous_detections": 13603,
-        "detection_change_percent": 24.5,
+        "detection_change_percent": 24.7,
         "previous_species_count": 75,
-        "species_change": 1
+        "species_change": 3
       },
       "new_species_count": 7,
       "new_species": [
@@ -2396,8 +2428,8 @@
           "reason": "Rare in this period"
         },
         {
-          "common_name": "Solitary Sandpiper",
-          "scientific_name": "Tringa solitaria",
+          "common_name": "Crested Guan",
+          "scientific_name": "Penelope purpurascens",
           "detections": 1,
           "average_confidence": 0.753,
           "reason": "Rare in this period"
@@ -2407,7 +2439,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 10779,
+          "detections": 10789,
           "active_days": 30,
           "average_confidence": 0.882,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -2463,11 +2495,11 @@
             },
             {
               "hour": 11,
-              "detections": 403
+              "detections": 404
             },
             {
               "hour": 12,
-              "detections": 333
+              "detections": 336
             },
             {
               "hour": 13,
@@ -2479,7 +2511,7 @@
             },
             {
               "hour": 15,
-              "detections": 1353
+              "detections": 1359
             },
             {
               "hour": 16,
@@ -2514,7 +2546,7 @@
               "detections": 0
             }
           ],
-          "change_percent": 20.2
+          "change_percent": 20.3
         },
         {
           "common_name": "White-winged Dove",
@@ -3753,7 +3785,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 10779,
+          "detections": 10789,
           "active_days": 30,
           "average_confidence": 0.882,
           "first_seen_date": "2026-05-30"
@@ -3865,17 +3897,17 @@
         {
           "common_name": "Yellow-winged Tanager",
           "scientific_name": "Thraupis abbas",
-          "detections": 35,
+          "detections": 36,
           "active_days": 14,
-          "average_confidence": 0.862,
+          "average_confidence": 0.861,
           "first_seen_date": "2026-09-24"
         },
         {
           "common_name": "Melodious Blackbird",
           "scientific_name": "Dives dives",
-          "detections": 32,
-          "active_days": 8,
-          "average_confidence": 0.876,
+          "detections": 33,
+          "active_days": 9,
+          "average_confidence": 0.874,
           "first_seen_date": "2026-06-03"
         },
         {
@@ -3951,6 +3983,14 @@
           "first_seen_date": "2026-05-31"
         },
         {
+          "common_name": "Red-lored Parrot",
+          "scientific_name": "Amazona autumnalis",
+          "detections": 10,
+          "active_days": 4,
+          "average_confidence": 0.849,
+          "first_seen_date": "2026-10-05"
+        },
+        {
           "common_name": "White-crowned Parrot",
           "scientific_name": "Pionus senilis",
           "detections": 10,
@@ -3981,14 +4021,6 @@
           "active_days": 5,
           "average_confidence": 0.823,
           "first_seen_date": "2026-08-14"
-        },
-        {
-          "common_name": "Red-lored Parrot",
-          "scientific_name": "Amazona autumnalis",
-          "detections": 8,
-          "active_days": 3,
-          "average_confidence": 0.864,
-          "first_seen_date": "2026-10-05"
         },
         {
           "common_name": "Bare-crowned Antbird",
@@ -4103,6 +4135,14 @@
           "first_seen_date": "2026-05-29"
         },
         {
+          "common_name": "Merlin",
+          "scientific_name": "Falco columbarius",
+          "detections": 3,
+          "active_days": 2,
+          "average_confidence": 0.831,
+          "first_seen_date": "2025-12-31"
+        },
+        {
           "common_name": "Swallow-tailed Kite",
           "scientific_name": "Elanoides forficatus",
           "detections": 3,
@@ -4159,6 +4199,14 @@
           "first_seen_date": "2026-07-05"
         },
         {
+          "common_name": "Bare-throated Tiger-Heron",
+          "scientific_name": "Tigrisoma mexicanum",
+          "detections": 1,
+          "active_days": 1,
+          "average_confidence": 0.754,
+          "first_seen_date": "2026-10-01"
+        },
+        {
           "common_name": "Black Phoebe",
           "scientific_name": "Sayornis nigricans",
           "detections": 1,
@@ -4207,6 +4255,14 @@
           "first_seen_date": "2026-10-21"
         },
         {
+          "common_name": "Crested Guan",
+          "scientific_name": "Penelope purpurascens",
+          "detections": 1,
+          "active_days": 1,
+          "average_confidence": 0.753,
+          "first_seen_date": "2026-08-15"
+        },
+        {
           "common_name": "Great Horned Owl",
           "scientific_name": "Bubo virginianus",
           "detections": 1,
@@ -4229,14 +4285,6 @@
           "active_days": 1,
           "average_confidence": 0.883,
           "first_seen_date": "2026-08-28"
-        },
-        {
-          "common_name": "Merlin",
-          "scientific_name": "Falco columbarius",
-          "detections": 1,
-          "active_days": 1,
-          "average_confidence": 0.82,
-          "first_seen_date": "2025-12-31"
         },
         {
           "common_name": "Mississippi Kite",
@@ -4364,7 +4412,7 @@
       "label": "All data",
       "start_date": "2025-12-03",
       "end_date": "2027-01-01",
-      "total_detections": 183166,
+      "total_detections": 183184,
       "species_count": 324,
       "active_days": 363,
       "average_confidence": 0.841,
@@ -6341,8 +6389,8 @@
         },
         {
           "date": "2027-01-01",
-          "detections": 96,
-          "species_count": 7
+          "detections": 114,
+          "species_count": 12
         }
       ],
       "hourly_activity": [
@@ -6403,18 +6451,18 @@
         },
         {
           "hour": 11,
-          "detections": 6923,
+          "detections": 6926,
           "species_count": 145
         },
         {
           "hour": 12,
-          "detections": 5320,
+          "detections": 5323,
           "species_count": 133
         },
         {
           "hour": 13,
-          "detections": 5415,
-          "species_count": 117
+          "detections": 5417,
+          "species_count": 118
         },
         {
           "hour": 14,
@@ -6423,8 +6471,8 @@
         },
         {
           "hour": 15,
-          "detections": 5215,
-          "species_count": 94
+          "detections": 5225,
+          "species_count": 96
         },
         {
           "hour": 16,
@@ -6484,7 +6532,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 34827,
+          "detections": 34837,
           "first_seen_date": "2026-05-30",
           "average_confidence": 0.874,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -6700,7 +6748,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 34827,
+          "detections": 34837,
           "active_days": 173,
           "average_confidence": 0.874,
           "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -6756,11 +6804,11 @@
             },
             {
               "hour": 11,
-              "detections": 1869
+              "detections": 1870
             },
             {
               "hour": 12,
-              "detections": 1688
+              "detections": 1691
             },
             {
               "hour": 13,
@@ -6772,7 +6820,7 @@
             },
             {
               "hour": 15,
-              "detections": 2251
+              "detections": 2257
             },
             {
               "hour": 16,
@@ -8046,7 +8094,7 @@
         {
           "common_name": "Great Kiskadee",
           "scientific_name": "Pitangus sulphuratus",
-          "detections": 34827,
+          "detections": 34837,
           "active_days": 173,
           "average_confidence": 0.874,
           "first_seen_date": "2026-05-30"
@@ -8334,8 +8382,8 @@
         {
           "common_name": "Melodious Blackbird",
           "scientific_name": "Dives dives",
-          "detections": 324,
-          "active_days": 64,
+          "detections": 325,
+          "active_days": 65,
           "average_confidence": 0.861,
           "first_seen_date": "2026-06-03"
         },
@@ -8646,7 +8694,7 @@
         {
           "common_name": "Yellow-winged Tanager",
           "scientific_name": "Thraupis abbas",
-          "detections": 92,
+          "detections": 93,
           "active_days": 41,
           "average_confidence": 0.84,
           "first_seen_date": "2026-09-24"
@@ -9092,6 +9140,14 @@
           "first_seen_date": "2025-12-04"
         },
         {
+          "common_name": "Merlin",
+          "scientific_name": "Falco columbarius",
+          "detections": 18,
+          "active_days": 17,
+          "average_confidence": 0.784,
+          "first_seen_date": "2025-12-31"
+        },
+        {
           "common_name": "Common Redshank",
           "scientific_name": "Tringa totanus",
           "detections": 17,
@@ -9132,6 +9188,14 @@
           "first_seen_date": "2026-06-21"
         },
         {
+          "common_name": "Red-lored Parrot",
+          "scientific_name": "Amazona autumnalis",
+          "detections": 17,
+          "active_days": 7,
+          "average_confidence": 0.875,
+          "first_seen_date": "2026-10-05"
+        },
+        {
           "common_name": "Bananaquit",
           "scientific_name": "Coereba flaveola",
           "detections": 16,
@@ -9156,28 +9220,12 @@
           "first_seen_date": "2025-12-07"
         },
         {
-          "common_name": "Merlin",
-          "scientific_name": "Falco columbarius",
-          "detections": 16,
-          "active_days": 16,
-          "average_confidence": 0.777,
-          "first_seen_date": "2025-12-31"
-        },
-        {
           "common_name": "Common Ground Dove",
           "scientific_name": "Columbina passerina",
           "detections": 15,
           "active_days": 13,
           "average_confidence": 0.804,
           "first_seen_date": "2026-05-29"
-        },
-        {
-          "common_name": "Red-lored Parrot",
-          "scientific_name": "Amazona autumnalis",
-          "detections": 15,
-          "active_days": 6,
-          "average_confidence": 0.887,
-          "first_seen_date": "2026-10-05"
         },
         {
           "common_name": "Sharp-shinned Hawk",
@@ -9356,6 +9404,14 @@
           "first_seen_date": "2026-06-20"
         },
         {
+          "common_name": "Crested Guan",
+          "scientific_name": "Penelope purpurascens",
+          "detections": 9,
+          "active_days": 9,
+          "average_confidence": 0.806,
+          "first_seen_date": "2026-08-15"
+        },
+        {
           "common_name": "Eurasian Wigeon",
           "scientific_name": "Mareca penelope",
           "detections": 9,
@@ -9410,14 +9466,6 @@
           "active_days": 4,
           "average_confidence": 0.754,
           "first_seen_date": "2026-03-28"
-        },
-        {
-          "common_name": "Crested Guan",
-          "scientific_name": "Penelope purpurascens",
-          "detections": 8,
-          "active_days": 8,
-          "average_confidence": 0.812,
-          "first_seen_date": "2026-08-15"
         },
         {
           "common_name": "Great Antshrike",
@@ -9916,6 +9964,14 @@
           "first_seen_date": "2026-10-11"
         },
         {
+          "common_name": "Bare-throated Tiger-Heron",
+          "scientific_name": "Tigrisoma mexicanum",
+          "detections": 2,
+          "active_days": 2,
+          "average_confidence": 0.728,
+          "first_seen_date": "2026-10-01"
+        },
+        {
           "common_name": "Black-legged Kittiwake",
           "scientific_name": "Rissa tridactyla",
           "detections": 2,
@@ -10106,14 +10162,6 @@
           "active_days": 1,
           "average_confidence": 0.73,
           "first_seen_date": "2026-06-08"
-        },
-        {
-          "common_name": "Bare-throated Tiger-Heron",
-          "scientific_name": "Tigrisoma mexicanum",
-          "detections": 1,
-          "active_days": 1,
-          "average_confidence": 0.703,
-          "first_seen_date": "2026-10-01"
         },
         {
           "common_name": "Black Tern",
@@ -10650,8 +10698,8 @@
           "label": "Last 7 days",
           "start_date": "2026-12-26",
           "end_date": "2027-01-01",
-          "total_detections": 2574,
-          "species_count": 38,
+          "total_detections": 2592,
+          "species_count": 42,
           "active_days": 7,
           "average_confidence": 0.88,
           "daily_activity": [
@@ -10687,8 +10735,8 @@
             },
             {
               "date": "2027-01-01",
-              "detections": 96,
-              "species_count": 7
+              "detections": 114,
+              "species_count": 12
             }
           ],
           "hourly_activity": [
@@ -10749,18 +10797,18 @@
             },
             {
               "hour": 11,
-              "detections": 118,
-              "species_count": 10
+              "detections": 121,
+              "species_count": 11
             },
             {
               "hour": 12,
-              "detections": 88,
+              "detections": 91,
               "species_count": 6
             },
             {
               "hour": 13,
-              "detections": 110,
-              "species_count": 7
+              "detections": 112,
+              "species_count": 9
             },
             {
               "hour": 14,
@@ -10769,8 +10817,8 @@
             },
             {
               "hour": 15,
-              "detections": 81,
-              "species_count": 8
+              "detections": 91,
+              "species_count": 11
             },
             {
               "hour": 16,
@@ -10821,9 +10869,9 @@
             "previous_start_date": "2026-12-19",
             "previous_end_date": "2026-12-25",
             "previous_detections": 3653,
-            "detection_change_percent": -29.5,
+            "detection_change_percent": -29.0,
             "previous_species_count": 41,
-            "species_change": -3
+            "species_change": 1
           },
           "new_species_count": 3,
           "new_species": [
@@ -10883,6 +10931,20 @@
               "reason": "Rare in this period"
             },
             {
+              "common_name": "Crested Guan",
+              "scientific_name": "Penelope purpurascens",
+              "detections": 1,
+              "average_confidence": 0.753,
+              "reason": "Rare in this period"
+            },
+            {
+              "common_name": "Bare-throated Tiger-Heron",
+              "scientific_name": "Tigrisoma mexicanum",
+              "detections": 1,
+              "average_confidence": 0.754,
+              "reason": "Rare in this period"
+            },
+            {
               "common_name": "White-throated Thrush",
               "scientific_name": "Turdus assimilis",
               "detections": 1,
@@ -10904,24 +10966,10 @@
               "reason": "Rare in this period"
             },
             {
-              "common_name": "Sandwich Tern",
-              "scientific_name": "Thalasseus sandvicensis",
-              "detections": 1,
-              "average_confidence": 0.787,
-              "reason": "Rare in this period"
-            },
-            {
-              "common_name": "Collared Aracari",
-              "scientific_name": "Pteroglossus torquatus",
-              "detections": 1,
-              "average_confidence": 0.788,
-              "reason": "Rare in this period"
-            },
-            {
-              "common_name": "Black-cheeked Woodpecker",
-              "scientific_name": "Melanerpes pucherani",
-              "detections": 1,
-              "average_confidence": 0.8,
+              "common_name": "Red-lored Parrot",
+              "scientific_name": "Amazona autumnalis",
+              "detections": 2,
+              "average_confidence": 0.786,
               "reason": "Rare in this period"
             }
           ],
@@ -10929,7 +10977,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 1981,
+              "detections": 1991,
               "active_days": 7,
               "average_confidence": 0.875,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -10985,11 +11033,11 @@
                 },
                 {
                   "hour": 11,
-                  "detections": 54
+                  "detections": 55
                 },
                 {
                   "hour": 12,
-                  "detections": 61
+                  "detections": 64
                 },
                 {
                   "hour": 13,
@@ -11001,7 +11049,7 @@
                 },
                 {
                   "hour": 15,
-                  "detections": 56
+                  "detections": 62
                 },
                 {
                   "hour": 16,
@@ -11036,7 +11084,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -17.1
+              "change_percent": -16.7
             },
             {
               "common_name": "Bats",
@@ -12275,7 +12323,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 1981,
+              "detections": 1991,
               "active_days": 7,
               "average_confidence": 0.875,
               "first_seen_date": "2026-05-30"
@@ -12371,17 +12419,17 @@
             {
               "common_name": "Melodious Blackbird",
               "scientific_name": "Dives dives",
-              "detections": 9,
-              "active_days": 2,
-              "average_confidence": 0.909,
+              "detections": 10,
+              "active_days": 3,
+              "average_confidence": 0.9,
               "first_seen_date": "2026-06-03"
             },
             {
               "common_name": "Yellow-winged Tanager",
               "scientific_name": "Thraupis abbas",
-              "detections": 9,
+              "detections": 10,
               "active_days": 3,
-              "average_confidence": 0.875,
+              "average_confidence": 0.871,
               "first_seen_date": "2026-09-24"
             },
             {
@@ -12441,12 +12489,28 @@
               "first_seen_date": "2026-05-28"
             },
             {
+              "common_name": "Merlin",
+              "scientific_name": "Falco columbarius",
+              "detections": 2,
+              "active_days": 1,
+              "average_confidence": 0.837,
+              "first_seen_date": "2025-12-31"
+            },
+            {
               "common_name": "Olive-throated Parakeet",
               "scientific_name": "Eupsittula nana",
               "detections": 2,
               "active_days": 2,
               "average_confidence": 0.835,
               "first_seen_date": "2026-08-14"
+            },
+            {
+              "common_name": "Red-lored Parrot",
+              "scientific_name": "Amazona autumnalis",
+              "detections": 2,
+              "active_days": 1,
+              "average_confidence": 0.786,
+              "first_seen_date": "2026-10-05"
             },
             {
               "common_name": "Sharp-shinned Hawk",
@@ -12463,6 +12527,14 @@
               "active_days": 1,
               "average_confidence": 0.89,
               "first_seen_date": "2026-09-19"
+            },
+            {
+              "common_name": "Bare-throated Tiger-Heron",
+              "scientific_name": "Tigrisoma mexicanum",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.754,
+              "first_seen_date": "2026-10-01"
             },
             {
               "common_name": "Belted Kingfisher",
@@ -12511,6 +12583,14 @@
               "active_days": 1,
               "average_confidence": 0.748,
               "first_seen_date": "2026-05-28"
+            },
+            {
+              "common_name": "Crested Guan",
+              "scientific_name": "Penelope purpurascens",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.753,
+              "first_seen_date": "2026-08-15"
             },
             {
               "common_name": "Great Horned Owl",
@@ -12582,8 +12662,8 @@
           "label": "Last 30 days",
           "start_date": "2026-12-03",
           "end_date": "2027-01-01",
-          "total_detections": 16941,
-          "species_count": 76,
+          "total_detections": 16959,
+          "species_count": 78,
           "active_days": 30,
           "average_confidence": 0.887,
           "daily_activity": [
@@ -12734,8 +12814,8 @@
             },
             {
               "date": "2027-01-01",
-              "detections": 96,
-              "species_count": 7
+              "detections": 114,
+              "species_count": 12
             }
           ],
           "hourly_activity": [
@@ -12796,18 +12876,18 @@
             },
             {
               "hour": 11,
-              "detections": 801,
+              "detections": 804,
               "species_count": 24
             },
             {
               "hour": 12,
-              "detections": 546,
+              "detections": 549,
               "species_count": 19
             },
             {
               "hour": 13,
-              "detections": 653,
-              "species_count": 14
+              "detections": 655,
+              "species_count": 16
             },
             {
               "hour": 14,
@@ -12816,8 +12896,8 @@
             },
             {
               "hour": 15,
-              "detections": 1625,
-              "species_count": 28
+              "detections": 1635,
+              "species_count": 30
             },
             {
               "hour": 16,
@@ -12868,9 +12948,9 @@
             "previous_start_date": "2026-11-03",
             "previous_end_date": "2026-12-02",
             "previous_detections": 13603,
-            "detection_change_percent": 24.5,
+            "detection_change_percent": 24.7,
             "previous_species_count": 75,
-            "species_change": 1
+            "species_change": 3
           },
           "new_species_count": 7,
           "new_species": [
@@ -13017,8 +13097,8 @@
               "reason": "Rare in this period"
             },
             {
-              "common_name": "Solitary Sandpiper",
-              "scientific_name": "Tringa solitaria",
+              "common_name": "Crested Guan",
+              "scientific_name": "Penelope purpurascens",
               "detections": 1,
               "average_confidence": 0.753,
               "reason": "Rare in this period"
@@ -13028,7 +13108,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 10779,
+              "detections": 10789,
               "active_days": 30,
               "average_confidence": 0.882,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -13084,11 +13164,11 @@
                 },
                 {
                   "hour": 11,
-                  "detections": 403
+                  "detections": 404
                 },
                 {
                   "hour": 12,
-                  "detections": 333
+                  "detections": 336
                 },
                 {
                   "hour": 13,
@@ -13100,7 +13180,7 @@
                 },
                 {
                   "hour": 15,
-                  "detections": 1353
+                  "detections": 1359
                 },
                 {
                   "hour": 16,
@@ -13135,7 +13215,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 20.2
+              "change_percent": 20.3
             },
             {
               "common_name": "White-winged Dove",
@@ -14374,7 +14454,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 10779,
+              "detections": 10789,
               "active_days": 30,
               "average_confidence": 0.882,
               "first_seen_date": "2026-05-30"
@@ -14486,17 +14566,17 @@
             {
               "common_name": "Yellow-winged Tanager",
               "scientific_name": "Thraupis abbas",
-              "detections": 35,
+              "detections": 36,
               "active_days": 14,
-              "average_confidence": 0.862,
+              "average_confidence": 0.861,
               "first_seen_date": "2026-09-24"
             },
             {
               "common_name": "Melodious Blackbird",
               "scientific_name": "Dives dives",
-              "detections": 32,
-              "active_days": 8,
-              "average_confidence": 0.876,
+              "detections": 33,
+              "active_days": 9,
+              "average_confidence": 0.874,
               "first_seen_date": "2026-06-03"
             },
             {
@@ -14572,6 +14652,14 @@
               "first_seen_date": "2026-05-31"
             },
             {
+              "common_name": "Red-lored Parrot",
+              "scientific_name": "Amazona autumnalis",
+              "detections": 10,
+              "active_days": 4,
+              "average_confidence": 0.849,
+              "first_seen_date": "2026-10-05"
+            },
+            {
               "common_name": "White-crowned Parrot",
               "scientific_name": "Pionus senilis",
               "detections": 10,
@@ -14602,14 +14690,6 @@
               "active_days": 5,
               "average_confidence": 0.823,
               "first_seen_date": "2026-08-14"
-            },
-            {
-              "common_name": "Red-lored Parrot",
-              "scientific_name": "Amazona autumnalis",
-              "detections": 8,
-              "active_days": 3,
-              "average_confidence": 0.864,
-              "first_seen_date": "2026-10-05"
             },
             {
               "common_name": "Bare-crowned Antbird",
@@ -14724,6 +14804,14 @@
               "first_seen_date": "2026-05-29"
             },
             {
+              "common_name": "Merlin",
+              "scientific_name": "Falco columbarius",
+              "detections": 3,
+              "active_days": 2,
+              "average_confidence": 0.831,
+              "first_seen_date": "2025-12-31"
+            },
+            {
               "common_name": "Swallow-tailed Kite",
               "scientific_name": "Elanoides forficatus",
               "detections": 3,
@@ -14780,6 +14868,14 @@
               "first_seen_date": "2026-07-05"
             },
             {
+              "common_name": "Bare-throated Tiger-Heron",
+              "scientific_name": "Tigrisoma mexicanum",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.754,
+              "first_seen_date": "2026-10-01"
+            },
+            {
               "common_name": "Black Phoebe",
               "scientific_name": "Sayornis nigricans",
               "detections": 1,
@@ -14828,6 +14924,14 @@
               "first_seen_date": "2026-10-21"
             },
             {
+              "common_name": "Crested Guan",
+              "scientific_name": "Penelope purpurascens",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.753,
+              "first_seen_date": "2026-08-15"
+            },
+            {
               "common_name": "Great Horned Owl",
               "scientific_name": "Bubo virginianus",
               "detections": 1,
@@ -14850,14 +14954,6 @@
               "active_days": 1,
               "average_confidence": 0.883,
               "first_seen_date": "2026-08-28"
-            },
-            {
-              "common_name": "Merlin",
-              "scientific_name": "Falco columbarius",
-              "detections": 1,
-              "active_days": 1,
-              "average_confidence": 0.82,
-              "first_seen_date": "2025-12-31"
             },
             {
               "common_name": "Mississippi Kite",
@@ -14985,7 +15081,7 @@
           "label": "All data",
           "start_date": "2025-12-03",
           "end_date": "2027-01-01",
-          "total_detections": 183166,
+          "total_detections": 183184,
           "species_count": 324,
           "active_days": 363,
           "average_confidence": 0.841,
@@ -16962,8 +17058,8 @@
             },
             {
               "date": "2027-01-01",
-              "detections": 96,
-              "species_count": 7
+              "detections": 114,
+              "species_count": 12
             }
           ],
           "hourly_activity": [
@@ -17024,18 +17120,18 @@
             },
             {
               "hour": 11,
-              "detections": 6923,
+              "detections": 6926,
               "species_count": 145
             },
             {
               "hour": 12,
-              "detections": 5320,
+              "detections": 5323,
               "species_count": 133
             },
             {
               "hour": 13,
-              "detections": 5415,
-              "species_count": 117
+              "detections": 5417,
+              "species_count": 118
             },
             {
               "hour": 14,
@@ -17044,8 +17140,8 @@
             },
             {
               "hour": 15,
-              "detections": 5215,
-              "species_count": 94
+              "detections": 5225,
+              "species_count": 96
             },
             {
               "hour": 16,
@@ -17105,7 +17201,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 34827,
+              "detections": 34837,
               "first_seen_date": "2026-05-30",
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -17321,7 +17417,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 34827,
+              "detections": 34837,
               "active_days": 173,
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -17377,11 +17473,11 @@
                 },
                 {
                   "hour": 11,
-                  "detections": 1869
+                  "detections": 1870
                 },
                 {
                   "hour": 12,
-                  "detections": 1688
+                  "detections": 1691
                 },
                 {
                   "hour": 13,
@@ -17393,7 +17489,7 @@
                 },
                 {
                   "hour": 15,
-                  "detections": 2251
+                  "detections": 2257
                 },
                 {
                   "hour": 16,
@@ -18667,7 +18763,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 34827,
+              "detections": 34837,
               "active_days": 173,
               "average_confidence": 0.874,
               "first_seen_date": "2026-05-30"
@@ -18955,8 +19051,8 @@
             {
               "common_name": "Melodious Blackbird",
               "scientific_name": "Dives dives",
-              "detections": 324,
-              "active_days": 64,
+              "detections": 325,
+              "active_days": 65,
               "average_confidence": 0.861,
               "first_seen_date": "2026-06-03"
             },
@@ -19267,7 +19363,7 @@
             {
               "common_name": "Yellow-winged Tanager",
               "scientific_name": "Thraupis abbas",
-              "detections": 92,
+              "detections": 93,
               "active_days": 41,
               "average_confidence": 0.84,
               "first_seen_date": "2026-09-24"
@@ -19713,6 +19809,14 @@
               "first_seen_date": "2025-12-04"
             },
             {
+              "common_name": "Merlin",
+              "scientific_name": "Falco columbarius",
+              "detections": 18,
+              "active_days": 17,
+              "average_confidence": 0.784,
+              "first_seen_date": "2025-12-31"
+            },
+            {
               "common_name": "Common Redshank",
               "scientific_name": "Tringa totanus",
               "detections": 17,
@@ -19753,6 +19857,14 @@
               "first_seen_date": "2026-06-21"
             },
             {
+              "common_name": "Red-lored Parrot",
+              "scientific_name": "Amazona autumnalis",
+              "detections": 17,
+              "active_days": 7,
+              "average_confidence": 0.875,
+              "first_seen_date": "2026-10-05"
+            },
+            {
               "common_name": "Bananaquit",
               "scientific_name": "Coereba flaveola",
               "detections": 16,
@@ -19777,28 +19889,12 @@
               "first_seen_date": "2025-12-07"
             },
             {
-              "common_name": "Merlin",
-              "scientific_name": "Falco columbarius",
-              "detections": 16,
-              "active_days": 16,
-              "average_confidence": 0.777,
-              "first_seen_date": "2025-12-31"
-            },
-            {
               "common_name": "Common Ground Dove",
               "scientific_name": "Columbina passerina",
               "detections": 15,
               "active_days": 13,
               "average_confidence": 0.804,
               "first_seen_date": "2026-05-29"
-            },
-            {
-              "common_name": "Red-lored Parrot",
-              "scientific_name": "Amazona autumnalis",
-              "detections": 15,
-              "active_days": 6,
-              "average_confidence": 0.887,
-              "first_seen_date": "2026-10-05"
             },
             {
               "common_name": "Sharp-shinned Hawk",
@@ -19977,6 +20073,14 @@
               "first_seen_date": "2026-06-20"
             },
             {
+              "common_name": "Crested Guan",
+              "scientific_name": "Penelope purpurascens",
+              "detections": 9,
+              "active_days": 9,
+              "average_confidence": 0.806,
+              "first_seen_date": "2026-08-15"
+            },
+            {
               "common_name": "Eurasian Wigeon",
               "scientific_name": "Mareca penelope",
               "detections": 9,
@@ -20031,14 +20135,6 @@
               "active_days": 4,
               "average_confidence": 0.754,
               "first_seen_date": "2026-03-28"
-            },
-            {
-              "common_name": "Crested Guan",
-              "scientific_name": "Penelope purpurascens",
-              "detections": 8,
-              "active_days": 8,
-              "average_confidence": 0.812,
-              "first_seen_date": "2026-08-15"
             },
             {
               "common_name": "Great Antshrike",
@@ -20537,6 +20633,14 @@
               "first_seen_date": "2026-10-11"
             },
             {
+              "common_name": "Bare-throated Tiger-Heron",
+              "scientific_name": "Tigrisoma mexicanum",
+              "detections": 2,
+              "active_days": 2,
+              "average_confidence": 0.728,
+              "first_seen_date": "2026-10-01"
+            },
+            {
               "common_name": "Black-legged Kittiwake",
               "scientific_name": "Rissa tridactyla",
               "detections": 2,
@@ -20727,14 +20831,6 @@
               "active_days": 1,
               "average_confidence": 0.73,
               "first_seen_date": "2026-06-08"
-            },
-            {
-              "common_name": "Bare-throated Tiger-Heron",
-              "scientific_name": "Tigrisoma mexicanum",
-              "detections": 1,
-              "active_days": 1,
-              "average_confidence": 0.703,
-              "first_seen_date": "2026-10-01"
             },
             {
               "common_name": "Black Tern",
@@ -21271,8 +21367,8 @@
           "label": "Last 7 days",
           "start_date": "2026-12-26",
           "end_date": "2027-01-01",
-          "total_detections": 2574,
-          "species_count": 38,
+          "total_detections": 2592,
+          "species_count": 42,
           "active_days": 7,
           "average_confidence": 0.88,
           "daily_activity": [
@@ -21308,8 +21404,8 @@
             },
             {
               "date": "2027-01-01",
-              "detections": 96,
-              "species_count": 7
+              "detections": 114,
+              "species_count": 12
             }
           ],
           "hourly_activity": [
@@ -21370,18 +21466,18 @@
             },
             {
               "hour": 11,
-              "detections": 118,
-              "species_count": 10
+              "detections": 121,
+              "species_count": 11
             },
             {
               "hour": 12,
-              "detections": 88,
+              "detections": 91,
               "species_count": 6
             },
             {
               "hour": 13,
-              "detections": 110,
-              "species_count": 7
+              "detections": 112,
+              "species_count": 9
             },
             {
               "hour": 14,
@@ -21390,8 +21486,8 @@
             },
             {
               "hour": 15,
-              "detections": 81,
-              "species_count": 8
+              "detections": 91,
+              "species_count": 11
             },
             {
               "hour": 16,
@@ -21442,9 +21538,9 @@
             "previous_start_date": "2026-12-19",
             "previous_end_date": "2026-12-25",
             "previous_detections": 3653,
-            "detection_change_percent": -29.5,
+            "detection_change_percent": -29.0,
             "previous_species_count": 41,
-            "species_change": -3
+            "species_change": 1
           },
           "new_species_count": 4,
           "new_species": [
@@ -21517,6 +21613,20 @@
               "reason": "Rare in this period"
             },
             {
+              "common_name": "Crested Guan",
+              "scientific_name": "Penelope purpurascens",
+              "detections": 1,
+              "average_confidence": 0.753,
+              "reason": "Rare in this period"
+            },
+            {
+              "common_name": "Bare-throated Tiger-Heron",
+              "scientific_name": "Tigrisoma mexicanum",
+              "detections": 1,
+              "average_confidence": 0.754,
+              "reason": "Rare in this period"
+            },
+            {
               "common_name": "White-throated Thrush",
               "scientific_name": "Turdus assimilis",
               "detections": 1,
@@ -21538,24 +21648,10 @@
               "reason": "Rare in this period"
             },
             {
-              "common_name": "Sandwich Tern",
-              "scientific_name": "Thalasseus sandvicensis",
-              "detections": 1,
-              "average_confidence": 0.787,
-              "reason": "Rare in this period"
-            },
-            {
-              "common_name": "Collared Aracari",
-              "scientific_name": "Pteroglossus torquatus",
-              "detections": 1,
-              "average_confidence": 0.788,
-              "reason": "Rare in this period"
-            },
-            {
-              "common_name": "Black-cheeked Woodpecker",
-              "scientific_name": "Melanerpes pucherani",
-              "detections": 1,
-              "average_confidence": 0.8,
+              "common_name": "Red-lored Parrot",
+              "scientific_name": "Amazona autumnalis",
+              "detections": 2,
+              "average_confidence": 0.786,
               "reason": "Rare in this period"
             }
           ],
@@ -21563,7 +21659,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 1981,
+              "detections": 1991,
               "active_days": 7,
               "average_confidence": 0.875,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -21619,11 +21715,11 @@
                 },
                 {
                   "hour": 11,
-                  "detections": 54
+                  "detections": 55
                 },
                 {
                   "hour": 12,
-                  "detections": 61
+                  "detections": 64
                 },
                 {
                   "hour": 13,
@@ -21635,7 +21731,7 @@
                 },
                 {
                   "hour": 15,
-                  "detections": 56
+                  "detections": 62
                 },
                 {
                   "hour": 16,
@@ -21670,7 +21766,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": -17.1
+              "change_percent": -16.7
             },
             {
               "common_name": "Bats",
@@ -22909,7 +23005,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 1981,
+              "detections": 1991,
               "active_days": 7,
               "average_confidence": 0.875,
               "first_seen_date": "2026-08-12"
@@ -23005,17 +23101,17 @@
             {
               "common_name": "Melodious Blackbird",
               "scientific_name": "Dives dives",
-              "detections": 9,
-              "active_days": 2,
-              "average_confidence": 0.909,
+              "detections": 10,
+              "active_days": 3,
+              "average_confidence": 0.9,
               "first_seen_date": "2026-08-15"
             },
             {
               "common_name": "Yellow-winged Tanager",
               "scientific_name": "Thraupis abbas",
-              "detections": 9,
+              "detections": 10,
               "active_days": 3,
-              "average_confidence": 0.875,
+              "average_confidence": 0.871,
               "first_seen_date": "2026-09-24"
             },
             {
@@ -23075,12 +23171,28 @@
               "first_seen_date": "2026-08-17"
             },
             {
+              "common_name": "Merlin",
+              "scientific_name": "Falco columbarius",
+              "detections": 2,
+              "active_days": 1,
+              "average_confidence": 0.837,
+              "first_seen_date": "2026-09-11"
+            },
+            {
               "common_name": "Olive-throated Parakeet",
               "scientific_name": "Eupsittula nana",
               "detections": 2,
               "active_days": 2,
               "average_confidence": 0.835,
               "first_seen_date": "2026-08-14"
+            },
+            {
+              "common_name": "Red-lored Parrot",
+              "scientific_name": "Amazona autumnalis",
+              "detections": 2,
+              "active_days": 1,
+              "average_confidence": 0.786,
+              "first_seen_date": "2026-10-05"
             },
             {
               "common_name": "Sharp-shinned Hawk",
@@ -23097,6 +23209,14 @@
               "active_days": 1,
               "average_confidence": 0.89,
               "first_seen_date": "2026-09-19"
+            },
+            {
+              "common_name": "Bare-throated Tiger-Heron",
+              "scientific_name": "Tigrisoma mexicanum",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.754,
+              "first_seen_date": "2026-10-01"
             },
             {
               "common_name": "Belted Kingfisher",
@@ -23144,6 +23264,14 @@
               "detections": 1,
               "active_days": 1,
               "average_confidence": 0.748,
+              "first_seen_date": "2026-08-15"
+            },
+            {
+              "common_name": "Crested Guan",
+              "scientific_name": "Penelope purpurascens",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.753,
               "first_seen_date": "2026-08-15"
             },
             {
@@ -23216,8 +23344,8 @@
           "label": "Last 30 days",
           "start_date": "2026-12-03",
           "end_date": "2027-01-01",
-          "total_detections": 16941,
-          "species_count": 76,
+          "total_detections": 16959,
+          "species_count": 78,
           "active_days": 30,
           "average_confidence": 0.887,
           "daily_activity": [
@@ -23368,8 +23496,8 @@
             },
             {
               "date": "2027-01-01",
-              "detections": 96,
-              "species_count": 7
+              "detections": 114,
+              "species_count": 12
             }
           ],
           "hourly_activity": [
@@ -23430,18 +23558,18 @@
             },
             {
               "hour": 11,
-              "detections": 801,
+              "detections": 804,
               "species_count": 24
             },
             {
               "hour": 12,
-              "detections": 546,
+              "detections": 549,
               "species_count": 19
             },
             {
               "hour": 13,
-              "detections": 653,
-              "species_count": 14
+              "detections": 655,
+              "species_count": 16
             },
             {
               "hour": 14,
@@ -23450,8 +23578,8 @@
             },
             {
               "hour": 15,
-              "detections": 1625,
-              "species_count": 28
+              "detections": 1635,
+              "species_count": 30
             },
             {
               "hour": 16,
@@ -23502,9 +23630,9 @@
             "previous_start_date": "2026-11-03",
             "previous_end_date": "2026-12-02",
             "previous_detections": 13603,
-            "detection_change_percent": 24.5,
+            "detection_change_percent": 24.7,
             "previous_species_count": 75,
-            "species_change": 1
+            "species_change": 3
           },
           "new_species_count": 11,
           "new_species": [
@@ -23703,8 +23831,8 @@
               "reason": "Rare in this period"
             },
             {
-              "common_name": "Solitary Sandpiper",
-              "scientific_name": "Tringa solitaria",
+              "common_name": "Crested Guan",
+              "scientific_name": "Penelope purpurascens",
               "detections": 1,
               "average_confidence": 0.753,
               "reason": "Rare in this period"
@@ -23714,7 +23842,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 10779,
+              "detections": 10789,
               "active_days": 30,
               "average_confidence": 0.882,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -23770,11 +23898,11 @@
                 },
                 {
                   "hour": 11,
-                  "detections": 403
+                  "detections": 404
                 },
                 {
                   "hour": 12,
-                  "detections": 333
+                  "detections": 336
                 },
                 {
                   "hour": 13,
@@ -23786,7 +23914,7 @@
                 },
                 {
                   "hour": 15,
-                  "detections": 1353
+                  "detections": 1359
                 },
                 {
                   "hour": 16,
@@ -23821,7 +23949,7 @@
                   "detections": 0
                 }
               ],
-              "change_percent": 20.2
+              "change_percent": 20.3
             },
             {
               "common_name": "White-winged Dove",
@@ -25060,7 +25188,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 10779,
+              "detections": 10789,
               "active_days": 30,
               "average_confidence": 0.882,
               "first_seen_date": "2026-08-12"
@@ -25172,17 +25300,17 @@
             {
               "common_name": "Yellow-winged Tanager",
               "scientific_name": "Thraupis abbas",
-              "detections": 35,
+              "detections": 36,
               "active_days": 14,
-              "average_confidence": 0.862,
+              "average_confidence": 0.861,
               "first_seen_date": "2026-09-24"
             },
             {
               "common_name": "Melodious Blackbird",
               "scientific_name": "Dives dives",
-              "detections": 32,
-              "active_days": 8,
-              "average_confidence": 0.876,
+              "detections": 33,
+              "active_days": 9,
+              "average_confidence": 0.874,
               "first_seen_date": "2026-08-15"
             },
             {
@@ -25258,6 +25386,14 @@
               "first_seen_date": "2026-08-12"
             },
             {
+              "common_name": "Red-lored Parrot",
+              "scientific_name": "Amazona autumnalis",
+              "detections": 10,
+              "active_days": 4,
+              "average_confidence": 0.849,
+              "first_seen_date": "2026-10-05"
+            },
+            {
               "common_name": "White-crowned Parrot",
               "scientific_name": "Pionus senilis",
               "detections": 10,
@@ -25288,14 +25424,6 @@
               "active_days": 5,
               "average_confidence": 0.823,
               "first_seen_date": "2026-08-14"
-            },
-            {
-              "common_name": "Red-lored Parrot",
-              "scientific_name": "Amazona autumnalis",
-              "detections": 8,
-              "active_days": 3,
-              "average_confidence": 0.864,
-              "first_seen_date": "2026-10-05"
             },
             {
               "common_name": "Bare-crowned Antbird",
@@ -25410,6 +25538,14 @@
               "first_seen_date": "2026-08-14"
             },
             {
+              "common_name": "Merlin",
+              "scientific_name": "Falco columbarius",
+              "detections": 3,
+              "active_days": 2,
+              "average_confidence": 0.831,
+              "first_seen_date": "2026-09-11"
+            },
+            {
               "common_name": "Swallow-tailed Kite",
               "scientific_name": "Elanoides forficatus",
               "detections": 3,
@@ -25466,6 +25602,14 @@
               "first_seen_date": "2026-08-28"
             },
             {
+              "common_name": "Bare-throated Tiger-Heron",
+              "scientific_name": "Tigrisoma mexicanum",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.754,
+              "first_seen_date": "2026-10-01"
+            },
+            {
               "common_name": "Black Phoebe",
               "scientific_name": "Sayornis nigricans",
               "detections": 1,
@@ -25514,6 +25658,14 @@
               "first_seen_date": "2026-10-21"
             },
             {
+              "common_name": "Crested Guan",
+              "scientific_name": "Penelope purpurascens",
+              "detections": 1,
+              "active_days": 1,
+              "average_confidence": 0.753,
+              "first_seen_date": "2026-08-15"
+            },
+            {
               "common_name": "Great Horned Owl",
               "scientific_name": "Bubo virginianus",
               "detections": 1,
@@ -25536,14 +25688,6 @@
               "active_days": 1,
               "average_confidence": 0.883,
               "first_seen_date": "2026-08-28"
-            },
-            {
-              "common_name": "Merlin",
-              "scientific_name": "Falco columbarius",
-              "detections": 1,
-              "active_days": 1,
-              "average_confidence": 0.82,
-              "first_seen_date": "2026-09-11"
             },
             {
               "common_name": "Mississippi Kite",
@@ -25671,7 +25815,7 @@
           "label": "All data",
           "start_date": "2026-08-12",
           "end_date": "2027-01-01",
-          "total_detections": 61052,
+          "total_detections": 61070,
           "species_count": 152,
           "active_days": 141,
           "average_confidence": 0.875,
@@ -26388,8 +26532,8 @@
             },
             {
               "date": "2027-01-01",
-              "detections": 96,
-              "species_count": 7
+              "detections": 114,
+              "species_count": 12
             }
           ],
           "hourly_activity": [
@@ -26450,18 +26594,18 @@
             },
             {
               "hour": 11,
-              "detections": 3012,
+              "detections": 3015,
               "species_count": 50
             },
             {
               "hour": 12,
-              "detections": 2579,
+              "detections": 2582,
               "species_count": 51
             },
             {
               "hour": 13,
-              "detections": 3520,
-              "species_count": 50
+              "detections": 3522,
+              "species_count": 51
             },
             {
               "hour": 14,
@@ -26470,8 +26614,8 @@
             },
             {
               "hour": 15,
-              "detections": 3511,
-              "species_count": 48
+              "detections": 3521,
+              "species_count": 50
             },
             {
               "hour": 16,
@@ -26531,7 +26675,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 34526,
+              "detections": 34536,
               "first_seen_date": "2026-08-12",
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -26694,13 +26838,6 @@
               "reason": "Lower aggregate confidence"
             },
             {
-              "common_name": "Bare-throated Tiger-Heron",
-              "scientific_name": "Tigrisoma mexicanum",
-              "detections": 1,
-              "average_confidence": 0.703,
-              "reason": "Lower aggregate confidence"
-            },
-            {
               "common_name": "Bright-rumped Attila",
               "scientific_name": "Attila spadiceus",
               "detections": 1,
@@ -26719,6 +26856,13 @@
               "scientific_name": "Progne chalybea",
               "detections": 1,
               "average_confidence": 0.716,
+              "reason": "Lower aggregate confidence"
+            },
+            {
+              "common_name": "Bare-throated Tiger-Heron",
+              "scientific_name": "Tigrisoma mexicanum",
+              "detections": 2,
+              "average_confidence": 0.728,
               "reason": "Lower aggregate confidence"
             },
             {
@@ -26747,7 +26891,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 34526,
+              "detections": 34536,
               "active_days": 141,
               "average_confidence": 0.874,
               "photo_url": "https://media.birdweather.com/species/229/GreatKiskadee-standard-cd28a1b8e8b8e5aed433e809c229004e.jpg",
@@ -26803,11 +26947,11 @@
                 },
                 {
                   "hour": 11,
-                  "detections": 1862
+                  "detections": 1863
                 },
                 {
                   "hour": 12,
-                  "detections": 1654
+                  "detections": 1657
                 },
                 {
                   "hour": 13,
@@ -26819,7 +26963,7 @@
                 },
                 {
                   "hour": 15,
-                  "detections": 2244
+                  "detections": 2250
                 },
                 {
                   "hour": 16,
@@ -28093,7 +28237,7 @@
             {
               "common_name": "Great Kiskadee",
               "scientific_name": "Pitangus sulphuratus",
-              "detections": 34526,
+              "detections": 34536,
               "active_days": 141,
               "average_confidence": 0.874,
               "first_seen_date": "2026-08-12"
@@ -28277,9 +28421,9 @@
             {
               "common_name": "Melodious Blackbird",
               "scientific_name": "Dives dives",
-              "detections": 100,
-              "active_days": 29,
-              "average_confidence": 0.858,
+              "detections": 101,
+              "active_days": 30,
+              "average_confidence": 0.857,
               "first_seen_date": "2026-08-15"
             },
             {
@@ -28293,7 +28437,7 @@
             {
               "common_name": "Yellow-winged Tanager",
               "scientific_name": "Thraupis abbas",
-              "detections": 92,
+              "detections": 93,
               "active_days": 41,
               "average_confidence": 0.84,
               "first_seen_date": "2026-09-24"
@@ -28419,6 +28563,14 @@
               "first_seen_date": "2026-08-13"
             },
             {
+              "common_name": "Red-lored Parrot",
+              "scientific_name": "Amazona autumnalis",
+              "detections": 17,
+              "active_days": 7,
+              "average_confidence": 0.875,
+              "first_seen_date": "2026-10-05"
+            },
+            {
               "common_name": "Eastern Kingbird",
               "scientific_name": "Tyrannus tyrannus",
               "detections": 15,
@@ -28435,20 +28587,20 @@
               "first_seen_date": "2026-08-13"
             },
             {
-              "common_name": "Red-lored Parrot",
-              "scientific_name": "Amazona autumnalis",
-              "detections": 15,
-              "active_days": 6,
-              "average_confidence": 0.887,
-              "first_seen_date": "2026-10-05"
-            },
-            {
               "common_name": "Bananaquit",
               "scientific_name": "Coereba flaveola",
               "detections": 14,
               "active_days": 9,
               "average_confidence": 0.829,
               "first_seen_date": "2026-08-24"
+            },
+            {
+              "common_name": "Merlin",
+              "scientific_name": "Falco columbarius",
+              "detections": 14,
+              "active_days": 13,
+              "average_confidence": 0.777,
+              "first_seen_date": "2026-09-11"
             },
             {
               "common_name": "Violet Sabrewing",
@@ -28491,14 +28643,6 @@
               "first_seen_date": "2026-08-17"
             },
             {
-              "common_name": "Merlin",
-              "scientific_name": "Falco columbarius",
-              "detections": 12,
-              "active_days": 12,
-              "average_confidence": 0.767,
-              "first_seen_date": "2026-09-11"
-            },
-            {
               "common_name": "Collared Aracari",
               "scientific_name": "Pteroglossus torquatus",
               "detections": 11,
@@ -28515,20 +28659,20 @@
               "first_seen_date": "2026-09-28"
             },
             {
+              "common_name": "Crested Guan",
+              "scientific_name": "Penelope purpurascens",
+              "detections": 9,
+              "active_days": 9,
+              "average_confidence": 0.806,
+              "first_seen_date": "2026-08-15"
+            },
+            {
               "common_name": "Swallow-tailed Kite",
               "scientific_name": "Elanoides forficatus",
               "detections": 9,
               "active_days": 9,
               "average_confidence": 0.781,
               "first_seen_date": "2026-09-11"
-            },
-            {
-              "common_name": "Crested Guan",
-              "scientific_name": "Penelope purpurascens",
-              "detections": 8,
-              "active_days": 8,
-              "average_confidence": 0.812,
-              "first_seen_date": "2026-08-15"
             },
             {
               "common_name": "Great Antshrike",
@@ -28859,6 +29003,14 @@
               "first_seen_date": "2026-10-11"
             },
             {
+              "common_name": "Bare-throated Tiger-Heron",
+              "scientific_name": "Tigrisoma mexicanum",
+              "detections": 2,
+              "active_days": 2,
+              "average_confidence": 0.728,
+              "first_seen_date": "2026-10-01"
+            },
+            {
               "common_name": "Barn Swallow",
               "scientific_name": "Hirundo rustica",
               "detections": 2,
@@ -28969,14 +29121,6 @@
               "active_days": 1,
               "average_confidence": 0.784,
               "first_seen_date": "2026-10-11"
-            },
-            {
-              "common_name": "Bare-throated Tiger-Heron",
-              "scientific_name": "Tigrisoma mexicanum",
-              "detections": 1,
-              "active_days": 1,
-              "average_confidence": 0.703,
-              "first_seen_date": "2026-10-01"
             },
             {
               "common_name": "Black-cheeked Woodpecker",
